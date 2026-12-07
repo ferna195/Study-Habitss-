@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concentración y Ambiente</title>
+    <link rel="stylesheet" href="/static/stylesfer.css">
+</head>
+<body>
+    <header class="portada">
+        <p class="etiqueta">StudyHabits</p>
+        <h1>HÁBITOS DE ESTUDIO</h1>
+        <P class="subtitulo">Los mejores hábitos de estudio para asegurar el éxito académico</P>
+         <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="concentracion-page">
+
+    <!-- INTRODUCCIÓN -->
+    <section class="intro-concentracion" id="inicio">
+        <div class="intro-texto">
+            <span class="intro-etiqueta">DESCUBRE TU POTENCIAL</span>
+            <h1>¡Enfócate, aprende y alcanza tus metas!</h1>
+            <p>
+                ¿Alguna vez has intentado estudiar y terminas pensando en
+                mil cosas diferentes? No te preocupes, concentrarse también
+                es una habilidad que puedes desarrollar. Tu espacio, tus
+                hábitos y la forma en que organizas tu tiempo pueden hacer
+                una gran diferencia. ¡Descubre cómo crear el ambiente ideal
+                para aprender mejor!
+            </p>
+            <a href="#tu-espacio" class="btn-concentracion">Comienza aquí</a>
+        </div>
+
+        <div class="intro-imagen">
+            <img src="{{ url_for('static', filename='imgf/portada.jpg') }}"
+                 alt="Espacio de estudio organizado">
+        </div>
+    </section>
+
+
+    <!-- IMPORTANCIA DE LA CONCENTRACIÓN -->
+    <section class="contenido-seccion" id="importancia">
+        <h2 class="titulo-seccion">¿Por qué es importante concentrarse?</h2>
+
+        <div class="contenido-flex">
+            <div class="contenido-texto">
+                <p>
+                    La concentración es la capacidad de mantener nuestra
+                    atención en una actividad durante cierto tiempo.
+                    Es fundamental para aprender, comprender información
+                    y realizar nuestras tareas de manera adecuada.
+                </p>
+
+                <p>
+                    Cuando estamos concentrados, aprovechamos mejor el
+                    tiempo, recordamos lo que estudiamos y podemos resolver
+                    problemas con mayor facilidad. Por eso, desarrollar
+                    esta habilidad nos ayuda tanto en la escuela como en
+                    nuestra vida diaria.
+                </p>
+            </div>
+
+            <div class="contenido-imagen">
+                <img src="{{ url_for('static', filename='imgf/concentracion.jpg') }}"
+                     alt="Estudiante concentrado estudiando">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TU ESPACIO -->
+    <section class="contenido-seccion fondo-seccion" id="tu-espacio">
+        <h2 class="titulo-seccion">Tu espacio, tu mejor aliado</h2>
+
+        <p class="descripcion-seccion">
+            El lugar donde estudias influye en tu atención y aprendizaje.
+            Un ambiente adecuado puede ayudarte a sentirte cómodo,
+            tranquilo y preparado para concentrarte.
+        </p>
+
+        <div class="espacio-grid">
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/iluminacion.jpg') }}"
+                     alt="Escritorio con buena iluminación">
+                <h3>Buena iluminación</h3>
+                <p>
+                    Procura estudiar en un lugar iluminado, de preferencia
+                    con luz natural, para evitar forzar la vista.
+                </p>
+            </article>
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/ventilacion.jpg') }}"
+                     alt="Habitación ventilada">
+                <h3>Ventilación</h3>
+                <p>
+                    Mantén el espacio ventilado para que el ambiente
+                    sea fresco y agradable.
+                </p>
+            </article>
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/organizacion.jpg') }}"
+                     alt="Escritorio organizado">
+                <h3>Orden y limpieza</h3>
+                <p>
+                    Conserva tu escritorio limpio y coloca únicamente
+                    los materiales que necesitas.
+                </p>
+            </article>
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/tranquilidad.jpg') }}"
+                     alt="Espacio tranquilo para estudiar">
+                <h3>Tranquilidad</h3>
+                <p>
+                    Busca un lugar con poco ruido para evitar
+                    interrupciones mientras estudias.
+                </p>
+            </article>
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/comodidad.jpg') }}"
+                     alt="Silla y escritorio cómodos">
+                <h3>Comodidad</h3>
+                <p>
+                    Utiliza una silla y una mesa adecuadas para
+                    mantener una postura cómoda.
+                </p>
+            </article>
+
+            <article class="espacio-card">
+                <img src="{{ url_for('static', filename='imgf/materiales.jpg') }}"
+                     alt="Libros y útiles escolares">
+                <h3>Materiales a la mano</h3>
+                <p>
+                    Ten preparados tus libros, libretas y útiles
+                    para no interrumpir constantemente tu estudio.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- FACTORES QUE AFECTAN LA CONCENTRACIÓN -->
+    <section class="contenido-seccion" id="factores">
+        <h2 class="titulo-seccion">¿Qué puede afectar tu concentración?</h2>
+
+        <p class="descripcion-seccion">
+            Existen diferentes situaciones que pueden dificultar
+            nuestra atención. Algunas de las más comunes son:
+        </p>
+
+        <div class="factores-grid">
+
+            <article class="factor-card">
+                <h3>Factores físicos</h3>
+                <p>
+                    El cansancio, la falta de sueño, el hambre o no
+                    descansar lo suficiente pueden disminuir nuestra
+                    capacidad de atención.
+                </p>
+            </article>
+
+            <article class="factor-card">
+                <h3>Factores emocionales</h3>
+                <p>
+                    Las preocupaciones, el estrés y los problemas
+                    personales pueden hacer que nuestra mente se
+                    distraiga con facilidad.
+                </p>
+            </article>
+
+            <article class="factor-card">
+                <h3>Factores ambientales</h3>
+                <p>
+                    El ruido, el desorden, la iluminación inadecuada
+                    y las interrupciones dificultan el aprendizaje.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PRINCIPALES DISTRACTORES -->
+    <section class="contenido-seccion fondo-seccion" id="distractores">
+        <h2 class="titulo-seccion">Principales distractores y cómo evitarlos</h2>
+
+        <p class="descripcion-seccion">
+            Identificar aquello que interrumpe tu atención es el primer
+            paso para mejorar tus hábitos de estudio.
+        </p>
+
+        <div class="distractores-grid">
+
+            <article class="distractor-card">
+                <img src="{{ url_for('static', filename='imgf/celular.jpg') }}"
+                     alt="Teléfono celular">
+                <h3>Celular y redes sociales</h3>
+                <p>
+                    Las notificaciones y los mensajes pueden interrumpir
+                    constantemente tu atención.
+                </p>
+                <div class="solucion">
+                    <strong>¿Cómo evitarlo?</strong>
+                    <p>
+                        Silencia las notificaciones y deja tu celular
+                        lejos mientras realizas tus actividades.
+                    </p>
+                </div>
+            </article>
+
+            <article class="distractor-card">
+                <img src="{{ url_for('static', filename='imgf/television.jpg') }}"
+                     alt="Televisión encendida">
+                <h3>Televisión y videos</h3>
+                <p>
+                    Los sonidos y las imágenes pueden hacer que pierdas
+                    el hilo de lo que estás estudiando.
+                </p>
+                <div class="solucion">
+                    <strong>¿Cómo evitarlo?</strong>
+                    <p>
+                        Apaga la televisión y evita reproducir videos
+                        que no estén relacionados con tu tarea.
+                    </p>
+                </div>
+            </article>
+
+            <article class="distractor-card">
+                <img src="{{ url_for('static', filename='imgf/ruido.jpg') }}"
+                     alt="Ambiente con ruido">
+                <h3>Ruidos y conversaciones</h3>
+                <p>
+                    Las pláticas y los sonidos fuertes pueden dificultar
+                    que mantengas tu atención.
+                </p>
+                <div class="solucion">
+                    <strong>¿Cómo evitarlo?</strong>
+                    <p>
+                        Busca un lugar tranquilo o utiliza sonidos
+                        ambientales suaves si te ayudan a estudiar.
+                    </p>
+                </div>
+            </article>
+
+            <article class="distractor-card">
+                <img src="{{ url_for('static', filename='imgf/desorden.jpg') }}"
+                     alt="Escritorio desordenado">
+                <h3>Desorden en el escritorio</h3>
+                <p>
+                    Tener demasiados objetos alrededor puede distraerte
+                    y dificultar la organización.
+                </p>
+                <div class="solucion">
+                    <strong>¿Cómo evitarlo?</strong>
+                    <p>
+                        Ordena tu espacio y conserva únicamente
+                        los materiales que vas a utilizar.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- TÉCNICAS PARA MEJORAR LA CONCENTRACIÓN -->
+    <section class="contenido-seccion" id="tecnicas">
+        <h2 class="titulo-seccion">Pequeños hábitos, grandes resultados</h2>
+
+        <p class="descripcion-seccion">
+            Estas técnicas pueden ayudarte a aprovechar mejor tu tiempo
+            y mantener la atención durante tus actividades escolares.
+        </p>
+
+        <div class="tecnicas-grid">
+
+            <article class="tecnica-card">
+                <h3>Establece objetivos</h3>
+                <p>
+                    Antes de comenzar, decide qué actividad quieres
+                    terminar y qué necesitas lograr.
+                </p>
+            </article>
+
+            <article class="tecnica-card">
+                <h3>Organiza tus actividades</h3>
+                <p>
+                    Utiliza una agenda o lista de pendientes para
+                    distribuir tus tareas y evitar acumularlas.
+                </p>
+            </article>
+
+            <article class="tecnica-card">
+                <h3>Realiza pausas</h3>
+                <p>
+                    Descansa brevemente entre actividades para
+                    recuperar tu atención y continuar con energía.
+                </p>
+            </article>
+
+            <article class="tecnica-card">
+                <h3>Toma apuntes</h3>
+                <p>
+                    Escribe las ideas principales y utiliza esquemas
+                    para organizar la información.
+                </p>
+            </article>
+
+            <article class="tecnica-card">
+                <h3>Estudia activamente</h3>
+                <p>
+                    Haz preguntas, resuelve ejercicios y explica
+                    los temas en lugar de solamente leerlos.
+                </p>
+            </article>
+
+            <article class="tecnica-card">
+                <h3>Mantén una rutina</h3>
+                <p>
+                    Establece horarios de estudio que puedas seguir
+                    de manera constante.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- TÉCNICA FEYNMAN -->
+    <section class="contenido-seccion fondo-seccion" id="feynman">
+        <h2 class="titulo-seccion">Aprende explicando: técnica Feynman</h2>
+
+        <div class="contenido-flex">
+            <div class="contenido-texto">
+                <p>
+                    La técnica Feynman es una estrategia de aprendizaje
+                    que consiste en explicar un tema con palabras sencillas,
+                    como si se lo estuvieras enseñando a alguien que no
+                    conoce nada sobre él.
+                </p>
+
+                <h3>¿Cómo ponerla en práctica?</h3>
+
+                <ol class="lista-pasos">
+                    <li>Elige un tema que quieras comprender.</li>
+                    <li>Estúdialo y escribe sus ideas principales.</li>
+                    <li>Explícalo con tus propias palabras y ejemplos sencillos.</li>
+                    <li>Identifica lo que no entendiste y vuelve a repasarlo.</li>
+                </ol>
+
+                <p>
+                    Esta técnica te ayuda a reconocer qué tanto
+                    comprendiste y a recordar mejor la información.
+                </p>
+            </div>
+
+            <div class="contenido-imagen">
+                <img src="{{ url_for('static', filename='imgf/feynman.jpg') }}"
+                     alt="Estudiante explicando un tema">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- RECOMENDACIONES -->
+    <section class="contenido-seccion" id="recomendaciones">
+        <h2 class="titulo-seccion">Consejos para mejorar tus hábitos</h2>
+
+        <div class="recomendaciones-grid">
+
+            <article class="recomendacion-card">
+                <h3>Antes de estudiar</h3>
+                <p>
+                    Prepara tus materiales, organiza tu espacio
+                    y establece una meta para tu sesión.
+                </p>
+            </article>
+
+            <article class="recomendacion-card">
+                <h3>Durante el estudio</h3>
+                <p>
+                    Evita las distracciones, participa activamente
+                    y concéntrate en una tarea a la vez.
+                </p>
+            </article>
+
+            <article class="recomendacion-card">
+                <h3>Después de estudiar</h3>
+                <p>
+                    Repasa lo aprendido, identifica tus dudas
+                    y reconoce tus avances.
+                </p>
+            </article>
+
+            <article class="recomendacion-card">
+                <h3>Cuida tu bienestar</h3>
+                <p>
+                    Duerme lo suficiente, aliméntate adecuadamente
+                    y date tiempo para descansar.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- ¿SABÍAS QUE? -->
+    <section class="sabias-que">
+        <div class="sabias-icono">✦</div>
+
+        <span>UN DATO PARA TU MENTE</span>
+
+        <h2>¿Sabías que tu cerebro también necesita pausas?</h2>
+
+        <p>
+            Mantener la atención durante mucho tiempo puede resultar
+            cansado. Hacer pequeñas pausas entre tus actividades ayuda
+            a recuperar la energía y continuar aprendiendo.
+            ¡Descansar también forma parte de estudiar!
+        </p>
+
+        <div class="frase-final">
+            "No se trata de estudiar más horas, sino de aprovecharlas mejor."
+        </div>
+    </section>
+
+
+    <!-- MENSAJE FINAL -->
+    <section class="mensaje-final">
+        <h2>¡Tu aprendizaje comienza contigo!</h2>
+        <p>
+            Recuerda que mejorar tu concentración es un proceso.
+            Comienza con pequeños cambios y descubre cuáles hábitos
+            funcionan mejor para ti.
+        </p>
+    </section>
+
+
+    <!-- BIBLIOGRAFÍA -->
+
+</div>
+    </main>
+
+
+    <footer>
+        <p>StudyHabits - Hábitos que impulsan tu aprendizaje.</p>
+        <section class="contenido-seccion bibliografia" id="bibliografia">
+        <h2 class="titulo-seccion">Fuentes de consulta</h2>
+
+        <div class="referencia">
+            Ministerio de Educación. (2020).
+            <em>Aprendo a estudiar 1: Cuaderno de autoestudio.</em>
+            Gobierno del Perú.
+            <a href="https://formacionenservicio.minedu.gob.pe/sifods/centro-recurso/2022/Material-educativo/Cuadernos-de-trabajo/aprendo-estudiar-cuaderno-1-2020.pdf" target="_blank">
+                Consultar documento
+            </a>
+        </div>
+
+        <div class="referencia">
+            Universidad Peruana de Ciencias Aplicadas. (s. f.).
+            <em>Tips para un estudio eficaz.</em>
+            <a href="https://upc-cdn.b-cdn.net/servicios/orientacion-psicopedagogica/tips-para-un-estudio-eficaz_unn9qi.pdf" target="_blank">
+                Consultar documento
+            </a>
+        </div>
+
+        <div class="referencia">
+            Secretaría de Educación Pública. (s. f.).
+            <em>Recursos educativos para el aprendizaje.</em>
+            Nueva Escuela Mexicana Digital.
+            <a href="https://nemd.aprende.gob.mx/" target="_blank">
+                Consultar sitio
+            </a>
+        </div>
+    </section>
+    </footer>
+    
+    
+</body>
+</html>

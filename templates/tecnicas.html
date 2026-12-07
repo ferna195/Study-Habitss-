@@ -1,0 +1,691 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos de Estudio 302</title>
+    <link rel="stylesheet" href="/static/style_t.css">
+</head>
+
+<body>
+
+    <!-- portada y menu -->
+    <header class="portada">
+
+        <p class="etiqueta">StudyHabits</p>
+
+        <h1>HÁBITOS DE ESTUDIO</h1>
+
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+
+        <!-- enlaces de navegacion -->
+        <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+
+    </header>
+
+    <!-- contenido de la pagina-->
+    <main>
+
+        <!-- seccion del concepto -->
+        <section class="concepto">
+
+            <article class="cuadro-1" >
+
+                <!-- titulo del concepto -->
+                <h2>Técnicas de Estudio</h2>
+
+                <!-- tabla que acomoda el texto y la imagen -->
+                <table class="tabla-concepto">
+                    <tr>
+
+                        <!-- columna izquierda con el concepto -->
+                        <td class="texto-concepto">
+
+                            <p>
+                                Las técnicas de estudio son herramientas o estrategias
+                                que facilitan el proceso de aprendizaje. Buscan que el
+                                estudiante mejore su capacidad para retener información,
+                                aumentar su concentración y mantener su motivación
+                                para continuar aprendiendo y estudiando.
+                            </p>
+
+                            <p>
+                                La utilización de las técnicas de estudio es muy
+                                recomendable, cualquiera que sea el área o nivel de
+                                estudio del estudiante, desde la educación primaria
+                                y secundaria hasta la educación universitaria.
+                            </p>
+
+                            <p>
+                                Existen diversas metodologías de estudio que afrontan
+                                el proceso de aprendizaje desde perspectivas diferentes.
+                                No todas las técnicas son iguales ni resultan igualmente
+                                útiles para todos los estudiantes. Por eso, se recomienda
+                                ponerlas en práctica y evaluar cuáles funcionan mejor.
+
+                                <strong>
+                                    Estas son algunas técnicas de estudio que puedes
+                                    poner en práctica
+                                </strong>
+                                para tener un mejor rendimiento académico.
+                            </p>
+
+                        </td>
+
+                        <!-- columna derecha con la imagen -->
+                        <td class="imagen-concepto">
+                            <img
+                                src="{{ url_for('static', filename='img/a.jpeg') }}"
+                                alt="Imagen sobre tecnicas de estudio"
+                            >
+                        </td>
+
+                    </tr>
+                </table>
+
+            </article>
+
+        </section>
+
+        <!-- contenedor de todas las tecnicas -->
+        <section class="lista-tecnicas">
+
+            <!-- bloque de la tecnica 1 -->
+            <article class="bloque-tecnica">
+
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">1</span>
+                    <h2> Técnica pomodoro </h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica">
+
+                    <!-- columna de la definicion -->
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                        La técnica pomodoro consiste en fraccionar el tiempo de estudio en intervalos de 25 minutos 
+                        con un descanso de 5 minutos entre cada intervalo. Después de 4 intervalos, se hace 
+                        un descanso más largo.
+                        Esta técnica te será de gran ayuda si sabes cómo priorizar tareas
+                        y concentrarte sin distraerte fácilmente.
+
+
+                        </p>
+                    </div>
+
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/tcpomodoro.png') }}"
+                            alt="Ejemplo de la tecnica de subrayado"
+                        >
+                    </div>
+
+                    <!-- columna de aplicacion -->
+                <div class="aplicacion-tecnica">
+
+    
+    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Comienza a trabajar:</strong> Concéntrate en tu actividad durante los 25 minutos.</li>
+
+                <li><strong>Toma un descanso:</strong> Cuando termine el tiempo, descansa durante 5 minutos.</li> 
+
+                <li><strong>Descannso largo: </strong>  Tras completar cuatro pomodoros seguidos, toma un descanso
+                más prolongado de 15 a 30 minuto</li>
+
+                <li><strong>Repite el proceso:</strong> Continúa con los ciclos hasta terminar tu actividad.</li>
+            </ol>
+
+        </div> 
+                
+
+    </details>
+
+</div>  
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+            </article>
+
+            <!-- bloque de la tecnica 2 -->
+            <article class="bloque-tecnica">
+
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">2</span> 
+                    <!--<span> en HTML sirve como un contenedor en línea que permite 
+                    <! agrupar fragmentos de texto o elementos pequeños para aplicarles estilos con CSS-->
+                    <h2> Método Cornell</h2>
+                </div>
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica"> 
+
+                    <!-- columna de la definicion --> 
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                            Este método sirve para interpretar y memorizar los apuntes 
+                            que tomas en las clases de manera eficiente.
+                            Es un sistema de toma de apuntes que logra organizar grandes cantidades de 
+                            información de una manera visual, 
+                            lo que permite un repaso mucho más amigable y sencillo a la hora de estudiar.
+
+                        </p>
+                    </div>
+                    
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/cornell.jpg') }}"
+                            alt="Ejemplo de metodo Cornell"
+                        >
+                    </div>
+
+                    <!-- columna de aplicacion -->
+        <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Antes:</strong> Prepara la plantilla en tu cuaderno o hoja suelta con las divisiones listas</li>
+
+                <li><strong>Durante:</strong>Toma tus notas en la columna derecha de forma limpia y organizada.</li> 
+
+                <li><strong>Después (en menos de 24 horas):</strong>Revisa las notas y llena la columna izquierda con preguntas o palabras clave
+                </li>
+
+                <li><strong>Para repasar:</strong> Tapa la columna de notas de la derecha e intenta responder las preguntas de la izquierda utilizando solo tu memoria</li>
+            </ol>
+
+        </div> 
+                
+
+                    </div>
+
+                </div>  
+            </article> 
+
+
+
+
+
+
+
+
+
+                
+
+            <!-- bloque de la tecnica 3 -->
+            <article class="bloque-tecnica">
+                    
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">3</span>
+                    <h2> Mapas Mentales </h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica">
+
+                    <!-- columna de la definicion -->
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                        Los mapas mentales representan ideas, palabras, dibujos, imágenes,
+                        entre otros elementos que se relacionan a una idea o concepto central.
+                        Esta herramienta es de gran utilidad para ti si aprendes 
+                        mejor al visualizar los contenidos de una manera organizada.
+                        </p>
+                    </div>
+
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/mapa.jpg') }}"   
+                            alt="Ejemplo de la tecnica de subrayado"
+                        >
+                    </div>  
+                    <!-- columna de aplicacion -->
+                    <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Elige el tema principal:</strong>Escribe el tema en el centro de una hoja y enciérralo en un círculo.</li>
+
+                <li><strong>Identifica las ideas principales:</strong>Lee tus apuntes y selecciona la información más importante.</li> 
+
+                <li><strong>Agrega ramas e imágenes:</strong>Conecta las ideas principales con líneas de diferentes colores y añade palabras clave, dibujos o símbolos.
+                </li>
+
+                <li><strong>Repasa el contenido:</strong>Observa el mapa mental, relaciona las ideas y utiliza las palabras clave para recordar la información.</li>
+            </ol> 
+        </div> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </article> 
+            </article> 
+
+
+
+
+
+
+
+
+
+
+
+            <!-- bloque de la tecnica 4-->
+            <article class="bloque-tecnica">
+                    
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">4</span>
+                    <h2> Mnemotecnia </h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica">
+
+                    <!-- columna de la definicion -->
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                        A través de esta técnica,
+                        es posible asociar imágenes o palabras clave con el concepto que se estudia. 
+                        Funciona cuando logras entender todo lo que vas a involucrar en el concepto 
+                        para poder relacionarlo, deben ser elementos propios y significativos,
+                        no se trata de poner muchos elementos, sino selecciona los elementos básicos.
+                        </p>
+                    </div>
+
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/mnemotec.avif') }}"   
+                            alt="Ejemplo de la tecnica de subrayado"
+                        >
+                    </div> 
+                    <!-- columna de aplicacion -->
+                    <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Identifica la información:</strong>Selecciona los datos o conceptos que necesitas memorizar.</li>
+
+                <li><strong>Crea asociaciones:</strong>Relaciona la información con imágenes, palabras, canciones o frases fáciles de recordar.</li> 
+
+                <li><strong>Utiliza una técnica:</strong>Puedes crear acrónimos, rimas o frases con las iniciales de cada concepto.</li>
+
+                <li><strong>Práctica y repasa:</strong>Repite las asociaciones varias veces para facilitar el recuerdo.</li>  
+                <br>
+
+                <p>Acrónimo: palabra nueva que se forma juntando las letras o fragmentos de varias palabras</p>
+            </ol> 
+        </div>
+            </article> 
+
+
+        
+        
+
+
+
+
+
+
+            <!-- bloque de la tecnica 5 -->
+            <article class="bloque-tecnica">
+
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">5</span> 
+                    <h2> Técnica de Feynman</h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica"> 
+
+                    <!-- columna de la definicion --> 
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                        La técnica Feynman es un método de estudio que tiene como objetivo mejorar la capacidad de comprensión
+                        y memorización de un determinado tema para que el aprendizaje sea profundo y duradero. 
+                        se puede aplicar en cualquier ámbito de estudio y en cualquier etapa
+
+                        </p>
+                    </div>
+                    
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/explicacion.jpg') }}"
+                            alt="Ejemplo de metodo Cornell"
+                        >
+                    </div>
+
+                <!-- columna de aplicacion -->
+                    <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Elige un tema:</strong>Selecciona un concepto específico que quieras aprender.</li>
+
+                <li><strong>Explícalo con tus palabras:</strong>Redacta lo que entendiste utilizando un lenguaje sencillo.</li> 
+
+                <li><strong>Identifica lo que falta:</strong>Reconoce tus dudas, busca información y completa lo que no hayas comprendido.</li>
+
+                <li><strong>Vuelve a explicarlo:</strong>Expón el tema como si se lo enseñaras a un niño, utilizando palabras fáciles de entender.</li>  
+                
+            </ol> 
+        </div>
+
+                </div>  
+            </article> 
+
+
+
+
+
+
+
+
+        <!-- bloque de la tecnica 6 -->
+            <article class="bloque-tecnica">
+
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">6</span> 
+                    <h2> Flashcards </h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica"> 
+
+                    <!-- columna de la definicion --> 
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p>
+                        Las flashcards (o tarjetas de memoria/estudio) son pequeñas fichas con información
+                        organizada en dos caras: en el anverso se escribe una pregunta, concepto,
+                        palabra clave o fórmula, y en el reverso se coloca su respuesta o explicación. 
+                        </p>
+                    </div>
+                    
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/flashcard.jpg') }}"
+                            alt="Ejemplo de metodo Cornell"
+                        >
+                    </div>
+
+                <!-- columna de aplicacion -->
+                    <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Frente (Pregunta/Concepto):</strong>Escribe una pregunta clara, un término específico, un símbolo o un "hueco".</li>
+
+                <li><strong>Dorso (Respuesta):</strong>Coloca una respuesta corta, directa y sintética. No copies párrafos enteros de un libro</li> 
+
+            </ol>  
+                <p>Usa imágenes o icono el cerebro procesa y recuerda mucho mejor los estímulos visuales que el texto plano.
+                    puedes crearlas a mano o usar herramientas digitales como Canva
+                </p>
+                <br>
+
+                <p><strong>Regla de oro: Una sola idea por tarjeta</strong></p>    
+
+            </article> 
+
+
+
+
+
+
+
+
+
+
+            <!-- bloque de la tecnica 7 -->
+            <article class="bloque-tecnica">
+
+                <!-- numero y nombre de la tecnica -->
+                <div class="encabezado-tecnica">
+                    <span class="numero-tecnica">7</span> 
+                    <h2> Resumen </h2>
+                </div>
+
+                <!-- columnas de la tecnica -->
+                <div class="contenido-tecnica"> 
+
+                    <!-- columna de la definicion --> 
+                    <div class="definicion-tecnica">
+                        <h3>Definición:</h3>
+
+                        <p> Un resumen es una exposición breve, fiel y objetiva que sintetiza
+                            las ideas principales de un texto, discurso o material audiovisual, 
+                            reduciendo su extensión original generalmente a un 25 % o entre una
+                            quinta y una tercera parte sin perder el sentido ni el orden lógico                        </p>
+                    </div>
+                    
+                    <!-- columna de la imagen -->
+                    <div class="imagen-tecnica">
+                        <img
+                            src="{{ url_for('static', filename='img/res.jpg') }}"
+                            alt="Ejemplo de metodo Cornell"
+                        >
+                    </div>
+
+                <!-- columna de aplicacion -->
+                    <div class="aplicacion-tecnica">
+                    <!-- ventana desplegable -->
+    <details class="ventana-desplegable">
+
+        <summary>¿Cómo lo aplico? </summary>
+
+        <div class="informacion-extra">
+
+            <h4>Continúa con los siguientes pasos:</h4>
+
+            <ol>  
+                <li><strong>Lee el texto:</strong>Comprende el tema e identifica las ideas más importantes.</li>
+
+                <li><strong>Subraya las ideas clave:</strong>Selecciona la información necesaria y elimina los detalles que no sean importantes.</li> 
+                <li><strong>Redacta el resumen:</strong>Escribe las ideas principales con tus propias palabras, de forma breve y ordenada.</li> 
+
+            </ol>  
+
+            </article> 
+
+
+
+
+        </div>
+
+                </div>  
+                
+                
+
+
+
+
+                <div>
+                <section class="concepto"> 
+                <!-- tabla que acomoda el texto y la imagen -->
+                <table class="tabla-concepto">
+                    <tr>
+
+                        <!-- columna izquierda con el concepto -->
+                        <td class="texto-concepto"> 
+                            <p> Las técnicas de estudio mencionadas son algunas de la gran cantidad que existen.
+                                Será trabajo del alumno conocerlas y aplicarlas, para luego ir descartando 
+                                las que no le sirven y utilizar las que sí le son útiles para su aprendizaje. 
+                                Estas técnicas son beneficiosas para cualquier alumno,
+                                dado que mejora su rendimiento y puede obtener mejores resultados en menos tiempo.
+                                <strong>¡¡ USA LA QUE MEJOR TE FUNCIONE !! </strong></p>  
+                        </td> 
+                    </tr>
+
+                </table>
+
+                    <td>
+                </section> 
+                </div>
+
+    </main>  
+<footer>
+
+    <p class="pie">
+        STUDYHABITS - HÁBITOS QUE IMPULSAN TU APRENDIZAJE
+    </p>
+
+    <section class="fuentes">
+
+        <h3>FUENTES CONSULTADAS</h3>
+
+        <ul>
+            <li>
+                Capacitarte. (s. f.). ¿Qué son las técnicas de estudio y cuáles existen?
+                <a href="https://www.capacitarte.org/blog/nota/que-son-las-tecnicas-de-estudio-mejores">
+                Capacitarte
+                </a>
+            </li>
+
+            <li>
+                Educaweb. (s. f.). Las 9 técnicas de estudio más eficaces.
+                <a href="https://www.educaweb.com/contenidos/educativos/tecnicas-estudio/descubre-algunas-formas-estudiar-mas-eficaces/">
+                Educaweb
+                </a>
+            </li>
+
+            <li>
+                Peña, C. (2025, 2 de octubre). 10 técnicas de estudio que pueden potenciar tu aprendizaje. Tecnológico de Monterrey.
+                <a href="https://conecta.tec.mx/es/noticias/nacional/educacion/10-tecnicas-de-estudio-que-pueden-potenciar-tu-aprendizaje">
+                Tecnológico de Monterrey
+                </a>
+            </li>
+
+            <li>
+                Santander Universidades. (2023, 6 de noviembre). Técnica Feynman: logra estudiar de forma efectiva. Santander Open Academy.
+                <a href="https://www.santanderopenacademy.com/es/blog/tecnica-feynman.html">
+                Santander Open Academy
+                </a>
+            </li>
+
+            <li>
+                Todoist. (s. f.). La técnica Pomodoro: por qué funciona y cómo ponerla en práctica.
+                <a href="https://www.todoist.com/es/productivity-methods/pomodoro-technique">
+                Todoist
+                </a>
+            </li>
+        </ul>
+
+    </section>
+
+</footer>
+
+</body>  
+
+</html>                                                                                                                                                                                                                                                                                                                                                                                                
+
+
+
+
+
+
+
+
+
+
+

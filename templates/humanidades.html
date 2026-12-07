@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hábitos de estudio | Humanidades CECYTEM</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='stylessss.css') }}">
+</head>
+<body>
+    <header class="portada">
+        <p class="etiqueta">StudyHabits</p>
+
+        <h1>HÁBITOS DE ESTUDIO</h1>
+
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+
+        <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="presentacion">
+            <div class="contenedor presentacion-contenido">
+                <div>
+                    <p class="sobrelinea">HUMANIDADES · TERCER SEMESTRE · GUÍA DE ESTUDIO</p>
+                    <h2>Estudiar Humanidades también es aprender a pensar</h2>
+                    <p>En esta materia leemos, analizamos ideas y compartimos lo que pensamos. Un buen hábito de estudio ayuda a comprender las lecturas, recordar lo visto en clase y explicar nuestras ideas con claridad.</p>
+                    <p>No necesitas estudiar todo en una sola noche. Organizarte, repasar poco a poco y descansar también forman parte de aprender.</p>
+                </div>
+                <figure>
+                    <img src="{{ url_for('static', filename='filo.png') }}" alt="Ilustración relacionada con el pensamiento">
+                    <figcaption>Leer, reflexionar y relacionar ideas son parte del estudio de Humanidades.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <div class="contenedor">
+                <p class="sobrelinea">HUMANIDADES · PENSAR, INTERPRETAR Y DIALOGAR</p>
+                <h2>¿Qué estudia Humanidades?</h2>
+                <p class="introduccion">Humanidades invita a comprender cómo las personas construyen ideas, valores, formas de convivencia y explicaciones sobre el mundo. En clase, las lecturas y preguntas pueden relacionarse con la filosofía, la ética, la cultura, la historia y la experiencia cotidiana. Consulta siempre los temas y materiales que indique tu docente para este parcial.</p>
+
+                <p class="introduccion">Estudiar estos temas no consiste únicamente en aprender definiciones. También implica observar quién propone una idea, en qué circunstancias surgió, qué razones la sostienen y cómo se relaciona con otras experiencias. Por eso, una buena respuesta puede incluir más de una perspectiva, siempre que expliques con claridad tus razones.</p>
+
+                <div class="temas-humanidades">
+                    <article class="tema-humanidades">
+                        <img src="{{ url_for('static', filename='pens1.png') }}" alt="Collage sobre filosofía y preguntas acerca del conocimiento">
+                        <div>
+                            <h3>Preguntar y reflexionar</h3>
+                            <p>Explora preguntas como: ¿qué significa vivir bien?, ¿cómo sabemos si algo es verdadero? y ¿qué hace justa una decisión? No siempre hay una sola respuesta; importa explicar cómo llegaste a ella.</p>
+                        </div>
+                    </article>
+                    <article class="tema-humanidades">
+                        <img src="{{ url_for('static', filename='pens2.png') }}" alt="Estudiantes leyendo y dialogando sobre ideas">
+                        <div>
+                            <h3>Comprender distintas perspectivas</h3>
+                            <p>Una misma situación puede interpretarse de varias maneras. Escucha las razones de otras personas, identifica en qué coinciden o difieren y responde a las ideas con respeto.</p>
+                        </div>
+                    </article>
+                    <article class="tema-humanidades">
+                        <img src="{{ url_for('static', filename='pens3.png') }}" alt="Collage visual de filosofía, arte y humanidades">
+                        <div>
+                            <h3>Interpretar textos y expresiones culturales</h3>
+                            <p>Al leer un texto o analizar una imagen, reconoce su tema, el contexto que presenta, las ideas que comunica y las preguntas que deja abiertas. Justifica tu interpretación con detalles.</p>
+                        </div>
+                    </article>
+                    <article class="tema-humanidades">
+                        <img src="{{ url_for('static', filename='pens4.png') }}" alt="Dos manos que se acercan como símbolo de encuentro y convivencia">
+                        <div>
+                            <h3>Relacionar ideas con la vida común</h3>
+                            <p>Piensa cómo conceptos como identidad, libertad, responsabilidad y convivencia aparecen en la escuela, la familia y la comunidad. Usa ejemplos concretos para explicar tus conclusiones.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="actividad-humanidades">
+                    <h3>Prueba esta guía al estudiar una lectura</h3>
+                    <ol>
+                        <li><strong>Identifica:</strong> ¿cuál es el tema y qué pregunta intenta responder el texto?</li>
+                        <li><strong>Explica:</strong> ¿qué idea principal propone el autor y qué razones ofrece?</li>
+                        <li><strong>Examina:</strong> ¿qué ejemplo apoya esa idea?, ¿qué dudas o puntos de vista alternativos encuentras?</li>
+                        <li><strong>Relaciona:</strong> ¿cómo se conecta con un concepto visto en clase o una situación cotidiana?</li>
+                        <li><strong>Argumenta:</strong> escribe tu postura en pocas líneas y apóyala con razones, no solo con una opinión.</li>
+                    </ol>
+                </aside>
+
+                <h3 class="subtitulo-seccion">Conceptos para observar en clase y en la vida cotidiana</h3>
+                <div class="herramientas-estudio">
+                    <article>
+                        <h3>Ética y responsabilidad</h3>
+                        <p>La reflexión ética ayuda a analizar decisiones y sus consecuencias para uno mismo y para otras personas. Al revisar un caso, identifica quiénes participan, qué valores están en juego, qué opciones existen y a quién puede afectar cada una. Después explica qué decisión consideras más razonable y por qué.</p>
+                    </article>
+                    <article>
+                        <h3>Identidad y cultura</h3>
+                        <p>La identidad se construye a partir de experiencias, relaciones, ideas y pertenencias que pueden cambiar con el tiempo. La cultura incluye prácticas, símbolos, conocimientos y formas de expresión que las personas comparten y transforman. Evita generalizar: dentro de una comunidad también hay diferencias y distintas maneras de vivir.</p>
+                    </article>
+                    <article>
+                        <h3>Convivencia y comunidad</h3>
+                        <p>La vida en común requiere acuerdos, diálogo y consideración de derechos y responsabilidades. Para analizar un problema de convivencia, describe la situación sin insultos, escucha a quienes están involucrados, distingue necesidades de suposiciones y propone alternativas que puedan discutirse.</p>
+                    </article>
+                </div>
+                <p class="introduccion nota-humanidades">Estos conceptos son ejemplos generales para orientar el estudio; no sustituyen los contenidos específicos del curso. Puedes convertirlos en preguntas para tus apuntes: ¿qué significa este concepto en la lectura?, ¿qué ejemplo dio el docente?, ¿con qué otro concepto se relaciona?</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="sobrelinea">ÉTICA · FUNDAMENTOS PARA REFLEXIONAR SOBRE LAS ACCIONES</p>
+                <h2>¿Qué hace que una decisión sea ética?</h2>
+                <p class="introduccion">La ética es una reflexión filosófica sobre cómo actuar y sobre las razones que permiten considerar una acción buena, justa o responsable. No se limita a repetir una regla: examina quiénes pueden verse afectados, qué valores están en juego y si las razones que justifican una decisión son defendibles.</p>
+                <p class="introduccion">Para empezar, distingue dos preguntas: la moral describe normas y valores que orientan la conducta de personas o comunidades; la ética analiza críticamente esas normas y pregunta por qué deberían aceptarse. Una costumbre o una regla vigente puede examinarse con argumentos, especialmente si afecta la dignidad o los derechos de alguien.</p>
+
+                <div class="etica-grid">
+                    <article class="etica-card">
+                        <h3>Ética de la virtud</h3>
+                        <p>Asociada, entre otros, con Aristóteles, se fija en el carácter y en los hábitos que ayudan a vivir bien con otras personas. Pregunta: ¿qué haría alguien prudente, justo y responsable en esta situación?</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Ética del deber</h3>
+                        <p>En la propuesta de Kant, importan los principios que guían la acción y el respeto a cada persona. Pregunta: ¿podría aceptar que todas las personas actuaran según esta regla?, ¿estoy tratando a alguien solo como un medio?</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Ética de las consecuencias</h3>
+                        <p>En enfoques consecuencialistas, se consideran los efectos previsibles de las opciones en el bienestar de quienes participan. Pregunta: ¿a quién beneficia o perjudica cada alternativa, ahora y después?</p>
+                    </article>
+                </div>
+
+                <aside class="actividad-humanidades">
+                    <h3>Idea clave para estudiar</h3>
+                    <p>Estas perspectivas ayudan a formular preguntas distintas; no son una receta automática ni siempre conducen a la misma respuesta. En una tarea, explica qué enfoque usas, qué razones aporta y qué límites encuentras.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <div class="contenedor">
+                <p class="sobrelinea">CRITERIOS MORALES · VALORAR DECISIONES Y CONDUCTAS</p>
+                <h2>Criterios para analizar una acción</h2>
+                <p class="introduccion">Un criterio moral es una razón que usamos para valorar si una conducta es aceptable. Para aplicarlo con cuidado, describe primero los hechos y separa lo que sabes de lo que supones. Después compara alternativas: una buena intención importa, pero también cuentan el trato a las personas y los efectos previsibles.</p>
+
+                <div class="etica-grid">
+                    <article class="etica-card">
+                        <h3>Razones e intención</h3>
+                        <p>¿Qué quería lograr la persona? ¿Su propósito es claro y puede justificarse? La intención aporta información, aunque no borra el daño que una acción pudiera causar.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Consecuencias y cuidado</h3>
+                        <p>Identifica quiénes reciben beneficios o daños y si los efectos pueden durar. Considera a las personas con menos poder para expresar sus necesidades.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Dignidad y autonomía</h3>
+                        <p>Pregunta si se respeta la voz, privacidad y capacidad de decisión de cada persona. Evita justificar humillaciones, amenazas o discriminación como si fueran simples preferencias.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Justicia y coherencia</h3>
+                        <p>¿Se aplican reglas semejantes en situaciones semejantes? ¿La distribución de responsabilidades y beneficios es razonable? Prueba cambiar los papeles para revisar si tu criterio sigue siendo defendible.</p>
+                    </article>
+                </div>
+
+                <aside class="actividad-humanidades">
+                    <h3>Analiza un caso escolar</h3>
+                    <p>En el chat del grupo comparten una foto con posibles respuestas de una evaluación. Antes de decidir qué hacer, responde:</p>
+                    <ol>
+                        <li>¿Qué hechos conoces y qué necesitas confirmar?</li>
+                        <li>¿A quiénes afecta usar, reenviar o detener la difusión de la imagen?</li>
+                        <li>¿Qué criterios de honestidad, justicia, privacidad y responsabilidad aplicarías?</li>
+                        <li>¿Qué alternativa puedes justificar con razones y de acuerdo con las indicaciones de tu docente?</li>
+                    </ol>
+                </aside>
+                <p class="introduccion nota-humanidades">La legalidad y la moralidad se relacionan, pero no son idénticas: una regla legal establece obligaciones dentro de un marco jurídico; la reflexión ética también pregunta si una norma es justa y cómo afecta a las personas.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="sobrelinea">MORAL · VALORES, NORMAS Y RESPONSABILIDAD</p>
+                <h2>Fundamentos de la moral</h2>
+                <p class="introduccion">La moral reúne valores, normas y juicios con los que las personas orientan y evalúan la conducta. Se aprende en la convivencia y cambia entre contextos y épocas, pero eso no impide discutirla: podemos pedir razones, reconocer daños y cuestionar prácticas injustas.</p>
+
+                <div class="etica-grid">
+                    <article class="etica-card">
+                        <h3>Valores y normas</h3>
+                        <p>Valores como el respeto, la honestidad y la justicia expresan aquello que consideramos importante. Las normas traducen algunos valores en pautas concretas; conviene preguntar a quién protegen, cómo se aplican y si admiten una justificación razonable.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Libertad y responsabilidad</h3>
+                        <p>Para atribuir responsabilidad, considera qué sabía la persona, qué opciones tenía y si actuó libremente. La responsabilidad también implica reconocer consecuencias, reparar daños cuando sea posible y aprender de los errores.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Conciencia y razones</h3>
+                        <p>La conciencia moral ayuda a juzgar las propias acciones, pero puede equivocarse o estar influida por prejuicios. Contrasta tu juicio con información, argumentos y las perspectivas de quienes resultan afectados.</p>
+                    </article>
+                </div>
+
+                <div class="ejemplo-argumento">
+                    <h3>Distinción útil: moral y ética</h3>
+                    <p><strong>Moral:</strong> “En mi grupo se acostumbra repartir las tareas de esta manera”. <strong>Ética:</strong> “¿El reparto es justo?, ¿todas las personas pueden participar?, ¿qué razones sostienen el acuerdo?”. La primera identifica una práctica; la segunda la examina y puede proponer cambios argumentados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <div class="contenedor">
+                <p class="sobrelinea">ÉTICA Y POLÍTICA · JUSTICIA, PODER Y VIDA EN COMÚN</p>
+                <h2>De las decisiones personales a los asuntos públicos</h2>
+                <p class="introduccion">La política organiza la vida en común mediante decisiones, instituciones, leyes y formas de participación. La ética y la política se relacionan porque esas decisiones distribuyen derechos, responsabilidades, recursos y poder. La pregunta ya no es solo “¿qué debo hacer?”, sino también “¿qué reglas e instituciones permiten convivir con justicia?”.</p>
+
+                <div class="etica-grid">
+                    <article class="etica-card">
+                        <h3>Justicia y derechos</h3>
+                        <p>Examina si las reglas protegen la dignidad y los derechos de las personas y si reparten cargas y beneficios de manera justificable. La justicia se aplica tanto a acciones individuales como a leyes e instituciones.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Bien común y diferencias</h3>
+                        <p>Una decisión pública debe considerar necesidades compartidas y diferencias entre grupos. El bien común no significa que todas las personas piensen igual: requiere debatir cómo atender desacuerdos sin excluir a quienes serán afectados.</p>
+                    </article>
+                    <article class="etica-card">
+                        <h3>Participación y responsabilidad</h3>
+                        <p>Dialogar, escuchar argumentos, pedir información y exigir que quienes deciden expliquen sus razones son formas de participación. También importa observar quién pudo intervenir y quién quedó fuera del proceso.</p>
+                    </article>
+                </div>
+
+                <aside class="actividad-humanidades">
+                    <h3>Aplica la relación entre ética y política</h3>
+                    <p>Imagina que la escuela revisa una regla sobre el uso de celulares durante la jornada. Analiza el propósito de la norma, a quiénes afecta, qué derechos y responsabilidades intervienen, si se aplicaría de manera equitativa y cómo podría escucharse a la comunidad antes de decidir. No basta con decir si estás a favor o en contra: sustenta tu postura con razones.</p>
+                </aside>
+                <p class="introduccion nota-humanidades">Para el parcial, relaciona estos conceptos con las lecturas, ejemplos y definiciones que trabaje tu docente. Las preguntas y casos de esta guía son apoyos para estudiar, no un temario oficial ni una única respuesta correcta.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="sobrelinea">PENSAMIENTO CRÍTICO · CONSTRUIR UNA POSTURA</p>
+                <h2>Argumenta tus ideas y escucha otras perspectivas</h2>
+                <p class="introduccion">Argumentar no es discutir para vencer a alguien: es presentar una postura, explicar por qué la sostienes y considerar con cuidado las razones de otras personas. En Humanidades, el diálogo ayuda a examinar ideas y a revisar nuestras propias conclusiones.</p>
+
+                <div class="argumento">
+                    <h3>Una estructura útil para responder una pregunta</h3>
+                    <ol>
+                        <li><strong>Postura:</strong> responde de forma directa a la pregunta.</li>
+                        <li><strong>Razón:</strong> explica por qué piensas eso.</li>
+                        <li><strong>Apoyo:</strong> utiliza una idea de la lectura, un ejemplo pertinente o un concepto trabajado en clase.</li>
+                        <li><strong>Matiz:</strong> reconoce una objeción o una situación que podría cambiar tu respuesta.</li>
+                        <li><strong>Conclusión:</strong> retoma tu postura y explica qué aprendiste al considerar otras razones.</li>
+                    </ol>
+                </div>
+
+                <div class="ejemplo-argumento">
+                    <h3>Ejemplo breve</h3>
+                    <p><strong>Pregunta:</strong> ¿Por qué conviene escuchar distintas opiniones al tomar una decisión en equipo?</p>
+                    <p><strong>Respuesta:</strong> Escuchar distintas opiniones puede ayudar a tomar una decisión más razonada, porque permite conocer necesidades y argumentos que una sola persona quizá no había considerado. Por ejemplo, al organizar un trabajo, acordar responsabilidades después de escuchar al equipo puede hacer más claro el plan. Esto no significa que todas las propuestas sean igualmente adecuadas: hay que compararlas con criterios y razones.</p>
+                </div>
+
+                <aside class="actividad-humanidades">
+                    <h3>Evalúa una fuente antes de usarla</h3>
+                    <ul>
+                        <li>¿Quién escribió o publica la información y qué experiencia tiene sobre el tema?</li>
+                        <li>¿Presenta razones, ejemplos o referencias que puedas revisar?</li>
+                        <li>¿Distingue hechos de opiniones y explica el contexto?</li>
+                        <li>¿Puedes contrastar la idea con otra fuente confiable o con el material de clase?</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="sobrelinea">01 · HAZ UN PLAN SENCILLO</p>
+                <h2>Organiza tu tiempo y tu espacio</h2>
+                <p class="introduccion">Tener claro qué vas a hacer ayuda a empezar y evita que el estudio se convierta en una tarea interminable.</p>
+
+                <div class="organizacion">
+                    <div class="pasos">
+                        <h3>Antes de estudiar</h3>
+                        <ol>
+                            <li><strong>Elige una meta concreta:</strong> por ejemplo, leer una parte del texto o resumir los apuntes de una clase.</li>
+                            <li><strong>Prepara tus materiales:</strong> ten cerca el cuaderno, la lectura, lápices y agua.</li>
+                            <li><strong>Busca un lugar cómodo:</strong> elige una mesa con buena luz y reduce el ruido y las distracciones.</li>
+                            <li><strong>Haz una pausa al terminar:</strong> descansa un poco y apunta qué necesitas repasar después.</li>
+                        </ol>
+                    </div>
+
+                    <aside class="horario">
+                        <h3>Ejemplo de una semana</h3>
+                        <p>No es un horario obligatorio: cambia los días y el tiempo según tus clases y actividades.</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Día</th>
+                                    <th>Actividad de estudio</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Después de clase</td>
+                                    <td>Ordenar apuntes y anotar dudas.</td>
+                                </tr>
+                                <tr>
+                                    <td>Otro día</td>
+                                    <td>Leer el material y marcar ideas principales.</td>
+                                </tr>
+                                <tr>
+                                    <td>Más adelante</td>
+                                    <td>Repasar sin mirar el cuaderno y comprobar lo aprendido.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <div class="contenedor">
+                <p class="sobrelinea">02 · COMPRENDE, NO SOLO MEMORICES</p>
+                <h2>Lee, toma apuntes y repasa</h2>
+                <p class="introduccion">En Humanidades es importante entender qué dice una idea, cómo se relaciona con otras y qué razones la acompañan.</p>
+
+                <div class="guia-estudio">
+                    <div class="guia-paso">
+                        <span>1</span>
+                        <div>
+                            <h3>Al leer</h3>
+                            <p>Revisa el título para reconocer el tema. Lee por partes y, al terminar cada una, piensa cuál es su idea principal. Subraya solo las palabras o frases que te ayuden a recordarla.</p>
+                        </div>
+                    </div>
+                    <div class="guia-paso">
+                        <span>2</span>
+                        <div>
+                            <h3>Al tomar apuntes</h3>
+                            <p>Anota la fecha y el tema. Separa conceptos, explicaciones y ejemplos; no intentes copiar cada palabra de la clase. Deja un espacio para completar lo que necesites revisar.</p>
+                        </div>
+                    </div>
+                    <div class="guia-paso">
+                        <span>3</span>
+                        <div>
+                            <h3>Al repasar</h3>
+                            <p>Cierra el cuaderno y escribe lo que recuerdas. Después compara con tus apuntes, corrige errores y vuelve a estudiar las partes que todavía no puedes explicar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <blockquote>
+                    <p>Si puedes explicar una idea con tus propias palabras y dar un ejemplo, probablemente la comprendiste mejor que si solo la repetiste de memoria.</p>
+                </blockquote>
+
+                <div class="consejo-extra">
+                    <h3>Un método sencillo para explicar una idea</h3>
+                    <p>Escribe el concepto, explícalo en una o dos oraciones y añade un ejemplo de clase o de la vida diaria. Si no encuentras cómo explicarlo, revisa la lectura o pregunta a tu docente.</p>
+                </div>
+
+                <div class="herramientas-estudio">
+                    <article>
+                        <h3>Repaso espaciado</h3>
+                        <p>En vez de concentrar todo el repaso en una sola sesión, vuelve a los conceptos en distintos momentos. Al iniciar, intenta recordarlos sin consultar tus notas y luego comprueba qué necesitas corregir.</p>
+                    </article>
+                    <article>
+                        <h3>Preguntas y tarjetas</h3>
+                        <p>Convierte tus apuntes en preguntas. En una tarjeta escribe el concepto o la pregunta al frente; atrás coloca una explicación con tus propias palabras y un ejemplo. Responde antes de voltear la tarjeta.</p>
+                    </article>
+                    <article>
+                        <h3>Cuadro comparativo</h3>
+                        <p>Cuando estudies dos posturas, compara qué pregunta responde cada una, qué razones ofrece, en qué coinciden y en qué se diferencian. Incluye la fuente o lectura de cada idea para no confundirlas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="sobrelinea">03 · LLEGA CON CONFIANZA</p>
+                <h2>Prepárate para el primer parcial</h2>
+                <p class="introduccion">Repasar con tiempo permite detectar dudas y estudiar sin prisas. Basa tu preparación en los apuntes, lecturas y temas que indicó tu docente.</p>
+
+                <div class="plan-parcial">
+                    <div>
+                        <h3>Una ruta de repaso</h3>
+                        <ol class="ruta">
+                            <li><strong>Reúne</strong> tus apuntes, lecturas y actividades del semestre.</li>
+                            <li><strong>Divide</strong> el material en partes pequeñas y distribúyelas en varios días.</li>
+                            <li><strong>Recuerda</strong> las ideas sin mirar tus notas; después revisa qué te faltó.</li>
+                            <li><strong>Aclara</strong> las dudas con tus materiales o con tu docente antes del examen.</li>
+                            <li><strong>Descansa</strong> la noche anterior y prepara con tiempo lo que llevarás.</li>
+                        </ol>
+                    </div>
+                    <aside class="recordatorio">
+                        <h3>Revisa antes del examen</h3>
+                        <ul>
+                            <li>¿Puedo explicar las ideas principales?</li>
+                            <li>¿Comprendo las palabras y conceptos importantes?</li>
+                            <li>¿Puedo relacionar mis apuntes con las lecturas?</li>
+                            <li>¿Sé qué dudas necesito preguntar?</li>
+                        </ul>
+                    </aside>
+                </div>
+
+                <p class="cierre">Estudiar mejor no significa estudiar todo el día: significa avanzar con constancia, entender lo que lees y darte tiempo para repasar.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <p>Hábitos de estudio · Humanidades · Tercer semestre · Primer parcial · CECYTEM</p>
+            <section class="fuentes" aria-labelledby="titulo-fuentes">
+                <h2 id="titulo-fuentes">Fuentes de información</h2>
+                <ol class="referencias">
+                    <li>Kraut, R. (2001, rev. 2026). <em>Aristotle’s ethics</em>. The Stanford Encyclopedia of Philosophy. <a href="https://plato.stanford.edu/entries/aristotle-ethics/" target="_blank" rel="noopener noreferrer">Ética de Aristóteles</a></li>
+                    <li>Johnson, R. y Cureton, A. (2004, rev. 2025). <em>Kant’s moral philosophy</em>. The Stanford Encyclopedia of Philosophy. <a href="https://plato.stanford.edu/entries/kant-moral/" target="_blank" rel="noopener noreferrer">Filosofía moral de Kant</a></li>
+                    <li>Fiala, A. (s. f.). <em>Political philosophy: Methodology</em>. Internet Encyclopedia of Philosophy. <a href="https://iep.utm.edu/polphil/" target="_blank" rel="noopener noreferrer">Filosofía política</a></li>
+                    <li>Stanford Encyclopedia of Philosophy. (2017, rev. 2026). <em>Justice</em>. <a href="https://plato.stanford.edu/entries/justice/" target="_blank" rel="noopener noreferrer">Justicia</a></li>
+                    <li>Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. y Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. <em>Psychological Science in the Public Interest, 14</em>(1), 4–58. <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/1529100612453266</a></li>
+                    <li>Hitchcock, D. (2022). Critical thinking. En E. N. Zalta y U. Nodelman (Eds.), <em>The Stanford encyclopedia of philosophy</em> (Winter 2022 ed.). Metaphysics Research Lab, Stanford University. <a href="https://plato.stanford.edu/archives/win2022/entries/critical-thinking/" target="_blank" rel="noopener noreferrer">https://plato.stanford.edu/archives/win2022/entries/critical-thinking/</a></li>
+                    <li>Subsecretaría de Educación Media Superior. (s. f.). <em>Educación Media Superior</em>. Secretaría de Educación Pública. Recuperado el 2 de noviembre de 2026 de <a href="https://educacionmediasuperior.sep.gob.mx/" target="_blank" rel="noopener noreferrer">https://educacionmediasuperior.sep.gob.mx/</a></li>
+                </ol>
+                <p>Las explicaciones, preguntas y ejemplos de esta página son una guía didáctica general. No representan un temario oficial del CECYTEM: confirma los contenidos del primer parcial con tu docente y tus materiales de clase. Las imágenes corresponden a archivos incluidos en el proyecto; no se proporcionaron datos de autoría o procedencia.</p>
+            </section>
+        </div>
+    </footer>
+</body>
+</html>

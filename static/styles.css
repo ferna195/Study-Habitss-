@@ -1,0 +1,644 @@
+html {
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #77addf;
+    color: #102554;
+    line-height: 1.7;
+}
+
+/* Portada */
+.portada {
+    background: linear-gradient(135deg, #1746c8, #102554);
+    padding: 45px 8% 0;
+    border-bottom: 6px solid #8db5ff;
+    color: white;
+}
+
+.etiqueta {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.portada h1 {
+    margin: 12px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    margin: 0 0 30px;
+    color: #e1eaff;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* Menú de navegación */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+}
+
+.menu a {
+    padding: 8px 15px;
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #dce8ff;
+    color: #102554;
+}
+/* Ternina el pie de pagina */
+
+
+/* Comienzan los estilos de mi pagina princpal */
+/* Introducción y tarjetas */
+.principal {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+    margin: 30px 5%;
+    align-items: stretch;
+}
+
+.intro,
+.apartado-info,
+.contenido .objetivo,
+.caracteristicas {
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dce8ff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(16, 37, 84, 0.08);
+}
+
+.intro {
+    border-top: 5px solid #1746c8;
+}
+
+.intro h2,
+
+.apartado-info h2,
+.objetivo h2,
+.caracteristicas h2 {
+    margin-top: 0;
+    color: #1746c8;
+}
+
+.intro p,
+.apartado-info p,
+.objetivo p {
+    color: #334155;
+}
+
+/* Tarjetas de la derecha */
+.informacion-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.apartado-info {
+    flex: 1;
+    border-left: 5px solid #8db5ff;
+}
+
+/* Sección con imagen */
+.contenido {
+    display: flex;
+    gap: 25px;
+    margin: 30px 5%;
+    align-items: stretch;
+}
+
+.contenido .objetivo,
+.contenido .imagen-fondo {
+    width: 50%;
+    min-width: 0;
+}
+
+.contenido .objetivo {
+    margin: 0;
+}
+
+.contenido .imagen-fondo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Características */
+.caracteristicas {
+    margin: 30px 5%;
+}
+
+.caracteristica {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.caracteristica img {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.caracteristica h3 {
+    margin: 0 0 5px;
+    color: #17336b;
+}
+
+.caracteristica p {
+    margin: 0;
+    color: #334155;
+    font-size: 14px;
+}
+/* VIDEOS EDUCATIVOS */
+/* SECCIÓN DE VIDEOS */
+.seccion-videos {
+    margin: 30px 5%;
+    padding: 25px;
+    background-color: rgb(201, 216, 248);
+    border: 1px solid #dce8ff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(16, 37, 84, 0.08);
+}
+
+.seccion-videos h2 {
+    margin-top: 0;
+    color: #092571;
+    text-align: center;
+}
+
+.descripcion-videos {
+    color: #334155;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Acomoda los videos horizontalmente */
+.contenedor-videos {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* Cada tarjeta ocupa la mitad del espacio */
+.video {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    background-color: #f4f7ff;
+    border: 1px solid #dce8ff;
+    border-radius: 10px;
+}
+
+/* Títulos de los videos */
+.video h3 {
+    margin-top: 0;
+    color: #17336b;
+    text-align: center;
+    font-size: 17px;
+}
+
+/* Reproductores MP4 */
+.video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #000;
+    border-radius: 8px;
+}
+
+/* ========================================= */
+/* SECCIÓN DE ASIGNATURAS */
+/* Contenedor principal de las tres materias */
+/* ========================================= */
+
+.asignaturas {
+    margin: 30px 5%;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce8ff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(16, 37, 84, 0.08);
+}
+
+/* Título principal de la sección */
+
+.titulo-asignaturas {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1746c8;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Texto introductorio debajo del título */
+
+.descripcion-asignaturas {
+    margin-bottom: 30px;
+    color: #334155;
+    text-align: center;
+}
+
+
+/* ========================================= */
+/* DISTRIBUCIÓN DE LAS TRES TARJETAS */
+/* ========================================= */
+
+.contenedor-asignaturas {
+    display: grid;
+
+    /* Tres columnas del mismo tamaño */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* ========================================= */
+/* DISEÑO INDIVIDUAL DE CADA TARJETA */
+/* ========================================= */
+
+.tarjeta-asignatura {
+    display: flex;
+    flex-direction: column;
+
+    padding: 22px;
+    background-color: #bfe0fe;
+    border: 1px solid #dce8ff;
+    border-top: 5px solid #1746c8;
+    border-radius: 12px;
+
+    /* Transición suave al pasar el cursor */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efecto visual al pasar el cursor */
+
+.tarjeta-asignatura:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(16, 37, 84, 0.12);
+}
+
+/* Títulos de Matemáticas, Humanidades e Inglés */
+
+.tarjeta-asignatura h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #05487f;
+    font-size: 22px;
+    text-align: center;
+}
+
+/* Descripción de cada materia */
+
+.tarjeta-asignatura p {
+    color: #334155;
+    font-size: 14px;
+    text-align: justify;
+}
+
+
+/* LISTAS DE CONSEJOS DE ESTUDIO */
+
+
+.tarjeta-asignatura ul {
+    padding-left: 22px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    color: #334155;
+}
+
+/* Separación entre cada consejo */
+
+.tarjeta-asignatura li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+/* ========================================= */
+/* IMÁGENES AL FINAL DE CADA TARJETA */
+/* ========================================= */
+
+.imagen-asignatura {
+    display: block;
+    width: 100%;
+    height: 190px;
+
+    /* Muestra la imagen completa sin recortarla */
+    object-fit: contain;
+
+    margin-top: auto;
+    border-radius: 9px;
+    border: 1px solid #dce8ff;
+
+    /* Fondo para los espacios sobrantes */
+    background-color: #ffffff;
+}
+/* =========================================
+   CONCLUSIÓN GENERAL - STUDYHABITS
+========================================= */
+
+/* CONTENEDOR PRINCIPAL */
+
+.conclusion {
+    background: linear-gradient(
+        135deg,
+        #77addf);
+
+    padding: 60px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   ENCABEZADO PRINCIPAL
+========================================= */
+
+.conclusion-encabezado {
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 45px;
+    padding: 25px 20px;
+}
+
+.conclusion-encabezado h2 {
+    font-size: 34px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.conclusion-encabezado p {
+    font-size: 18px;
+    color: #e8f2ff;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   TARJETAS DE CADA APARTADO
+========================================= */
+
+.conclusion-bloque {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 35px;
+
+    max-width: 1250px;
+    margin: 0 auto 35px;
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+
+    box-sizing: border-box;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+
+.conclusion-bloque:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* Última tarjeta */
+
+.conclusion-bloque:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   POSICIÓN ALTERNADA
+========================================= */
+
+/* Texto izquierda - imagen derecha */
+
+.conclusion-bloque {
+    flex-direction: row;
+}
+
+/* Imagen izquierda - texto derecha */
+
+.conclusion-bloque.invertido {
+    flex-direction: row-reverse;
+}
+
+
+/* =========================================
+   CONTENEDOR DE TEXTOS
+========================================= */
+
+.conclusion-texto {
+    flex: 1.2;
+    min-width: 0;
+}
+
+/* Subtítulos */
+
+.conclusion-texto h3 {
+    color: #225b92;
+    font-size: 26px;
+    font-weight: 700;
+
+    margin-top: 0;
+    margin-bottom: 22px;
+
+    line-height: 1.4;
+}
+
+/* Párrafos */
+
+.conclusion-texto p {
+    font-size: 17px;
+    color: #333333;
+    line-height: 1.9;
+
+    text-align: justify;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* Último párrafo */
+
+.conclusion-texto p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   CONTENEDOR DE IMÁGENES
+========================================= */
+
+.conclusion-imagen {
+    flex: 0.8;
+    min-width: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Imágenes */
+
+.conclusion-imagen img {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+
+    border-radius: 16px;
+    object-fit: contain;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+/* Efecto en la imagen */
+
+.conclusion-imagen img:hover {
+    transform: scale(1.02);
+}
+
+
+/* =========================================
+   FUENTES BIBLIOGRÁFICAS
+========================================= */
+
+.conclusion-texto .conclusion-fuente {
+    font-size: 13px;
+    color: #64748b;
+
+    font-style: italic;
+    line-height: 1.6;
+
+    border-left: 4px solid #438ac6;
+    padding-left: 12px;
+
+    margin-top: 25px;
+    margin-bottom: 0;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   FRASE FINAL DESTACADA
+========================================= */
+
+.conclusion-texto .conclusion-frase {
+    background-color: #e7f2fc;
+
+    color: #1d568a;
+    font-size: 20px;
+    font-weight: bold;
+
+    text-align: center;
+    line-height: 1.7;
+
+    padding: 22px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+    border-radius: 14px;
+    border-left: 5px solid #3276b4;
+}
+
+
+
+/* Este apartado lo tienen todos */
+/* Pie de página */
+footer {
+    padding: 20px;
+    background-color: #102554;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer > p {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+}
+
+footer .mate-fuentes {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-top: 15px;
+    border-top: 1px solid #8db5ff;
+    text-align: left;
+}
+
+footer .mate-fuentes h3 {
+    margin: 30px 0 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #bcd3ff;
+}
+
+footer .mate-fuentes ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+footer .mate-fuentes li {
+    margin-bottom: 12px;
+    padding-left: 2em;
+    text-indent: -2em;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e1eaff;
+    overflow-wrap: anywhere;
+}
+
+footer .mate-fuentes a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+/* Aqui termina el pie de pagina*/
+
+
+
+

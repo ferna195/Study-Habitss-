@@ -1,0 +1,682 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos de Estudio 302</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <header class="portada">
+        <p class="etiqueta">StudyHabits</p>
+
+        <h1>HÁBITOS DE ESTUDIO</h1>
+
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+
+        <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+<!-- TERMINA EL CODIGO BASE (MENU CON DIRECCIONES A LAS DEMAS PAGINAS) -->
+
+<!-- COMIENZA EL CODIGO DE PAGINA INDEX CON UNA INTRODUCCION-->   
+    <main class="principal">
+
+        <section class="intro">
+            <h2>MEJORA TU FORMA DE ESTUDIAR</h2>
+
+            <p class="justificado">
+                <strong>StudyHabits: tu guía para estudiar mejor.</strong>
+
+                ¡Bienvenido a StudyHabits! Este espacio está diseñado
+                para ayudarte a descubrir nuevas formas de aprender,
+                organizar tus actividades académicas y desarrollar
+                hábitos de estudio que se adapten a tus necesidades.
+
+                Estudiar no consiste únicamente en leer libros,
+                memorizar información o pasar muchas horas frente
+                a un cuaderno. También implica comprender los temas,
+                relacionar ideas, practicar lo aprendido y encontrar
+                estrategias que permitan aprovechar mejor el tiempo.
+
+                En esta página encontrarás información sobre los
+                hábitos de estudio, técnicas de aprendizaje,
+                organización del tiempo, concentración, descanso
+                y herramientas prácticas para mejorar tu experiencia escolar.
+
+                Nuestro objetivo es ofrecerte una guía clara y accesible
+                para reconocer tus fortalezas, identificar las áreas
+                que necesitas mejorar y construir una rutina de estudio
+                más organizada.
+
+                <strong>Aprender mejor comienza con pequeños cambios.</strong>
+                Comienza con una meta sencilla, mantén la constancia
+                y evalúa tus avances poco a poco.
+
+                ¡Empieza hoy a construir mejores hábitos de estudio!
+            </p>
+        </section>
+
+        <!-- CUADRO DERECHO: APARTADOS DE INFORMACIÓN -->
+        <section class="informacion-derecha">
+
+            <article class="apartado-info">
+                <h2>Objetivo del sitio web</h2>
+                <p>
+                    Proporcionar información y herramientas prácticas que ayuden
+                    a los estudiantes a desarrollar hábitos de estudio eficaces
+                    y mejorar su organización académica.
+                </p>
+            </article>
+
+            <article class="apartado-info">
+                <h2>Importancia de los hábitos de estudio</h2>
+                <p>
+                    Los hábitos de estudio son importantes porque proporcionan
+                    una estructura para afrontar las responsabilidades escolares. 
+                    Cuando una persona planifica sus actividades, distribuye el 
+                    trabajo y utiliza estrategias adecuadas, puede identificar 
+                    con mayor claridad qué necesita aprender y cómo avanzar hacia sus objetivos.
+
+                    La investigación sobre aprendizaje autorregulado destaca 
+                    la importancia de que el alumnado aprenda a planificar, 
+                    supervisar y evaluar su trabajo. Estas habilidades favorecen 
+                    una participación más autónoma y consciente en las actividades educativas.
+            </article>
+
+        </section>
+
+    </main>
+
+<!-- APARTADO DE OBJETIVOS -->   
+        
+<div class="contenido">
+
+    <section class="objetivo">
+        <h2>¿Qué son los hábitos de estudio?</h2>
+
+        <p>
+
+            Los hábitos de estudio son comportamientos, rutinas y procedimientos
+            que una persona desarrolla para organizar sus actividades académicas,
+            comprender información, practicar conocimientos y prepararse para las
+            evaluaciones. Incluyen acciones como establecer horarios, seleccionar
+            un lugar de trabajo, preparar materiales, tomar apuntes, realizar
+            ejercicios, repasar contenidos y comprobar lo aprendido.
+
+            Estos hábitos se relacionan con las estrategias de aprendizaje y con
+            la capacidad de autorregular el propio proceso educativo.
+            La autorregulación consiste en planificar lo que se desea aprender,
+            supervisar el trabajo realizado y evaluar los resultados para
+            introducir cambios cuando sean necesarios. Desde esta perspectiva,
+            el estudiante no es únicamente un receptor de información,
+            sino un participante activo que toma decisiones sobre cómo 
+            aprender Instituto Nacional de Tecnologías Educativas y
+            de Formación del Profesorado.
+
+            Es importante distinguir entre hábito y técnica de estudio. 
+            Un hábito es una conducta que se incorpora a la rutina, 
+            como estudiar regularmente después de clases. Una técnica 
+            es un procedimiento concreto que se utiliza para aprender, 
+            como elaborar preguntas, resolver ejercicios o crear un mapa 
+            conceptual. Ambos elementos se complementan: una técnica eficaz 
+            puede producir mejores resultados cuando se practica de forma 
+            constante y planificada.
+
+            Los hábitos de estudio no aparecen de un día para otro. 
+            Se desarrollan mediante la repetición, la reflexión y 
+            los ajustes progresivos. Por ejemplo, un estudiante 
+            puede comenzar preparando sus materiales cada tarde, 
+            después incorporar un horario de repaso y, finalmente, 
+            utilizar preguntas de práctica para comprobar sus conocimientos.
+
+            Por tanto, estudiar mejor no significa necesariamente estudiar 
+            durante más horas. Significa aprovechar el tiempo con actividades 
+            que permitan comprender, recuperar y aplicar lo aprendido, además 
+            de reconocer cuándo se necesita descansar, cambiar de estrategia o solicitar ayuda.
+            
+        </p>
+
+        <h2> Importancia de los hábitos de estudio</h2>
+
+        <p>
+            Los hábitos de estudio son fundamentales para el desarrollo académico,
+            ya que permiten organizar las actividades escolares, aprovechar mejor 
+            el tiempo y desarrollar estrategias que facilitan la comprensión y retención 
+            de la información. Estudiar de manera organizada no significa dedicar más horas 
+            a los libros, sino utilizar métodos adecuados para comprender los temas, practicar 
+            los conocimientos y reconocer las dificultades que necesitan atención.
+
+            De acuerdo con las investigaciones sobre el aprendizaje, estrategias como la 
+            práctica de recuperación y la distribución del estudio en varias sesiones pueden 
+            favorecer la retención de la información a largo plazo.
+            Por esta razón, establecer rutinas de estudio constantes y utilizar técnicas 
+            adecuadas puede contribuir a mejorar la experiencia educativa.
+        </p>
+        
+    </section>
+
+    <div class="imagen-fondo">
+        <img src="{{ url_for('static', filename='6.jpg') }}"
+             alt="Materiales de estudio organizados">
+    </div>
+</div>
+
+    <div class="caracteristicas">
+
+        <h2>Características de los buenos hábitos de estudio</h2>
+
+        <div class="caracteristica">
+            <img src="{{ url_for('static', filename='1.jpg') }}"
+                 alt="Materiales de estudio organizados">
+
+            <div>
+                <h3>Organización</h3>
+                <p>
+                    Mantener ordenados los apuntes, materiales, actividades
+                    y fechas de entrega para saber qué hacer y qué recursos utilizar.
+                </p>
+            </div>
+        </div>
+
+        <div class="caracteristica">
+            <img src="{{ url_for('static', filename='2.jpg') }}"
+                 alt="Estudiante estudiando con regularidad">
+
+            <div>
+                <h3>Constancia</h3>
+                <p>
+                    Estudiar de manera regular y distribuir las sesiones
+                    durante varios días, sin esperar hasta el día del examen.
+                </p>
+            </div>
+        </div>
+
+        <div class="caracteristica">
+            <img src="{{ url_for('static', filename='3.jpg') }}"
+                 alt="Estudiante repasando sus apuntes">
+
+            <div>
+                <h3>Participación activa</h3>
+                <p>
+                    Responder preguntas, explicar conceptos y resolver
+                    ejercicios para comprobar lo aprendido.
+                </p>
+            </div>
+        </div>
+
+        <div class="caracteristica">
+            <img src="{{ url_for('static', filename='4.jpg') }}"
+                 alt="Estudiante revisando sus actividades">
+
+            <div>
+                <h3>Autonomía y evaluación</h3>
+                <p>
+                    Reconocer qué temas necesitan más práctica, revisar
+                    los errores y pedir ayuda cuando sea necesario.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+    
+    
+<!-- SECCIÓN DE VIDEOS -->
+    <section class="seccion-videos">
+
+        <h2>Videos para mejorar tus hábitos de estudio</h2>
+
+        <p class="descripcion-videos">
+            Aprende nuevas estrategias para organizar tu tiempo
+            y mejorar tu forma de estudiar.
+        </p>
+
+        <div class="contenedor-videos">
+
+            <!-- PRIMER VIDEO -->
+            <div class="video">
+                <h3>
+                    Video 1: Técnicas de estudio
+                    Colegio Cristiano El Redentor.(25/abr/2022)
+                </h3>
+                
+
+
+                <video controls preload="metadata" width="100%">
+
+                    <source
+                        src="{{ url_for('static', filename='video.mp4') }}"
+                        type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+            </div>
+
+            <!-- SEGUNDO VIDEO -->
+            <div class="video">
+                <h3>
+                    Video 2: Organización del tiempo 
+                    Psicologia JC.(24/mar/2026)
+
+                </h3>
+                
+
+
+                <video controls preload="metadata" width="100%">
+                    <source
+                        src="{{ url_for('static', filename='video2.mp4') }}"
+                        type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+            </div>
+
+        </div>
+    </section>
+        <!-- FIN DE LA SECCION DE VIDEOS -->
+
+<!-- SECCIÓN DE ASIGNATURAS -->
+<!-- Presenta las tres materias principales -->
+
+
+    <section class="asignaturas">
+
+        <!-- TÍTULO GENERAL DE LA SECCIÓN -->
+        <h2 class="titulo-asignaturas">
+            Nuestras áreas de aprendizaje
+        </h2>
+
+        <p class="descripcion-asignaturas">
+            Descubre consejos y estrategias para mejorar tus hábitos
+            de estudio en cada una de estas materias.
+        </p>
+
+        <!-- CONTENEDOR DE LAS TRES TARJETAS -->
+        <div class="contenedor-asignaturas">
+
+            <!-- ================================= -->
+            <!-- TARJETA 1: MATEMÁTICAS -->
+            <!-- ================================= -->
+            <article class="tarjeta-asignatura">
+
+                <h3>Matemáticas</h3>
+
+                <p>
+                    Aprende a resolver problemas, comprender fórmulas
+                    y desarrollar el razonamiento lógico mediante
+                    la práctica y la organización.
+                </p>
+
+                <!-- LISTA DE CONSEJOS DE MATEMÁTICAS -->
+                <ul>
+                    <li>Practica ejercicios diariamente.</li>
+                    <li>Comprende las fórmulas antes de memorizarlas.</li>
+                    <li>Repasa los procedimientos paso a paso.</li>
+                    <li>Identifica y corrige tus errores.</li>
+                    <li>Resuelve ejercicios de diferentes dificultades.</li>
+                </ul>
+
+                <!-- IMAGEN DE MATEMÁTICAS -->
+                <img
+                    src="{{ url_for('static', filename='8.jpg') }}"
+                    alt="Cuaderno con ejercicios matemáticos"
+                    class="imagen-asignatura"
+                >
+
+            </article>
+
+            <!-- ================================= -->
+            <!-- TARJETA 2: HUMANIDADES -->
+            <!-- ================================= -->
+            <article class="tarjeta-asignatura">
+
+                <h3>Humanidades</h3>
+
+                <p>
+                    Desarrolla el pensamiento crítico y aprende a
+                    interpretar textos, analizar ideas y comprender
+                    los acontecimientos históricos y sociales.
+                </p>
+
+                <!-- LISTA DE CONSEJOS DE HUMANIDADES -->
+                <ul>
+                    <li>Lee los textos con atención.</li>
+                    <li>Subraya las ideas principales.</li>
+                    <li>Elabora mapas conceptuales y resúmenes.</li>
+                    <li>Relaciona los conceptos con ejemplos.</li>
+                    <li>Expresa tus ideas con argumentos claros.</li>
+                </ul>
+
+                <!-- IMAGEN DE HUMANIDADES -->
+                <img
+                    src="{{ url_for('static', filename='12.jpg') }}"
+                    alt="Libros de historia, filosofía y literatura"
+                    class="imagen-asignatura"
+                >
+
+            </article>
+
+            <!-- ================================= -->
+            <!-- TARJETA 3: INGLÉS -->
+            <!-- ================================= -->
+            <article class="tarjeta-asignatura">
+
+                <h3>Inglés</h3>
+
+                <p>
+                    Fortalece tus habilidades en el idioma inglés
+                    mediante la práctica del vocabulario, la
+                    gramática, la lectura y la comprensión auditiva.
+                </p>
+
+                <!-- LISTA DE CONSEJOS DE INGLÉS -->
+                <ul>
+                    <li>Aprende vocabulario nuevo cada día.</li>
+                    <li>Practica la pronunciación en voz alta.</li>
+                    <li>Escucha canciones y audios en inglés.</li>
+                    <li>Escribe oraciones utilizando nuevas palabras.</li>
+                    <li>Lee textos cortos y repasa su significado.</li>
+                </ul>
+
+                <!-- IMAGEN DE INGLÉS -->
+                <img
+                    src="{{ url_for('static', filename='10.jpg') }}"
+                    alt="Material de estudio del idioma inglés"
+                    class="imagen-asignatura"
+                >
+
+            </article>
+
+        </div>
+
+    </section>
+    <!-- ========================================= -->
+    <!-- FIN DE LA SECCIÓN DE ASIGNATURAS -->
+    <!-- ========================================= -->
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN DE CONCLUSIÓN GENERAL -->
+     <!-- ========================================= -->
+
+<section class="conclusion" id="conclusion">
+
+  <!-- TÍTULO PRINCIPAL -->
+  <header class="conclusion-encabezado">
+    <h2>Construyendo mejores hábitos de estudio</h2>
+    <p>
+      Reflexionemos sobre la importancia de desarrollar
+      hábitos que nos permitan aprender mejor.
+    </p>
+  </header>
+
+  <!-- APARTADO 1 -->
+  <article class="conclusion-bloque" id="conclusion-1">
+
+    <div class="conclusion-texto">
+      <h3>1. Los hábitos de estudio como base del aprendizaje y el crecimiento personal.</h3>
+
+      <p>Los hábitos de estudio son fundamentales para mejorar el aprendizaje, ya que permiten organizar las actividades escolares y comprender mejor los conocimientos. Además, ayudan a desarrollar habilidades como la responsabilidad, la organización, la perseverancia y la autonomía, que son útiles tanto en la escuela como en la vida cotidiana.</p>
+      <p class="conclusion-fuente">
+        Fuente: Universidad Nacional Autónoma de México (UNAM).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='13.jpg') }}"
+           alt="Estudiante desarrollando buenos hábitos de estudio">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 2 -->
+  <article class="conclusion-bloque invertido" id="conclusion-2">
+
+    <div class="conclusion-texto">
+      <h3>2. La constancia y la disciplina como elementos para alcanzar objetivos.</h3>
+
+      <p>La constancia y la disciplina permiten avanzar progresivamente hacia las metas académicas. Establecer rutinas realistas, repasar los temas con frecuencia y evitar dejar las tareas para el último momento favorece la comprensión y la retención de la información. Lo importante es mantener el compromiso con el aprendizaje sin descuidar otras responsabilidades.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: Dunlosky y colaboradores (2013).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='17.jpg') }}"
+           alt="Calendario de estudio y organización de actividades">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 3 -->
+  <article class="conclusion-bloque" id="conclusion-3">
+
+    <div class="conclusion-texto">
+      <h3>3. Aprender de manera activa para comprender y recordar mejor.</h3>
+
+      <p>El aprendizaje es más efectivo cuando el estudiante participa activamente en el proceso. Resolver ejercicios, responder preguntas, elaborar mapas conceptuales y explicar los temas con palabras propias son estrategias que ayudan a comprender y recordar mejor la información. De esta manera, estudiar no consiste solamente en memorizar, sino también en analizar y aplicar los conocimientos.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: Weinstein, Madan y Sumeracki (2018).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='18.jpg') }}"
+           alt="Estudiante practicando técnicas de aprendizaje activo">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 4 -->
+  <article class="conclusion-bloque invertido" id="conclusion-4">
+
+    <div class="conclusion-texto">
+      <h3>4. La organización del tiempo y el equilibrio entre las responsabilidades.</h3>
+
+      <p>Organizar el tiempo permite distribuir las tareas de acuerdo con su importancia y dificultad. Utilizar agendas, calendarios y listas de pendientes ayuda a establecer prioridades y evitar la acumulación de actividades. Asimismo, es necesario equilibrar el estudio con el descanso, la convivencia y las actividades personales para mantener una rutina saludable.
+      </p>
+
+      <p class="conclusion-fuente">
+        Fuente: UNAM, recursos sobre autorregulación.
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='19.jpg') }}"
+           alt="Agenda con horario de actividades escolares">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 5 -->
+  <article class="conclusion-bloque" id="conclusion-5">
+
+    <div class="conclusion-texto">
+      <h3>5. La autonomía y la capacidad de reconocer cómo aprendemos</h3>
+
+      <p>La autonomía académica consiste en reconocer las propias necesidades, establecer objetivos y elegir estrategias adecuadas para aprender. Revisar los resultados, identificar errores y solicitar ayuda cuando sea necesario permite mejorar el desempeño escolar. También ayuda a que los estudiantes sean más conscientes de sus avances y dificultades.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: Education Endowment Foundation (2025).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='20.jpg') }}"
+           alt="Estudiante evaluando sus conocimientos y avances">
+    </figure>
+
+    
+  </article>
+
+  <!-- APARTADO 6 -->
+  <article class="conclusion-bloque invertido" id="conclusion-6">
+
+    <div class="conclusion-texto">
+      <h3>6. La importancia del descanso y el bienestar durante el estudio.</h3>
+
+      <p>El descanso es indispensable para mantener la atención, la concentración y el rendimiento académico. Dormir lo suficiente y realizar pausas durante las sesiones de estudio contribuye al bienestar y facilita el aprendizaje. Por ello, es importante evitar jornadas excesivas y mantener un equilibrio entre las actividades escolares y la vida personal.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: Centers for Disease Control and Prevention (CDC).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='21.jpg') }}"
+           alt="Estudiante tomando un descanso de sus actividades">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 7 -->
+  <article class="conclusion-bloque" id="conclusion-7">
+
+    <div class="conclusion-texto">
+      <h3>7. La concentración y el uso responsable de la tecnología</h3>
+
+      <p>La tecnología ofrece recursos que facilitan el aprendizaje, como videos educativos, aplicaciones, plataformas digitales y materiales de consulta. Sin embargo, es importante utilizar estos recursos de manera responsable, evitar las distracciones y verificar que la información provenga de fuentes confiables. La tecnología debe complementar el estudio y ayudar a alcanzar objetivos concretos.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: UNAM, recursos sobre prácticas de estudio.
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='22.jpg') }}"
+           alt="Computadora y herramientas digitales para estudiar">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 8 -->
+  <article class="conclusion-bloque invertido" id="conclusion-8">
+
+    <div class="conclusion-texto">
+      <h3>8. Los desafíos como oportunidades para mejorar</h3>
+
+      <p>Las dificultades académicas forman parte del proceso de aprendizaje y pueden ayudar a identificar aspectos que necesitan fortalecerse. Cuando una estrategia no funciona, es conveniente buscar alternativas, practicar nuevamente y revisar los errores. En lugar de considerar las equivocaciones como fracasos, es importante aprovecharlas para comprender mejor los temas y desarrollar nuevas habilidades.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: Education Endowment Foundation (2025).
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='23.jpg') }}"
+           alt="Estudiante buscando soluciones a un problema académico">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 9 -->
+  <article class="conclusion-bloque" id="conclusion-9">
+
+    <div class="conclusion-texto">
+      <h3>9. Los hábitos de estudio y su utilidad en la vida cotidiana</h3>
+
+      <p></p>Los hábitos de estudio no solamente ayudan a cumplir con las actividades escolares, sino que también permiten desarrollar habilidades útiles para diferentes situaciones. La planificación, la toma de decisiones, la resolución de problemas y la organización pueden aplicarse en proyectos personales, actividades laborales y futuras etapas educativas. Por ello, aprender a estudiar también significa prepararse para nuevos retos.
+
+      <p class="conclusion-fuente">
+        Fuente: UNAM, estrategias de aprendizaje.
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='24.jpg') }}"
+           alt="Representación de metas académicas y personales">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 10 -->
+  <article class="conclusion-bloque invertido" id="conclusion-10">
+
+    <div class="conclusion-texto">
+      <h3>10. La importancia de comenzar con pequeños cambios</h3>
+
+      <p>Mejorar los hábitos de estudio es un proceso gradual que puede comenzar con acciones sencillas, como organizar los materiales, establecer horarios o repasar los contenidos después de clase. Estos pequeños cambios permiten construir rutinas más efectivas y reconocer los avances personales. La clave consiste en elegir objetivos realistas, mantener la práctica y adaptar las estrategias según las necesidades de cada estudiante.</p>
+
+      <p class="conclusion-fuente">
+        Fuente: UNAM, recursos de motivación y autorregulación.
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='25.jpg') }}"
+           alt="Pequeños pasos para alcanzar metas educativas">
+    </figure>
+
+  </article>
+
+  <!-- APARTADO 11 -->
+  <article class="conclusion-bloque" id="conclusion-11">
+
+    <div class="conclusion-texto">
+      <h3>11. Reflexión final: Aprender mejor es un proceso continuo.</h3>
+
+      <p>Desarrollar buenos hábitos de estudio requiere organización, constancia y disposición para mejorar. Cada estudiante puede encontrar estrategias que se adapten a sus necesidades y objetivos, siempre que esté dispuesto a evaluar sus resultados y realizar los cambios necesarios.</p>
+
+      <p class="conclusion-frase">
+        Aprender mejor comienza con pequeñas decisiones
+        que pueden generar grandes cambios a lo largo del tiempo.
+      </p>
+
+      <p class="conclusion-fuente">
+        Fuentes: Dunlosky et al. (2013),
+        Weinstein et al. (2018) y UNAM.
+      </p>
+    </div>
+
+    <figure class="conclusion-imagen">
+      <img src="{{ url_for('static', filename='26.jpg') }}"
+           alt="Estudiante reflexionando sobre sus logros académicos">
+    </figure>
+
+  </article>
+
+</section>
+
+<!-- AQUÍ CONTINÚA TU FOOTER EXISTENTE -->
+
+    
+<footer>
+    <p>StudyHabits · Hábitos que impulsan tu aprendizaje</p>
+<!-- FUENTES EN APA 7: cada fuente termina con un enlace en el que se puede dar clic -->
+  <section class="mate-fuentes">
+      <h3>Fuentes consultadas</h3>
+      <ul>
+          <li>Fernández, H. (s. f.). <em>Cómo crear buenos hábitos que duren (y deshacerte de los malos)</em>. Economía TIC. <a href="https://economiatic.com/productividad/productividad-personal/como-crear-buenos-habitos/" target="_blank" rel="noopener noreferrer">Cómo crear buenos hábitos</a></li>
+
+          <li>Universidad Nacional Autónoma de México. (s. f.). <em>Autorregulación</em>. Coordinación de Universidad Abierta y Educación Digital. <a href="https://recursosautonomia.cuaieed.unam.mx/para-estudiantes/aprender-a-aprender/autorregulaci%C3%B3n" target="_blank" rel="noopener noreferrer">Autorregulación - UNAM</a></li>
+
+          <li>Universidad Nacional Autónoma de México. (s. f.). <em>Motivación y compromiso</em>. Coordinación de Universidad Abierta y Educación Digital. <a href="https://recursosautonomia.cuaieed.unam.mx/para-estudiantes/motivaci%C3%B3n-y-compromiso" target="_blank" rel="noopener noreferrer">Motivación y compromiso - UNAM</a></li>
+
+          <li>Education Endowment Foundation. (2025). <em>Metacognition and self-regulated learning</em> (2nd ed.). <a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition" target="_blank" rel="noopener noreferrer">Metacognición y aprendizaje autorregulado</a></li>
+
+          <li>Centers for Disease Control and Prevention. (s. f.). <em>Sleep and health</em>. <a href="https://www.cdc.gov/healthy-schools/sleep/index.html" target="_blank" rel="noopener noreferrer">Sueño y salud</a></li>
+
+          <li>What Works Clearinghouse. (2007). <em>Organizing instruction and study to improve student learning</em>. Institute of Education Sciences. <a href="https://ies.ed.gov/ncee/wwc/PracticeGuide/1" target="_blank" rel="noopener noreferrer">Organización del estudio y aprendizaje</a></li>
+      </ul>
+</section>
+</footer>
+
+    
+</body>
+</html>
+
+          
+    

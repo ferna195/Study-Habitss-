@@ -1,0 +1,419 @@
+/* Estlos que tienen todos ya que es el encabezado */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eff1f5;
+    color: #102554;
+    line-height: 1.7;
+}
+
+/* Portada */
+.portada {
+    background: linear-gradient(135deg, #1746c8, #102554);
+    padding: 45px 8% 0;
+    border-bottom: 6px solid #8db5ff;
+    color: white;
+}
+
+.etiqueta {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.portada h1 {
+    margin: 12px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    margin: 0 0 30px;
+    color: #e1eaff;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* Menú */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+}
+
+.menu a {
+    padding: 8px 15px;
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #dce8ff;
+    color: #102554;
+}
+/* Termina el menu que tiene todas las paginas */
+
+/* espacio general del concepto */
+.concepto {
+    width: 86%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* cuadro principal del concepto */
+.cuadro-1 {
+    overflow: hidden;
+    border: 2px solid #527b91;
+    border-radius: 12px;
+    background-color: white;
+}
+
+/* titulo de la seccion */
+.cuadro-1 h2 {
+    margin: 0;
+    padding: 22px 30px;
+    color: white;
+    font-size: 26px;
+    text-align: center;
+    background-color: #06132e;
+}
+
+/* tabla invisible del concepto */
+.tabla-concepto {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* columna del texto del concepto */
+.texto-concepto {
+    width: 68%;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+/* parrafos del concepto */
+.texto-concepto p {
+    margin: 0;
+    padding: 15px 20px;
+    background: linear-gradient(90deg, #dce7ff, #f4f7ff);
+    color: #263d6b;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* espacio entre los parrafos del concepto */
+.texto-concepto p + p {
+    border-top: 5px solid white;
+}
+
+/* columna de la imagen del concepto */
+.imagen-concepto {
+    width: 32%;
+    padding: 20px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: #f4f7ff;
+}
+
+/* imagen del concepto */
+.imagen-concepto img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* espacio que contiene todas las tecnicas */
+.lista-tecnicas {
+    width: 86%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* cuadro de afuera de cada tecnica */
+.bloque-tecnica {
+    margin-bottom: 40px;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: white;
+}
+
+/* numero y nombre de la tecnica */
+.encabezado-tecnica {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+/* circulo con el numero */
+.numero-tecnica { 
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #062d4f;
+    color: white;
+    font-weight: bold;
+    border: 2px solid #5582d4;
+} 
+/*display: flex acomoda los elementos en una fila por defecto.*/
+
+/* nombre de cada tecnica */
+.encabezado-tecnica h2 {
+    display: inline-block;
+    margin: 0;
+    padding: 4px 22px;
+    border-radius: 20px;
+    background-color: #abc9e2;
+    color: #102554;
+    font-size: 19px;
+}
+
+/* distribucion de las tres columnas */
+.contenido-tecnica {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1.15fr;
+    gap: 18px;
+    align-items: stretch;
+} 
+/*La propiedad align-self indica la alineación de un elemento dentro del bloque que lo contiene. /*
+
+/* cuadro de la definicion */
+.definicion-tecnica {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #75bac6;
+    color: #102554;
+}
+
+/* titulo de la definicion y aplicacion */
+.definicion-tecnica h3,
+.aplicacion-tecnica h3 {
+    margin: 0 0 12px;
+    font-size: 17px;
+}
+
+/* texto de la definicion y aplicacion */
+.definicion-tecnica p,
+.aplicacion-tecnica p {
+    margin: 0;
+    font-size: 15px;
+    text-align: justify;
+}
+
+/* cuadro que contiene la imagen */
+.imagen-tecnica {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #ace7ef;
+}
+
+/* imagen de cada tecnica */
+.imagen-tecnica img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* cuadro de como aplicar la tecnica */
+.aplicacion-tecnica {
+    padding: 15px;
+    border: 1px solid #9eafc5;
+    border-radius: 8px;
+    background-color: #f4f7ff;
+    color: #263d6b;
+    
+}
+
+/* ajustes para pantallas pequeñas */
+@media (max-width: 700px) {
+
+    /* acomoda el concepto en una columna */
+    .tabla-concepto,
+    .tabla-concepto tbody,
+    .tabla-concepto tr,
+    .tabla-concepto td {
+        display: block;
+        width: auto;
+    }
+
+    /* centra la imagen del concepto */
+    .imagen-concepto img {
+        max-width: 220px;
+    }
+
+    /* acomoda las tecnicas en una sola columna */
+    .contenido-tecnica {
+        grid-template-columns: 1fr;
+    }
+
+    /* reduce el espacio ede afuer  */
+    .concepto,
+    .lista-tecnicas {
+        width: 90%;
+    }
+
+    /* ajusta el titulo principal */
+    .portada h1 {
+        font-size: 38px;
+    }
+}
+/* boton ver mas */
+.ventana-desplegable summary {
+    background-color: #244c9a;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: fit-content;
+    list-style: none;
+}
+
+/* quitar la flecha */
+.ventana-desplegable summary::-webkit-details-marker {
+    display: none;
+}
+
+/* fondo oscuro de la ventana */
+.ventana-desplegable[open] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+}
+
+/* boton para cerrar */
+.ventana-desplegable[open] summary {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    background-color: white;
+    color: #244c9a;
+    font-size: 0;
+    padding: 8px 13px;
+}
+
+.ventana-desplegable[open] summary::after {
+    content: "✕";
+    font-size: 22px;
+} 
+/*boton que cierra la pestaña emergente*/
+/* centrar el boton de como lo aplico */
+.ventana-desplegable {
+    display: flex;
+    justify-content: center; /* centrado horizontal */
+    align-items: center;     /* centrado vertical */
+    width: 100%;
+    min-height: 200px;
+}
+/* cuadro de informacion */
+.informacion-extra {
+    background-color: white;
+    color: #244c9a;
+    padding: 25px;
+    border-radius: 15px;
+
+    width: 400px;
+    max-width: 85%;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}   
+/* PIE DE PAGINA */
+
+footer {
+    padding: 20px;
+    background-color: #102554;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* NOMBRE DE LA PAGINA */
+
+.pie {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* FUENTES CONSULTADAS */
+
+.fuentes {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-top: 15px;
+    border-top: 1px solid #8db5ff;
+    text-align: left;
+}
+
+.fuentes h3 {
+    margin: 30px 0 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #bcd3ff;
+}
+
+.fuentes ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* SANGRIA FRANCESA APA 7 */
+
+.fuentes li {
+    margin-bottom: 12px;
+    padding-left: 2em;
+    text-indent: -2em;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e1eaff;
+    overflow-wrap: anywhere;
+}
+
+/* ENLACES */
+
+.fuentes a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+} 

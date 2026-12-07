@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos de Estudio 302</title>
+    <link rel="stylesheet" href="/static/stylesruben.css">
+</head>
+
+<body>
+    <header class="portada">
+        <p class="etiqueta">StudyHabits</p>
+
+        <h1>HÁBITOS DE ESTUDIO</h1>
+
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+
+       <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+
+    <section class="intro" id="que-es">
+        <h2>¿Qué es la administración del tiempo?</h2>
+<img
+    src="{{ url_for('static', filename='imagenes/organizacion.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+
+        <p class="justificado">
+            La administración del tiempo es el proceso de organizar,
+            planificar y distribuir las horas disponibles durante el día
+            para realizar diferentes actividades de manera ordenada y
+            eficiente. Consiste en establecer prioridades, identificar
+            las tareas más importantes y aprovechar adecuadamente el
+            tiempo para alcanzar objetivos personales, académicos y
+            profesionales.
+        </p>
+
+        <p class="justificado">
+            Esta habilidad permite tener un mayor control sobre nuestras
+            responsabilidades, evitando dejar las actividades para el
+            último momento. También ayuda a encontrar un equilibrio entre
+            las obligaciones escolares, las actividades personales, el
+            descanso y el entretenimiento.
+        </p>
+
+        <p class="justificado">
+            Administrar el tiempo no significa trabajar constantemente
+            ni llenar cada minuto del día con actividades. Significa
+            aprender a utilizar el tiempo de manera inteligente,
+            reconociendo qué debemos hacer primero, cuánto tiempo
+            necesitamos y cuándo es necesario descansar.
+        </p>
+
+        <h3>Características de la administración del tiempo</h3>
+
+        <ul>
+            <li>
+                <strong>Organización:</strong> permite mantener nuestras
+                actividades en orden y conocer las tareas pendientes.
+            </li>
+            <li>
+                <strong>Planificación:</strong> consiste en establecer
+                anticipadamente qué actividades realizaremos y cuándo.
+            </li>
+            <li>
+                <strong>Priorización:</strong> ayuda a distinguir entre
+                las tareas urgentes, importantes y aquellas que pueden
+                esperar.
+            </li>
+            <li>
+                <strong>Responsabilidad:</strong> implica cumplir con
+                nuestras obligaciones dentro del tiempo establecido.
+            </li>
+            <li>
+                <strong>Disciplina:</strong> permite mantener la
+                constancia y evitar distracciones innecesarias.
+            </li>
+            <li>
+                <strong>Flexibilidad:</strong> facilita modificar los
+                planes cuando aparece algún imprevisto.
+            </li>
+        </ul>
+
+        <h3>Elementos principales</h3>
+
+        <ol>
+            <li>Establecer objetivos claros y alcanzables.</li>
+            <li>Identificar todas las actividades pendientes.</li>
+            <li>Determinar cuáles son las tareas más importantes.</li>
+            <li>Asignar un horario para cada actividad.</li>
+            <li>Evitar interrupciones y distracciones.</li>
+            <li>Evaluar los resultados al finalizar el día.</li>
+        </ol>
+    </section>
+
+    <section class="intro" id="importancia">
+        <h2>Importancia de administrar el tiempo</h2>
+
+        <p class="justificado">
+            La administración del tiempo es importante porque permite
+            aprovechar mejor cada día y cumplir nuestras
+            responsabilidades sin necesidad de realizar todas las
+            actividades de manera apresurada. Cuando una persona
+            organiza correctamente su tiempo, puede trabajar con mayor
+            tranquilidad, mejorar su rendimiento y dedicar momentos
+            suficientes a sus actividades personales.
+        </p>
+
+        <img
+    src="{{ url_for('static', filename='imagenes/habitos.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+
+        <p class="justificado">
+            En el ámbito académico, esta habilidad resulta especialmente
+            útil porque los estudiantes tienen que cumplir con tareas,
+            proyectos, investigaciones, exámenes y otras actividades.
+            Una buena organización permite distribuir el esfuerzo
+            durante la semana y evitar que los trabajos se acumulen.
+        </p>
+
+        <h3>¿Por qué es importante?</h3>
+
+        <ul>
+            <li>Ayuda a cumplir con las tareas escolares.</li>
+            <li>Permite aprovechar mejor las horas disponibles.</li>
+            <li>Facilita alcanzar objetivos a corto y largo plazo.</li>
+            <li>Mejora la organización de las actividades diarias.</li>
+            <li>Reduce los olvidos y los retrasos.</li>
+            <li>Permite tener tiempo para descansar y convivir.</li>
+            <li>Favorece la responsabilidad y la disciplina.</li>
+            <li>Ayuda a desarrollar hábitos positivos.</li>
+        </ul>
+
+        <h3>Importancia en la vida de un estudiante</h3>
+
+        <p class="justificado">
+            Para un estudiante, administrar el tiempo significa
+            aprender a equilibrar las actividades escolares con las
+            responsabilidades personales. No basta con estudiar muchas
+            horas; también es necesario organizar el estudio, comprender
+            los temas, realizar ejercicios y repasar los conocimientos.
+        </p>
+
+        <p class="justificado">
+            Por ejemplo, un estudiante que organiza sus actividades
+            puede dedicar una parte de la tarde a realizar sus tareas,
+            otra a estudiar para sus exámenes y reservar un espacio
+            para descansar. De esta manera evita acumular pendientes
+            y puede prepararse con anticipación.
+        </p>
+    </section>
+<section class="intro" id="para-que-sirve">
+        <h2>¿Para qué sirve administrar el tiempo?</h2>
+
+        <p class="justificado">
+            Administrar el tiempo sirve para organizar nuestras
+            actividades y aprovechar de manera adecuada las horas
+            disponibles. Su principal finalidad es ayudarnos a cumplir
+            nuestras responsabilidades sin descuidar otras áreas
+            importantes de nuestra vida.
+        </p>
+
+        <p class="justificado">
+            Cuando aprendemos a distribuir nuestro tiempo, podemos
+            trabajar de forma más ordenada, establecer objetivos,
+            evitar retrasos y dedicar suficiente atención a cada
+            actividad. Esta habilidad también nos permite reconocer
+            cuáles son nuestras prioridades y tomar mejores decisiones.
+        </p>
+
+        <h3>Principales usos de la administración del tiempo</h3>
+
+        <ol>
+            <li>
+                <strong>Organizar las tareas:</strong>
+                permite conocer las actividades que debemos realizar
+                y establecer un orden para completarlas.
+            </li>
+            <li>
+                <strong>Mejorar el rendimiento académico:</strong>
+                ayuda a distribuir las horas de estudio y preparar
+                los trabajos escolares con anticipación.
+            </li>
+            <li>
+                <strong>Alcanzar objetivos:</strong>
+                facilita dividir las metas grandes en pequeñas
+                actividades que podemos cumplir poco a poco.
+            </li>
+            <li>
+                <strong>Evitar retrasos:</strong>
+                permite establecer fechas y horarios para entregar
+                trabajos y cumplir compromisos.
+            </li>
+            <li>
+                <strong>Equilibrar nuestras actividades:</strong>
+                ayuda a encontrar tiempo para estudiar, descansar,
+                convivir y realizar actividades recreativas.
+            </li>
+            <li>
+                <strong>Desarrollar la responsabilidad:</strong>
+                fomenta el compromiso de cumplir nuestras obligaciones
+                sin depender constantemente de recordatorios.
+            </li>
+        </ol>
+
+        <h3>Ejemplos de su utilidad en la vida diaria</h3>
+
+        <ul>
+            <li>
+                En la escuela: organizar las tareas y estudiar antes
+                de los exámenes.
+            </li>
+            <li>
+                En casa: distribuir las responsabilidades del hogar.
+            </li>
+            <li>
+                En la vida personal: reservar tiempo para pasatiempos
+                y actividades importantes.
+            </li>
+            <li>
+                En los proyectos: establecer fechas para completar
+                cada etapa de un trabajo.
+            </li>
+            <li>
+                En el descanso: evitar que las obligaciones ocupen
+                todo nuestro tiempo libre.
+            </li>
+        </ul>
+    </section>
+
+    <section class="intro" id="como-administrar">
+        <h2>¿Cómo administrar correctamente tu tiempo?</h2>
+
+        <p class="justificado">
+            Para administrar correctamente el tiempo es necesario
+            desarrollar una serie de hábitos que permitan organizar
+            nuestras actividades y aprovechar cada jornada. No se
+            trata de cambiar toda nuestra rutina de un día para otro,
+            sino de incorporar pequeñas acciones que faciliten
+            nuestra organización.
+        </p>
+
+        <p class="justificado">
+            Una buena administración comienza al identificar nuestras
+            responsabilidades, establecer prioridades y crear un
+            horario realista. También es importante mantener la
+            constancia, evitar las distracciones y revisar nuestros
+            avances para mejorar continuamente.
+        </p>
+        <img
+    src="{{ url_for('static', filename='imagenes/tecnicas.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+
+        <h3>9 pasos para administrar tu tiempo</h3>
+
+        <ol>
+            <li>
+                <strong>Identifica tus actividades:</strong>
+                escribe todas las tareas y responsabilidades que
+                necesitas realizar durante el día. Esto te permitirá
+                conocer cuánto trabajo tienes pendiente y evitar
+                olvidar actividades importantes.
+            </li>
+
+            <li>
+                <strong>Establece prioridades:</strong>
+                determina cuáles actividades necesitan mayor atención.
+                Comienza por las tareas importantes o que tienen una
+                fecha de entrega cercana.
+            </li>
+
+            <li>
+                <strong>Define objetivos:</strong>
+                establece metas claras que puedas cumplir. Es mejor
+                dividir un objetivo grande en pequeñas actividades
+                para avanzar de manera constante.
+            </li>
+
+            <li>
+                <strong>Elabora un horario:</strong>
+                distribuye tus actividades durante el día y asigna
+                un tiempo aproximado para cada una. Procura que tu
+                horario sea realista y flexible.
+            </li>
+
+            <li>
+                <strong>Evita las distracciones:</strong>
+                identifica aquello que interrumpe tu concentración,
+                como las notificaciones, las redes sociales o el
+                ruido. Busca un ambiente adecuado para trabajar.
+            </li>
+
+            <li>
+                <strong>Divide las tareas grandes:</strong>
+                cuando tengas un proyecto complicado, sepáralo en
+                diferentes etapas. Así podrás avanzar poco a poco
+                sin sentir que tienes que terminar todo al mismo tiempo.
+            </li>
+
+            <li>
+                <strong>Realiza descansos:</strong>
+                después de un periodo de concentración, toma una
+                pausa para recuperar energía. Descansar también
+                forma parte de una buena organización.
+            </li>
+
+            <li>
+                <strong>Revisa tus avances:</strong>
+                al finalizar tus actividades, comprueba qué tareas
+                terminaste y cuáles necesitan más tiempo. Esto
+                permitirá ajustar tu organización cuando sea necesario.
+            </li>
+
+            <li>
+                <strong>Mantén la constancia:</strong>
+                convierte la planificación en un hábito diario.
+                La organización mejora cuando se practica regularmente
+                y se adapta a nuestras necesidades.
+            </li>
+        </ol>
+
+        <h3>Consejos para cumplir tu planificación</h3>
+
+        <ul>
+            <li>Utiliza una agenda o calendario.</li>
+            <li>Anota las fechas importantes y las entregas escolares.</li>
+            <li>Prepara tus materiales antes de comenzar a estudiar.</li>
+            <li>Comienza las actividades con suficiente anticipación.</li>
+            <li>No acumules tareas que puedes realizar hoy.</li>
+            <li>Establece horarios para estudiar y descansar.</li>
+            <li>Modifica tu planificación cuando surjan imprevistos.</li>
+            <li>Reconoce tus avances y mantén tus objetivos presentes.</li>
+        </ul>
+    </section>
+<section class="intro" id="beneficios">
+        <h2>Beneficios de administrar correctamente el tiempo</h2>
+
+        <p class="justificado">
+            Administrar correctamente el tiempo proporciona diferentes
+            beneficios que mejoran nuestra vida académica, personal
+            y social. Cuando organizamos nuestras actividades podemos
+            aprovechar mejor nuestras capacidades, cumplir nuestras
+            responsabilidades y mantener un equilibrio entre nuestras
+            obligaciones y nuestro bienestar.
+        </p>
+        <img
+    src="{{ url_for('static', filename='imagenes/importancia.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+
+        <p class="justificado">
+            La organización también permite trabajar con mayor claridad,
+            porque sabemos qué debemos hacer, cuándo realizarlo y cuánto
+            tiempo podemos dedicar a cada actividad. Con el paso del
+            tiempo, estas acciones se convierten en hábitos que favorecen
+            la disciplina, la responsabilidad y la independencia.
+        </p>
+
+        <h3>1. Mejora el rendimiento académico</h3>
+        <p class="justificado">
+            Organizar las horas de estudio permite comprender mejor
+            los temas, realizar las tareas con anticipación y prepararse
+            adecuadamente para los exámenes. También facilita distribuir
+            las actividades escolares durante la semana.
+        </p>
+
+        <h3>2. Aumenta la productividad</h3>
+        <p class="justificado">
+            Una buena planificación ayuda a completar más actividades
+            importantes utilizando de manera eficiente el tiempo
+            disponible. Permite concentrarse en una tarea a la vez
+            y reducir las interrupciones innecesarias.
+        </p>
+
+        <h3>3. Favorece la responsabilidad</h3>
+        <p class="justificado">
+            Cuando una persona organiza sus actividades aprende a
+            cumplir sus compromisos y hacerse responsable de sus
+            decisiones. Esto fortalece la independencia y la capacidad
+            de organizar sus propias obligaciones.
+        </p>
+
+        <h3>4. Permite alcanzar objetivos</h3>
+        <p class="justificado">
+            La administración del tiempo facilita trabajar de manera
+            constante para conseguir metas. Al dividir los objetivos
+            en actividades pequeñas, resulta más sencillo conocer
+            los avances y reconocer lo que todavía falta por realizar.
+        </p>
+
+        <h3>5. Mejora la organización personal</h3>
+        <p class="justificado">
+            Tener un horario y una lista de pendientes permite
+            mantener un mayor control de nuestras responsabilidades.
+            También ayuda a recordar fechas importantes y evitar
+            que las actividades se acumulen.
+        </p>
+
+        <h3>6. Favorece el equilibrio personal</h3>
+        <p class="justificado">
+            Una buena distribución del tiempo permite dedicar
+            momentos al estudio, al descanso, a la familia, a los
+            amigos y a las actividades recreativas. De esta manera,
+            las responsabilidades no ocupan todos los espacios del día.
+        </p>
+
+        <h3>Otros beneficios importantes</h3>
+
+        <ul>
+            <li>Desarrolla la disciplina y la constancia.</li>
+            <li>Mejora la capacidad para tomar decisiones.</li>
+            <li>Ayuda a identificar las prioridades.</li>
+            <li>Facilita el cumplimiento de fechas de entrega.</li>
+            <li>Permite aprovechar mejor las oportunidades.</li>
+            <li>Fomenta la autonomía y la confianza personal.</li>
+            <li>Ayuda a desarrollar hábitos de estudio positivos.</li>
+            <li>Permite tener una rutina más organizada.</li>
+        </ul>
+    </section>
+
+    <section class="intro" id="tecnicas">
+        <h2>Técnicas para administrar el tiempo</h2>
+
+        <p class="justificado">
+            Las técnicas de administración del tiempo son métodos
+            que ayudan a organizar las actividades, establecer
+            prioridades y aprovechar mejor las horas disponibles.
+            Existen diferentes formas de aplicarlas, por lo que
+            cada persona puede elegir las que mejor se adapten
+            a sus necesidades y responsabilidades.
+        </p>
+
+        <h3>1. Técnica Pomodoro</h3>
+        <p class="justificado">
+            Consiste en dividir el tiempo de trabajo en periodos
+            de concentración separados por descansos breves.
+            Es una técnica útil para estudiar, realizar tareas
+            y mantener la atención durante una actividad.
+        </p>
+
+        <ol>
+            <li>Elige una actividad que necesites realizar.</li>
+            <li>Trabaja con concentración durante 25 minutos.</li>
+            <li>Toma un descanso de aproximadamente 5 minutos.</li>
+            <li>Repite el proceso según tus necesidades.</li>
+            <li>Después de varios periodos, realiza un descanso más largo.</li>
+        </ol>
+
+        <h3>2. Técnica de prioridades</h3>
+        <p class="justificado">
+            Esta técnica consiste en ordenar las actividades según
+            su importancia y urgencia. Su finalidad es evitar dedicar
+            demasiado tiempo a tareas secundarias mientras existen
+            responsabilidades que necesitan atención.
+        </p>
+
+        <ul>
+            <li>Actividades importantes y urgentes: deben atenderse primero.</li>
+            <li>Actividades importantes: necesitan planificación.</li>
+            <li>Actividades urgentes pero menos importantes: deben organizarse.</li>
+            <li>Actividades poco importantes: pueden reducirse o dejarse para después.</li>
+        </ul>
+
+        <h3>3. Técnica de la lista de tareas</h3>
+        <p class="justificado">
+            Consiste en escribir todas las actividades pendientes
+            en una lista y marcar aquellas que se van completando.
+            Permite visualizar las responsabilidades y mantener
+            un registro de los avances.
+        </p>
+
+        <ol>
+            <li>Escribe las actividades que necesitas realizar.</li>
+            <li>Ordénalas según su importancia.</li>
+            <li>Establece una fecha u horario para cada una.</li>
+            <li>Marca las actividades que hayas terminado.</li>
+            <li>Actualiza la lista cuando aparezcan nuevas tareas.</li>
+        </ol>
+
+        <h3>4. Técnica del calendario</h3>
+        <p class="justificado">
+            Consiste en utilizar un calendario para registrar
+            exámenes, proyectos, reuniones, entregas y otros
+            compromisos. Es especialmente útil para planificar
+            actividades con varios días o semanas de anticipación.
+        </p>
+
+        <h3>5. Técnica de bloques de tiempo</h3>
+        <p class="justificado">
+            Este método consiste en reservar determinados espacios
+            del día para actividades específicas. Por ejemplo,
+            establecer un horario para estudiar, otro para realizar
+            tareas y otro para descansar.
+        </p>
+
+        <h3>6. Técnica de dividir las tareas</h3>
+        <p class="justificado">
+            Consiste en separar una actividad grande en pequeñas
+            partes que puedan realizarse de manera progresiva.
+            Es útil para proyectos escolares, investigaciones
+            y trabajos que requieren varios pasos.
+        </p>
+
+        <h3>Herramientas que pueden ayudarte</h3>
+
+        <ul>
+            <li>Agendas escolares para registrar actividades.</li>
+            <li>Calendarios para organizar fechas importantes.</li>
+            <li>Relojes o cronómetros para controlar los periodos de trabajo.</li>
+            <li>Libretas para elaborar listas de pendientes.</li>
+            <li>Aplicaciones de organización y recordatorios.</li>
+            <li>Planificadores semanales para distribuir las responsabilidades.</li>
+        </ul>
+    </section>
+    <section class="intro" id="habitos">
+        <h2>Hábitos para administrar mejor el tiempo</h2>
+
+        <p class="justificado">
+            Los hábitos son acciones que realizamos de manera frecuente
+            y que influyen directamente en nuestra organización diaria.
+            Desarrollar buenos hábitos de administración del tiempo
+            permite aprovechar mejor las horas disponibles, cumplir
+            nuestras responsabilidades y mantener una rutina equilibrada.
+        </p>
+
+        <p class="justificado">
+            Para mejorar nuestra organización no es necesario realizar
+            cambios complicados. Podemos comenzar con pequeñas acciones,
+            como preparar nuestros materiales, establecer horarios,
+            organizar las tareas y evitar distracciones. Lo importante
+            es mantener estas acciones de manera constante.
+        </p>
+<img
+    src="{{ url_for('static', filename='imagenes/planificacion.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+        <h3>Hábitos que debemos desarrollar</h3>
+
+        <ol>
+            <li>
+                <strong>Planificar el día:</strong>
+                dedica unos minutos a organizar las actividades que
+                necesitas realizar y establece un orden para cumplirlas.
+            </li>
+
+            <li>
+                <strong>Despertar con tiempo suficiente:</strong>
+                comenzar el día sin prisas permite prepararse
+                adecuadamente y cumplir las primeras responsabilidades.
+            </li>
+
+            <li>
+                <strong>Preparar los materiales:</strong>
+                organiza con anticipación tus libros, libretas,
+                documentos y herramientas para evitar interrupciones.
+            </li>
+
+            <li>
+                <strong>Estudiar en horarios establecidos:</strong>
+                procura mantener horarios regulares para repasar
+                los contenidos y realizar tus actividades escolares.
+            </li>
+
+            <li>
+                <strong>Evitar dejar todo para después:</strong>
+                comienza las tareas con anticipación para evitar
+                acumulaciones y trabajos realizados apresuradamente.
+            </li>
+
+            <li>
+                <strong>Mantener el espacio organizado:</strong>
+                conserva tu lugar de estudio limpio y ordenado
+                para encontrar fácilmente los materiales necesarios.
+            </li>
+
+            <li>
+                <strong>Respetar los descansos:</strong>
+                incluye pausas en tu planificación para recuperar
+                energía y mantener una buena concentración.
+            </li>
+
+            <li>
+                <strong>Revisar las actividades pendientes:</strong>
+                comprueba diariamente cuáles tareas terminaste
+                y cuáles necesitan atención.
+            </li>
+
+            <li>
+                <strong>Ser constante:</strong>
+                practica estos hábitos regularmente hasta que
+                formen parte de tu rutina.
+            </li>
+        </ol>
+
+        <h3>Hábitos que favorecen el estudio</h3>
+
+        <ul>
+            <li>Leer y repasar los apuntes después de cada clase.</li>
+            <li>Realizar las tareas en un lugar adecuado.</li>
+            <li>Establecer objetivos para cada sesión de estudio.</li>
+            <li>Organizar los trabajos según sus fechas de entrega.</li>
+            <li>Tomar apuntes claros y mantenerlos ordenados.</li>
+            <li>Preparar los exámenes con varios días de anticipación.</li>
+            <li>Guardar los dispositivos que puedan distraernos.</li>
+            <li>Combinar el estudio con momentos de descanso.</li>
+        </ul>
+    </section>
+
+    <section class="intro" id="obstaculos">
+        <h2>Obstáculos que dificultan la administración del tiempo</h2>
+
+        <p class="justificado">
+            Aunque administrar el tiempo es una habilidad muy útil,
+            existen diferentes obstáculos que pueden dificultar
+            su aplicación. Estos problemas suelen aparecer cuando
+            no tenemos una planificación, nos distraemos constantemente
+            o dejamos nuestras responsabilidades para el último momento.
+        </p>
+
+        <p class="justificado">
+            Reconocer estos obstáculos es el primer paso para mejorar
+            nuestra organización. Una vez identificados, podemos
+            establecer estrategias para reducirlos y aprovechar
+            mejor nuestras actividades diarias.
+        </p>
+
+        <h3>Principales obstáculos</h3>
+
+        <ol>
+            <li>
+                <strong>Procrastinación:</strong>
+                consiste en posponer actividades importantes aunque
+                sepamos que debemos realizarlas. Para evitarla,
+                podemos comenzar con pequeñas tareas y establecer
+                horarios específicos.
+            </li>
+
+            <li>
+                <strong>Distracciones digitales:</strong>
+                las notificaciones, los videojuegos y las redes
+                sociales pueden interrumpir nuestra concentración.
+                Es recomendable establecer momentos específicos
+                para utilizarlos.
+            </li>
+
+            <li>
+                <strong>Falta de planificación:</strong>
+                no organizar las actividades puede provocar olvidos,
+                retrasos y acumulación de responsabilidades.
+                Utilizar una agenda ayuda a mantener el control.
+            </li>
+
+            <li>
+                <strong>No establecer prioridades:</strong>
+                realizar primero actividades poco importantes puede
+                provocar que las tareas necesarias queden pendientes.
+                Es importante identificar qué necesita mayor atención.
+            </li>
+
+            <li>
+                <strong>Interrupciones constantes:</strong>
+                las conversaciones, los ruidos y otras situaciones
+                pueden dificultar la realización de una actividad.
+                Buscar un espacio adecuado puede mejorar la concentración.
+            </li>
+
+            <img
+    src="{{ url_for('static', filename='imagenes/organizacion.jpg.jpeg') }}"
+    alt="Organización del tiempo de estudio"
+    class="imagen-contenido">
+
+                         <li>
+                <strong>Objetivos poco claros:</strong>
+                cuando no sabemos qué queremos conseguir, resulta
+                más complicado organizar nuestras acciones.
+                Establecer metas concretas facilita la planificación.
+            </li>
+
+            <li>
+                <strong>Horarios poco realistas:</strong>
+                programar demasiadas actividades en poco tiempo
+                puede dificultar su cumplimiento. Es necesario
+                considerar cuánto tiempo requiere cada tarea.
+            </li>
+
+            <li>
+                <strong>Falta de descanso:</strong>
+                no reservar momentos para descansar puede afectar
+                la concentración y el rendimiento. Una buena
+                planificación también debe incluir pausas.
+            </li>
+        </ol>
+
+        <h3>¿Cómo superar estos obstáculos?</h3>
+
+        <ul>
+            <li>Crear una lista diaria de actividades.</li>
+            <li>Establecer prioridades antes de comenzar.</li>
+            <li>Reducir las distracciones durante el estudio.</li>
+            <li>Dividir los trabajos grandes en tareas pequeñas.</li>
+            <li>Utilizar alarmas y recordatorios cuando sea necesario.</li>
+            <li>Establecer horarios que puedan cumplirse.</li>
+            <li>Evitar acumular responsabilidades.</li>
+            <li>Revisar y mejorar nuestra organización diariamente.</li>
+        </ul>
+    </section>
+
+    <section class="intro" id="conclusion">
+        <h2>Conclusión: la importancia de aprovechar nuestro tiempo</h2>
+
+        <p class="justificado">
+            La administración del tiempo es una habilidad fundamental
+            que nos permite organizar nuestras responsabilidades,
+            establecer prioridades y aprovechar de manera adecuada
+            cada día. Aprender a distribuir nuestras actividades
+            facilita el cumplimiento de objetivos y contribuye
+            al desarrollo de una vida más organizada.
+        </p>
+
+        <p class="justificado">
+            En el ámbito académico, administrar correctamente el
+            tiempo permite realizar las tareas con anticipación,
+            estudiar de manera constante, prepararse para los
+            exámenes y mejorar el rendimiento escolar. También
+            ayuda a desarrollar valores importantes como la
+            responsabilidad, la disciplina y la perseverancia.
+        </p>
+
+        <p class="justificado">
+            Es importante comprender que el tiempo es limitado
+            y que cada persona tiene diferentes responsabilidades.
+            Por esta razón, debemos aprender a identificar nuestras
+            prioridades y organizar nuestras actividades de acuerdo
+            con nuestras necesidades. No se trata de llenar todo
+            el día de obligaciones, sino de encontrar un equilibrio
+            entre el estudio, el trabajo, el descanso y la vida personal.
+        </p>
+
+        <p class="justificado">
+            Finalmente, administrar el tiempo correctamente requiere
+            práctica, compromiso y constancia. Al desarrollar buenos
+            hábitos, utilizar herramientas de organización y evitar
+            las distracciones, podemos mejorar nuestra productividad
+            y alcanzar nuestras metas. Cada pequeño esfuerzo que
+            realizamos para organizar nuestro día representa un avance
+            hacia una vida más responsable y satisfactoria.
+        </p>
+
+        <h3>Reflexión final</h3>
+
+        <p class="justificado">
+            Aprovechar el tiempo significa reconocer el valor de cada
+            momento y utilizarlo de manera consciente. Organizar
+            nuestras actividades hoy nos ayuda a construir mejores
+            oportunidades para el futuro. La clave no está en hacer
+            todo al mismo tiempo, sino en saber qué hacer, cuándo
+            hacerlo y mantener el compromiso de cumplir nuestros objetivos.
+        </p>
+    </section>
+</main>
+
+<footer>
+        <p>StudyHabits · Hábitos que impulsan tu aprendizaje</p>
+
+        <section class="intro" id="referencias">
+    <h2>Referencias bibliográficas</h2>
+
+    <p>
+        Las siguientes fuentes fueron consultadas como material de apoyo
+        para conocer las tecnologías utilizadas en el desarrollo de esta
+        página web y los temas relacionados con los hábitos de estudio.
+    </p>
+
+    <ol>
+        <li>
+            <strong>MDN Web Docs.</strong>
+            HTML: Lenguaje de etiquetas de hipertexto.
+            <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+                https://developer.mozilla.org/es/docs/Web/HTML
+            </a>
+        </li>
+
+        <li>
+            <strong>MDN Web Docs.</strong>
+            CSS: Hojas de estilo en cascada.
+            <a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">
+                https://developer.mozilla.org/es/docs/Web/CSS
+            </a>
+        </li>
+
+        <li>
+            <strong>Python Software Foundation.</strong>
+            Documentación oficial de Python.
+            <a href="https://docs.python.org/es/3/" target="_blank">
+                https://docs.python.org/es/3/
+            </a>
+        </li>
+
+        <li>
+            <strong>Pallets Projects.</strong>
+            Documentación oficial de Flask.
+            <a href="https://flask.palletsprojects.com/es/stable/" target="_blank">
+                https://flask.palletsprojects.com/es/stable/
+            </a>
+        </li>
+
+        <li>
+            <strong>Pallets Projects.</strong>
+            Archivos estáticos en Flask.
+            <a href="https://flask.palletsprojects.com/es/stable/tutorial/static/" target="_blank">
+                https://flask.palletsprojects.com/es/stable/tutorial/static/
+            </a>
+        </li>
+
+        <li>
+            <strong>Pallets Projects.</strong>
+            Plantillas en Flask.
+            <a href="https://flask.palletsprojects.com/es/stable/tutorial/templates/" target="_blank">
+                https://flask.palletsprojects.com/es/stable/tutorial/templates/
+            </a>
+        </li>
+
+        <li>
+            <strong>Microsoft.</strong>
+            Documentación de Visual Studio Code.
+            <a href="https://code.visualstudio.com/docs" target="_blank">
+                https://code.visualstudio.com/docs
+            </a>
+        </li>
+
+        <li>
+            <strong>Universidad Nacional Autónoma de México.</strong>
+            Portal institucional.
+            <a href="https://www.unam.mx/" target="_blank">
+                https://www.unam.mx/
+            </a>
+        </li>
+
+        <li>
+            <strong>Universidad Nacional de Educación a Distancia.</strong>
+            Portal institucional.
+            <a href="https://www.uned.es/" target="_blank">
+                https://www.uned.es/
+            </a>
+        </li>
+    </ol>
+</section>
+    </footer>
+
+<body/>
+<html/>

@@ -1,0 +1,532 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7ff;
+    color: #102554;
+    line-height: 1.7;
+}
+/*Portada*/
+.portada{
+    background: linear-gradient(135deg, #1746c8, #102554);
+    padding: 45px 8% 0;
+    border-bottom: 6px solid #8db5ff;
+    color: white;
+}
+.etiqueta{
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.portada h1{
+    margin: 12px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.subtitulo{
+    margin: 0 0 30px;
+    color: #e1eaff;
+    font-size: 17px;
+    font-style: italic;
+}
+/*Menú de navegacion*/
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+}
+.menu a{
+    padding: 8px 15px;
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.menu a:hover{
+    background-color: #dce8ff;
+    color: #102554;
+}
+
+.intro{
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce8ff;
+    border-left: 7px solid #1746c8;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(16, 37, 84, 0.08);
+}
+
+/*Pide de página*/
+footer{
+    padding: 20px;
+    background-color: #102554;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer > p {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* TERMINA CSS BASE*/
+
+
+
+.primero{
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #dce8ff;
+    border-left: 7px solid #1746c8;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(16, 37, 84, 0.08);
+}
+/*INICIO PARA ESTILOS DE MAIN CONCENTRACION Y AMBIENTE/*
+
+
+
+/* CONTENEDOR GENERAL */
+.concentracion-page {
+    color: #40566d;
+    line-height: 1.7;
+}
+
+.concentracion-page img {
+    max-width: 100%;
+    display: block;
+}
+
+/* INTRODUCCIÓN */
+.intro-concentracion {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 55px 8%;
+    margin: 30px auto;
+    background: linear-gradient(120deg, #e3efff, #f4f8ff);
+    border-radius: 18px;
+}
+
+.intro-texto,
+.intro-imagen {
+    flex: 1;
+}
+
+.intro-etiqueta {
+    color: #3976b9;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.intro-texto h1 {
+    color: #183657;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.intro-texto p {
+    font-size: 16px;
+}
+
+.intro-imagen img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.btn-concentracion {
+    display: inline-block;
+    background-color: #3976b9;
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn-concentracion:hover {
+    background-color: #245889;
+}
+
+/* SECCIONES */
+.contenido-seccion {
+    padding: 50px 8%;
+    margin: 25px auto;
+}
+
+.fondo-seccion {
+    background-color: #edf5ff;
+    border-radius: 18px;
+}
+
+.titulo-seccion {
+    color: #183657;
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.descripcion-seccion {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+/* CONTENIDO CON IMAGEN */
+.contenido-flex {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.contenido-texto,
+.contenido-imagen {
+    flex: 1;
+}
+
+.contenido-texto h3 {
+    color: #285d91;
+}
+
+.contenido-imagen img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* TU ESPACIO */
+.espacio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.espacio-card {
+    background-color: white;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px #d5e2f0;
+    transition: transform 0.3s;
+}
+
+.espacio-card:hover {
+    transform: translateY(-5px);
+}
+
+.espacio-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.espacio-card h3 {
+    color: #285d91;
+    margin: 15px 0 8px;
+    text-align: center;
+}
+
+.espacio-card p {
+    text-align: center;
+    font-size: 15px;
+}
+
+/* FACTORES */
+.factores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.factor-card {
+    background-color: #eaf3ff;
+    padding: 25px;
+    border-radius: 13px;
+    border-top: 5px solid #5794d1;
+}
+
+.factor-card h3 {
+    color: #285d91;
+}
+
+/* DISTRACTORES */
+.distractores-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.distractor-card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px #d5e2f0;
+}
+
+.distractor-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.distractor-card h3 {
+    color: #285d91;
+    margin: 15px 0 8px;
+}
+
+.solucion {
+    background-color: #edf5ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.solucion strong {
+    color: #285d91;
+}
+
+.solucion p {
+    margin-bottom: 0;
+}
+
+/* TÉCNICAS */
+.tecnicas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tecnica-card {
+    background-color: white;
+    padding: 23px;
+    border-radius: 13px;
+    box-shadow: 0 4px 12px #d5e2f0;
+    border-left: 4px solid #5794d1;
+}
+
+.tecnica-card h3 {
+    color: #285d91;
+}
+
+/* TÉCNICA FEYNMAN */
+.lista-pasos {
+    padding-left: 22px;
+}
+
+.lista-pasos li {
+    margin-bottom: 10px;
+}
+
+/* RECOMENDACIONES */
+.recomendaciones-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.recomendacion-card {
+    background-color: #edf5ff;
+    padding: 23px;
+    border-radius: 13px;
+    border-left: 5px solid #5794d1;
+}
+
+.recomendacion-card h3 {
+    color: #285d91;
+}
+
+/* ¿SABÍAS QUE? */
+.sabias-que {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #183657, #3976b9);
+    color: white;
+    text-align: center;
+    padding: 55px 10%;
+    margin: 35px 8%;
+    border-radius: 20px;
+}
+
+.sabias-que span {
+    color: #c9e1ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.sabias-icono {
+    font-size: 42px;
+    color: #c9e1ff;
+    margin-bottom: 10px;
+}
+
+.sabias-que h2 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.sabias-que p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.frase-final {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    font-style: italic;
+}
+
+/* MENSAJE FINAL */
+.mensaje-final {
+    background-color: #e3efff;
+    text-align: center;
+    padding: 40px 8%;
+    margin: 30px 8%;
+    border-radius: 18px;
+}
+
+.mensaje-final h2 {
+    color: #183657;
+}
+
+/* BIBLIOGRAFÍA */
+.bibliografia {
+    background-color: #edf5ff;
+    border-radius: 15px;
+}
+
+footer .bibliografia {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 15px 0 0;
+    border-top: 1px solid #8db5ff;
+    background: transparent;
+    text-align: left;
+}
+
+footer .bibliografia h2 {
+    margin: 30px 0 12px;
+    color: #bcd3ff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.referencia {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.referencia a {
+    display: block;
+    color: #3976b9;
+    margin-top: 8px;
+}
+
+footer .bibliografia .referencia {
+    margin-bottom: 12px;
+    padding: 0 0 0 2em;
+    border-radius: 0;
+    background: transparent;
+    color: #e1eaff;
+    font-size: 13px;
+    line-height: 1.6;
+    text-indent: -2em;
+    overflow-wrap: anywhere;
+}
+
+footer .bibliografia .referencia a {
+    display: inline;
+    margin: 0;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* ADAPTACIÓN A TABLETS */
+@media (max-width: 768px) {
+    .intro-concentracion,
+    .contenido-flex {
+        flex-direction: column;
+    }
+
+    .espacio-grid,
+    .factores-grid,
+    .tecnicas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-texto h1 {
+        font-size: 30px;
+    }
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 480px) {
+    .espacio-grid,
+    .factores-grid,
+    .distractores-grid,
+    .tecnicas-grid,
+    .recomendaciones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-concentracion {
+        padding: 30px 6%;
+    }
+
+    .intro-texto h1 {
+        font-size: 27px;
+    }
+
+    .contenido-seccion {
+        padding: 35px 6%;
+    }
+
+    .titulo-seccion {
+        font-size: 24px;
+    }
+
+    .sabias-que {
+        margin: 25px 5%;
+        padding: 35px 7%;
+    }
+
+    .sabias-que h2 {
+        font-size: 24px;
+    }
+
+    .mensaje-final {
+        margin: 25px 5%;
+    }
+}

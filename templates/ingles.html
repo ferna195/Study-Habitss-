@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos de Estudio 302 - Inglés</title>
+    <link rel="stylesheet" href="/static/stylesss.css">
+    
+</head>
+
+<body>
+    <header class="portada" id="inicio">
+        <p class="etiqueta">StudyHabits</p>
+
+        <h1>HÁBITOS DE ESTUDIO</h1>
+
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+
+        <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+
+    <main class="maincl">
+        <section class="SeccionIn">
+            <h2>Sección de inglés</h2>
+
+            <p>
+                Para muchos el inglés puede ser difícil, pero es cuestión
+                de entender su orden y gramática. Para eso es esta sección.
+            </p>
+
+            <h3 class="guia">Tu guía para tu segundo idioma</h3>
+        </section>
+
+        <section class="Temas">
+            <h2>TEMAS COMPLICADOS</h2>
+
+            <p>
+                Estos son algunos de los temas que más se les complican
+                a los alumnos. Selecciona uno para repasarlo:
+            </p>
+
+            <ol class="Listao">
+                <li><a href="#present-simple">Present Simple</a></li>
+                <li><a href="#present-perfect">Present Perfect</a></li>
+                <li><a href="#past-participle">Past Participle</a></li>
+                <li><a href="#simple-past">Simple Past</a></li>
+                <li><a href="#verbos-pasado">Verbos en pasado</a></li>
+                <li><a href="#prepositions">Prepositions of Place</a></li>
+            </ol>
+
+            <img class="im1"
+                 src="static/imagenruedaingles.png"
+                 alt="Ilustración sobre el aprendizaje del inglés">
+        </section>
+
+        
+
+        <section class="tema-ingles" id="present-simple">
+
+            <div class="TEMAA">
+                <h2>01. PRESENT SIMPLE</h2>
+            </div>
+
+            <div class="PresentSi">
+
+                <article class="Nor">
+                    <h3>Forma afirmativa</h3>
+
+                    <h4>¿Para qué se utiliza?</h4>
+                    <p>
+                        Se utiliza para hablar de hábitos, rutinas,
+                        hechos y cosas que ocurren regularmente.
+                    </p>
+
+                    <h4>Reglas principales</h4>
+                    <p>
+                        Uno de los errores más comunes es no saber
+                        conjugar el verbo. Con he, she e it se agrega
+                        <strong>-s</strong> o <strong>-es</strong>,
+                        dependiendo del verbo.
+                    </p>
+
+                    <p>
+                        Si termina en consonante + y, cambia a
+                        <strong>-ies</strong>: study → studies.
+                    </p>
+
+                    <h4>Por ejemplo</h4>
+                    <h4>Oracion en tercera persona </h4>
+
+                    <p class="ejemplo">Liam / eats / tacos.</p>
+                    <p>(Sujeto) / (verbo) / (complemento)</p>
+                    <h4>Oracion en primera persona</h4>
+
+
+                    <p class="ejemplo">I / eat / tacos.</p>
+                    <p>(Sujeto) / (verbo) / (complemento)</p>
+
+                    <img class="im2"
+                         src="static/mundotraductor.png"
+                         alt="Ilustración de idiomas">
+                </article>
+
+                <article class="Neg">
+                    <h3>Estructura negativa</h3>
+
+                    <p>
+                        Para negar en presente simple utilizamos
+                        un auxiliar.
+                    </p>
+
+                    <h4>AUXILIARES</h4>
+
+                    <p><strong>DON'T:</strong> I, you, we, they.</p>
+                    <p><strong>DOESN'T:</strong> he, she, it.</p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Liam / doesn't / eat / tacos.
+                    </p>
+
+                    <p>
+                        (Sujeto) / (auxiliar negativo) /
+                        (verbo base) / (complemento)
+                    </p>
+                    <h4>Oracion en primera persona</h4>
+
+                    <p class="ejemplo">
+                        I / don't / eat / tacos.
+                    </p>
+
+                    <p>
+                        <strong>NOTA:</strong>
+                        Después de doesn't, el verbo se escribe
+                        en su forma base. El auxiliar ya indica
+                        la tercera persona; por eso escribimos
+                        doesn't eat.
+                    </p>
+                </article>
+
+                <article class="Int">
+                    <h3>Estructura interrogativa</h3>
+
+                    <p>
+                        Para preguntar necesitamos los auxiliares
+                        con los pronombres correspondientes.
+                    </p>
+
+                    <h4>AUXILIARES</h4>
+
+                    <p><strong>DO:</strong> I, you, we, they.</p>
+                    <p><strong>DOES:</strong> he, she, it.</p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Does / she / study / English?
+                    </p>
+
+                    <p>
+                        (Auxiliar) / (sujeto) /
+                        (verbo base) / (complemento)
+                    </p>
+
+                    <img class="O"
+                         src="static/OOOO.png"
+                         alt="Ilustración de apoyo para preguntas">
+                </article>
+
+            </div>
+
+            <div class="NotaP">
+                <h3>Consejo para aprenderlo</h3>
+                <p>
+                    Relaciónalo con tus hábitos diarios.
+                    Escribe cinco cosas que haces todos
+                    los días, pero en inglés.
+                </p>
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+
+
+        <section class="tema-ingles" id="present-perfect">
+
+            <div class="TEMA2">
+                <h2>02. PRESENT PERFECT</h2>
+            </div>
+
+            <div class="PresentPe">
+
+                <article class="Nor2">
+                    <h3>Forma afirmativa</h3>
+
+                    <h4>¿Para qué se utiliza?</h4>
+                    <p>
+                        Se utiliza para hablar de experiencias
+                        o acciones que ocurrieron en el pasado,
+                        pero tienen relación con el presente.
+                    </p>
+
+                    <h4>Reglas principales</h4>
+                    <p>
+                        Es importante utilizar el auxiliar correcto
+                        según el pronombre:
+                    </p>
+
+                    <p><strong>HAVE:</strong> I, you, we, they.</p>
+                    <p><strong>HAS:</strong> he, she, it.</p>
+
+                    <p>
+                        Después de have o has siempre utilizamos
+                        el participio pasado del verbo.
+                    </p>
+
+                    <h4>Por ejemplo</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Sara / has / studied / English.
+                    </p>
+                    <h4>Oracion en primera persona</h4>
+
+                    <p class="ejemplo">
+                        I / have / studied / English.
+                    </p>
+
+                    <p>
+                        (Sujeto) / (auxiliar) /
+                        (participio) / (complemento)
+                    </p>
+
+                    <img class="Pe"
+                         src="static/Perfect.png"
+                         alt="Ilustración de Present Perfect">
+                </article>
+
+                <article class="Neg2">
+                    <h3>Estructura negativa</h3>
+
+                    <p>
+                        Para negar utilizamos have not o has not,
+                        que también se pueden escribir de forma
+                        contraída.
+                    </p>
+
+                    <h4>AUXILIARES</h4>
+
+                    <p><strong>HAVEN'T:</strong> I, you, we, they.</p>
+                    <p><strong>HASN'T:</strong> he, she, it.</p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Sara / hasn't / studied / English.
+                    </p>
+                    <h4>Oracion en primera persona</h4>
+
+                    <p class="ejemplo">
+                        I / haven't / studied / English.
+                    </p>
+
+                    <p>
+                        (Sujeto) / (auxiliar negativo) /
+                        (participio) / (complemento)
+                    </p>
+
+                    <p>
+                        <strong>NOTA:</strong>
+                        A diferencia del Present Simple,
+                        aquí el verbo permanece en participio
+                        después del auxiliar.
+                    </p>
+                </article>
+
+                <article class="Int2">
+                    <h3>Estructura interrogativa</h3>
+
+                    <p>
+                        Para preguntar colocamos have o has
+                        antes del sujeto.
+                    </p>
+
+                    <h4>AUXILIARES</h4>
+
+                    <p><strong>HAVE:</strong> I, you, we, they.</p>
+                    <p><strong>HAS:</strong> he, she, it.</p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Has / she / studied / English?
+                    </p>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Have / you / studied / English?
+                    </p>
+
+                    <p>
+                        (Auxiliar) / (sujeto) /
+                        (participio) / (complemento)
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="Nota2">
+                <h3>Consejo para aprenderlo</h3>
+                <p>
+                    Aprende primero have y has; después practica
+                    con el participio pasado de los verbos.
+                    Transforma una oración afirmativa en negativa
+                    y después en pregunta.
+                </p>
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+        
+
+        <section class="tema-ingles" id="past-participle">
+
+            <div class="PstParti">
+                <h2>03. PAST PARTICIPLE</h2>
+            </div>
+
+            <div class="Pre">
+                <h3>¿Por qué es importante?</h3>
+
+                <p>
+                    Es importante porque aparece en el Present Perfect
+                    y también en otras estructuras verbales.
+                    Es una forma del verbo, no un tiempo verbal
+                    por sí solo.
+                </p>
+
+                <img class="du"
+                     src="static/Duo.png"
+                     alt="Ilustración de apoyo para estudiar inglés">
+            </div>
+
+            <div class="Ejeim">
+                <img src="static/Tablaparticiple.png"
+                     alt="Tabla de verbos y sus participios pasados">
+            </div>
+
+            <div class="Nota3">
+                <h3>Consejo para aprenderlo</h3>
+                <p>
+                    Haz una lista de diez verbos al día,
+                    repasa sus tres formas y repítelas
+                    hasta familiarizarte con ellas.
+                </p>
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+        
+
+        <section class="tema-ingles" id="simple-past">
+
+            <div class="TEMA2">
+                <h2>04. SIMPLE PAST</h2>
+            </div>
+
+            <div class="Simplepst">
+
+                <article class="Nor3">
+                    <h3>Forma afirmativa</h3>
+
+                    <h4>¿Para qué se utiliza?</h4>
+                    <p>
+                        Se utiliza para hablar de acciones que
+                        comenzaron y terminaron en el pasado.
+                    </p>
+
+                    <h4>Reglas principales</h4>
+
+                    <p>
+                        Existen verbos regulares e irregulares.
+                        Los regulares generalmente agregan -ed:
+                    </p>
+
+                    <ul>
+                        <li>play → played</li>
+                        <li>work → worked</li>
+                        <li>clean → cleaned</li>
+                    </ul>
+
+                    <p>Los irregulares tienen formas particulares:</p>
+
+                    <ul>
+                        <li>go → went</li>
+                        <li>eat → ate</li>
+                        <li>see → saw</li>
+                    </ul>
+
+                    <h4>Por ejemplo</h4>
+                    <h4>Oracion en primera persona</h4>
+
+                    <p class="ejemplo">
+                        I / studied / English yesterday.
+                    </p>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        She / visited / her grandmother.
+                    </p>
+
+                    <p>
+                        (Sujeto) / (verbo en pasado) / (complemento)
+                    </p>
+                </article>
+
+                <article class="Neg3">
+                    <h3>Estructura negativa</h3>
+
+                    <p>
+                        Para negar utilizamos <strong>did not</strong>
+                        o <strong>didn't</strong> con todos
+                        los pronombres.
+                    </p>
+
+                    <h4>AUXILIAR: DIDN'T</h4>
+
+                    <p>I, you, we, they, he, she, it.</p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Sara / didn't / study / English.
+                    </p>
+                    <h4>Oracion en primera persona</h4>
+
+                    <p class="ejemplo">
+                        I / didn't / study / English.
+                    </p>
+
+                    <p>
+                        (Sujeto) / (auxiliar negativo) /
+                        (verbo base) / (complemento)
+                    </p>
+
+                    <img class="To"
+                         src="static/To.png"
+                         alt="Ilustración de apoyo para el pasado simple">
+
+                    <p>
+                        <strong>NOTA:</strong>
+                        Después de didn't, el verbo vuelve
+                        a su forma base.
+                    </p>
+                </article>
+
+                <article class="Int3">
+                    <h3>Estructura interrogativa</h3>
+
+                    <p>
+                        Para preguntar colocamos did
+                        al inicio de la pregunta.
+                    </p>
+
+                    <h4>AUXILIAR: DID</h4>
+
+                    <p>
+                        Se utiliza con I, you, we, they,
+                        he, she e it.
+                    </p>
+
+                    <h4>Entonces quedaría así</h4>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Did / she / study / English?
+                    </p>
+                    <h4>Oracion en tercera persona</h4>
+
+                    <p class="ejemplo">
+                        Did / you / eat / tacos yesterday?
+                    </p>
+
+                    <p>
+                        (Auxiliar) / (sujeto) /
+                        (verbo base) / (complemento)
+                    </p>
+
+                    <img class="ei"
+                         src="static/ei.png"
+                         alt="Ilustración de apoyo para preguntas en pasado">
+                </article>
+
+            </div>
+
+            <div class="Nota4">
+                <h3>Consejo para aprenderlo</h3>
+                <p>
+                    Recuerda que did ya marca el pasado:
+                    usa didn't al negar y coloca did
+                    al inicio de las preguntas.
+                    El verbo to be es una excepción:
+                    usa was o were, sin did.
+                </p>
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+        
+
+        <section class="tema-ingles" id="verbos-pasado">
+
+            <div class="TEMA2">
+                <h2>05. VERBOS EN PASADO</h2>
+            </div>
+
+            <div class="VerbsPs">
+                <article class="Nor9">
+                    <h3>¿Para qué se utilizan?</h3>
+
+                    <p>
+                        Los verbos en pasado se utilizan para hablar
+                        de acciones que ya sucedieron.
+                        Son importantes para contar experiencias,
+                        hablar de lo que hicimos y describir
+                        acontecimientos pasados.
+                    </p>
+
+                    <h3>Reglas principales</h3>
+
+                    <p>
+                        Los verbos regulares generalmente forman
+                        el pasado agregando -ed:
+                    </p>
+
+                    <ul>
+                        <li>watch → watched</li>
+                        <li>visit → visited</li>
+                        <li>clean → cleaned</li>
+                    </ul>
+
+                    <p>
+                        Los verbos irregulares tienen
+                        formas particulares:
+                    </p>
+
+                    <ul>
+                        <li>go → went</li>
+                        <li>eat → ate</li>
+                        <li>see → saw</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="Pas">
+                <img src="static/Pasado.png"
+                     alt="Tabla de verbos regulares e irregulares en pasado">
+            </div>
+
+            <div class="Nota4">
+                <h3>Consejo para aprenderlo</h3>
+                <p>
+                    No solo memorices: aprende cada verbo creando
+                    oraciones con algo que hayas hecho.
+                    Por ejemplo, go → went:
+                    <strong>I went to the park yesterday.</strong>
+                </p>
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+        
+
+        <section class="tema-ingles" id="prepositions">
+
+            <div class="TEMA2">
+                <h2>06. PREPOSITIONS OF PLACE</h2>
+            </div>
+
+            <div class="Prepo">
+                <img src="static/Prepositions.png"
+                     alt="Guía ilustrada de preposiciones de lugar en inglés">
+            </div>
+
+            <a class="volver" href="#inicio">Volver al menú ↑</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <section class="mate-fuentes">
+            <h3>Fuentes consultadas</h3>
+            <ul>
+                <li>British Council. (s. f.-f).<em>Present simple. LearnEnglish.</em><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple">Present Simple</a></li>
+                <li>British Council. (s. f.-e). <em>Present perfect. LearnEnglish.</em><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect">Present Perfect</a></li>
+                <li>British Council. (s. f.-b). <em>Participles. TeachingEnglish. </em><a href="https://www.teachingenglish.org.uk/professional-development/teachers/teaching-knowledge-database/n-p/participles">Past Participle</a></li>
+                <li>British Council. (s. f.-c). <em>Past simple. LearnEnglish. </em><a href=". https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple">Simple Past</a></li>
+            </ul>
+        </section>
+                </footer>
+            </body>
+            </html>

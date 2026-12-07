@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas | StudyHabits</title>
+    <link rel="stylesheet" href="/static/styless.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y MENÚ (header) NO SE MODIFICA: es el mismo en todas las páginas del sitio.-->
+    <header class="portada">
+        <p class="etiqueta">StudyHabits</p>
+        <h1>HÁBITOS DE ESTUDIO</h1>
+        <p class="subtitulo">
+            Los mejores hábitos de estudio para asegurar el éxito académico
+        </p>
+        <nav class="menu">
+            <a href="{{ url_for('index') }}">Principal</a>
+            <a href="{{ url_for('matematicas') }}">Matemáticas</a>
+            <a href="{{ url_for('humanidades') }}">Humanidades</a>
+            <a href="{{ url_for('ingles') }}">Inglés</a>
+            <a href="{{ url_for('organizacion') }}">Organización del tiempo</a>
+            <a href="{{ url_for('tecnicas') }}">Técnicas de estudio</a>
+            <a href="{{ url_for('concentracion') }}">Concentración y ambiente de estudio</a>
+            <a href="{{ url_for('recursos') }}">Recursos y herramientas</a>
+        </nav>
+    </header>
+    <!-- termina parte de estilos base-->
+
+
+    <!--
+    CONTENIDO PRINCIPAL DE MATEMÁTICAS (main) Todo lo que sigue es exclusivo de esta página.
+    Todas mis clases empiezan con "mate-" para no afectar otras páginas.
+    -->
+    <main class="matematicas">
+
+        <section class="mate-portada">  <!-- BLOQUE 1: PORTADA: Texto a la izquierda e imagen a la derecha. -->
+            <div class="mate-portada-texto">
+                <h2>Hábitos de estudio en Matemáticas</h2>
+                <p>¿Las Matemáticas se te hacen difíciles? ¡No eres el único! En esta página encontrarás temas complicados del primer parcial del tercer semestre en <strong>MATEMÁTICAS</strong>, explicados de forma sencilla, además de técnicas y hábitos de estudio que te ayudarán a comprender mejor y mejorar tu aprendizaje. ¡Aprender puede ser más fácil de lo que imaginas!</p>
+            </div>
+            <img class="mate-portada-img"
+                src="{{ url_for('static', filename='matep.jpg') }}"
+                alt="imagen 1">
+        </section>
+
+
+        <!-- BLOQUE 2: ÍNDICE
+            Barra de enlaces que lleva a cada tema de esta misma página.
+            Cada href="#algo" busca el elemento que tenga id="algo". -->
+        <h2 class="mate-titulo-seccion">Explora los temas de matemáticas</h2>
+        <nav class="mate-indice">
+            <a href="#tema-1">1. Una incógnita</a>
+            <a href="#tema-2">2. Dos incógnitas</a>
+            <a href="#tema-3">3. Métodos del sistema</a>
+            <a href="#tema-4">4. Plano cartesiano</a>
+            <a href="#tema-5">5. La recta</a>
+            <a href="#habitos">Hábitos</a>
+            <a href="#errores">Errores comunes</a>
+            <a href="#ejercicios">Ejercicios</a>
+            <a href="#glosario">Glosario</a>
+        </nav>
+
+
+        <!-- BLOQUE 3: TEMAS DEL PARCIAL: Cada <article> es un tema completo  -->
+        <section class="mate-temas">
+            <article class="mate-tema" id="tema-1"> <!-- TEMA 1: ECUACIONES CON UNA INCÓGNITA -->
+                <p class="mate-numero">TEMA 1</p>
+                <h3>Ecuaciones lineales con una incógnita</h3>
+                <p>
+                    Aprende a resolver ecuaciones lineales encontrando el valor de la incógnita
+                    y siguiendo un procedimiento paso a paso.
+                </p>
+                <img class="mate-imagen-espacio"
+                src="{{ url_for('static', filename='balanza.png') }}"
+                alt="Calculadora, regla y plano cartesiano">
+
+                <div class="mate-caja">
+                    <h4>¿Qué es una ecuación y cuáles son sus partes?</h4>
+                    <p>
+                        Una ecuación es una igualdad matemática que contiene una o más incógnitas.
+                        Su objetivo es encontrar los valores que hacen verdadera esa igualdad.
+                    </p>
+                    <p>
+                        Cuando es <strong>lineal</strong> (de primer grado), la incógnita no está elevada
+                        a ninguna potencia (no aparece x al cuadrado) y tiene una sola solución.
+                    </p>
+
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> x + 3 = 7</p>
+                        <ul>
+                            <li><strong>x:</strong> es la incógnita.</li>
+                            <li><strong>+ 3:</strong> es parte de la expresión del lado izquierdo.</li>
+                            <li><strong>=:</strong> es el signo de igualdad.</li>
+                            <li><strong>7:</strong> es el término del lado derecho.</li>
+                        </ul>
+                    </div>
+
+                    <p><strong>Otros nombres que debes conocer</strong> (en la ecuación 3x + 5 = 20):</p>
+                    <ul>
+                        <li><strong>Coeficiente:</strong> el número que multiplica a la incógnita. Aquí es 3.</li>
+                        <li><strong>Término independiente:</strong> el número que está solo, sin letra. Aquí es 5.</li>
+                        <li><strong>Miembros:</strong> los dos lados de la igualdad. 3x + 5 es el primer miembro y 20 es el segundo.</li>
+                        <li><strong>Solución:</strong> el valor de x que hace verdadera la igualdad. Aquí es x = 5, porque 3(5) + 5 = 20.</li>
+                    </ul>
+                </div>
+
+                <div class="mate-caja">
+                    <h4>Procedimiento para encontrar la incógnita</h4>
+                    <p>
+                        Resolver una ecuación es <strong>despejar</strong> la x, es decir, dejarla sola de un lado del signo igual.
+                        Para quitar una operación usamos su operación inversa:
+                    </p>
+                    <ul>
+                        <li>La suma se deshace con una resta, y la resta con una suma.</li>
+                        <li>La multiplicación se deshace con una división, y la división con una multiplicación.</li>
+                    </ul>
+                    <p>Y una serie de 4 pasos:</p>
+                    <ul>
+                        <li>Paso 1: Agrupar términos</li>
+                        <li>Paso 2: Simplificar</li>
+                        <li>Paso 3: Despejar</li>
+                        <li>Paso 4: Sustituir y comprobar</li>
+                    </ul>
+                    <p class="mate-regla"> <strong> Regla de oro:</strong> lo que haces de un lado, lo haces del otro.</p>
+
+                    <div class="mate-ejemplos-grid">
+                        <div class="mate-ejemplo">
+                            <p><strong>Ejemplo: x + 3 = 7</strong></p>
+                            <ul>
+                                <li>Identificamos el número que acompaña a la incógnita: 3.</li>
+                                <li>PASO 1: Agrupamos terminos semejantes (del lado izquierdo la incognita y del derecho los números)
+                                    <p class="mate-nota"> x = 7 - 3  (Como el 3 está sumando, pasa restando del lado derecho)</p>
+                                </li>
+                                <li>PASO 2 y PASO 3: Simplificar y despejar x.
+                                    <p class="mate-nota"> x = 4</p>
+                                </li>
+                                <li>PASO 4: Sustituir y comprobar 
+                                    <p class="mate-nota">Comprobamos: sustituimos la x por 4 en la ecuación original, 4 + 3 = 7. Se cumple.</p>
+                                </li>
+                                <li>Escribimos la respuesta final: x = 4.</li>
+                            </ul>
+                            <p class="mate-resultado"><strong>Resultado:</strong> x = 4</p>
+                        </div>
+                        
+                        <div class="mate-ejemplo">
+                            <p><strong>Ejemplo 2 (x en los dos lados): 2x - 7 = x + 4</strong></p>
+
+                            <ul>
+                                <li>Identificamos los términos con incógnita y los números: 2x, x, -7 y 4.</li>
+                                <li>PASO 1: Agrupamos términos semejantes (del lado izquierdo las incógnitas y del derecho los números).
+                                    <p class="mate-nota">2x - x = 4 + 7 (Como la x está sumando, pasa restando; como el 7 está restando, pasa sumando).</p>
+                                </li>
+                                <li>PASO 2: Simplificamos los términos semejantes.
+                                    <p class="mate-nota">2x - x = 4 + 7 <br> x = 11</p>
+                                </li>
+                                <li>PASO 3: Despejamos la incógnita "x".
+                                    <p class="mate-nota">x = 11</p>
+                                </li>
+                                <li>PASO 4: Sustituimos la "x" por 11 en la ecuación original para comprobar el resultado.
+                                    <p class="mate-nota"> <strong>2x - 7 = x + 4</strong></p>
+                                    <p class="mate-nota">2(11) - 7 = 11 + 4</p>
+                                    <p class="mate-nota">22 - 7 = 11 + 4</p>
+                                    <p class="mate-nota">15 = 15. Se cumple la igualdad.</p>
+                                </li>
+                                <li>Escribimos la respuesta final: x = 11.</li>
+                            </ul>
+                            <p class="mate-resultado"><strong>Resultado:</strong> x = 11</p>
+                        </div>
+                    </div>                     
+                </div>
+
+                <div class="mate-caja">
+                    <h4>Forma estándar de una ecuación</h4>
+                    <p>
+                        Una ecuación lineal con una incógnita puede escribirse en la forma:
+                    </p>
+                    <p class="mate-formula">ax + b = 0</p>
+                    <p>
+                        Aquí <strong>x</strong> es la incógnita y <strong>a</strong> y <strong>b</strong> son números.
+                        El valor de <strong>a</strong> debe ser diferente de <strong>0</strong>.
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> 2x + 6 = 0. En esta ecuación, a = 2 y b = 6. La incógnita es x.</p>
+                    </div>
+                    <p><strong>Recuerda:</strong> la forma estándar permite identificar
+                        fácilmente los términos de la ecuación.
+                    </p>
+                </div>
+
+                <div class="mate-habito">
+                    <strong>Hábito de estudio: comprueba siempre tu resultado.</strong>
+                    Al terminar cada ejercicio, tómate un minuto para sustituir el valor de x en la
+                    ecuación original antes de pasar al siguiente. Si lo haces siempre, vas a detectar
+                    tus propios errores sin que nadie te los marque.
+                </div>
+            </article>
+
+
+            <!-- ============ TEMA 2: ECUACIONES CON DOS INCÓGNITAS ============ -->
+            <article class="mate-tema" id="tema-2">
+                <p class="mate-numero">TEMA 2</p>
+                <h3>Ecuaciones lineales con dos incógnitas</h3>
+                <p>
+                    Cuando aparecen dos letras (x) y (y), ya no hay una sola respuesta, sino muchas.
+                    Aquí aprenderás qué significa eso y cómo encontrar la respuesta exacta.
+                </p>
+
+                <!-- Caja 1: qué es una ecuación con dos incógnitas -->
+                <div class="mate-caja">
+                    <h4>¿Qué es una ecuación con dos incógnitas?</h4>
+                    <p>
+                        Es una ecuación con dos letras distintas, normalmente (x) y (y). Por ejemplo, x + y = 10.
+                        Su forma estándar es:
+                    </p>
+                    <p class="mate-formula">Ax + By = C</p>
+                    <p>
+                        Cada solución es un <strong>par ordenado</strong> (x, y) que hace verdadera la igualdad.
+                        Para x + y = 10, algunas soluciones son (6, 4), (7, 3) y (5, 5).
+                        Si dibujas todas las soluciones, forman una <strong>línea recta</strong>;
+                        por eso se llaman ecuaciones lineales.
+                    </p>
+                </div>
+
+                <!-- Caja 2: sistema de ecuaciones -->
+                <div class="mate-caja">
+                    <h4>Sistema de ecuaciones</h4>
+                    <p>
+                        Para encontrar una sola respuesta necesitamos <strong>dos ecuaciones al mismo tiempo</strong>.
+                        A eso se le llama sistema de ecuaciones. Su solución es el par (x, y) que cumple las dos a la vez.
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Sistema:</strong> (x + y = 10) y (x - y = 2)</p>
+                        <p>La solución es (6, 4), porque 6 + 4 = 10 y 6 - 4 = 2. Es el único par que cumple las dos.</p>
+                        <p>
+                            El par (7, 3) cumple la primera (7 + 3 = 10), pero no la segunda (7 - 3 = 4, no 2).
+                            Por eso no es solución del sistema.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mate-habito">
+                    <strong>Hábito de estudio: ordena y numera tus ecuaciones.</strong>
+                    Escribe siempre las dos ecuaciones una debajo de la otra y numéralas (1) y (2).
+                    Cuando tengas un posible par (x, y), pruébalo en las dos: si falla en una sola,
+                    no es la solución.
+                </div>
+            </article>
+
+            <!-- ============ TEMA 3: MÉTODOS PARA RESOLVER UN SISTEMA ============ -->
+            <article class="mate-tema" id="tema-3">
+                <p class="mate-numero">TEMA 3</p>
+                <h3>Métodos para resolver un sistema de dos ecuaciones</h3>
+                <p>
+                    Hay varios métodos para resolver un sistema. Todos llegan al mismo resultado;
+                    la diferencia es cuál conviene según cómo estén escritas las ecuaciones.
+                </p>
+                <img class="mate-imagen-espacio"
+                    src="{{ url_for('static', filename='metodos.png') }}"
+                    alt="imagen 1">
+
+                <!-- Caja 1: el sistema que se usa en todos los métodos -->
+                <div class="mate-caja">
+                    <h4>El sistema que vamos a resolver</h4>
+                    <p>
+                        Para que puedas comparar, los cuatro métodos usan el mismo sistema:
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>(1)</strong> x + y = 10</p>
+                        <p><strong>(2)</strong> x − y = 2</p>
+                    </div>
+                    <p>La solución es el par (x, y) que cumple las dos ecuaciones a la vez.</p>
+                </div>
+
+                <!-- Caja 2: método de sustitución -->
+                <div class="mate-caja">
+                    <h4>Método 1: Sustitución</h4>
+                    <p>Se despeja una letra en una ecuación y ese valor se <strong>sustituye</strong> en la otra ecuación.</p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> <strong>x + y = 10 (ecuación 1)</strong>   y   <strong>x − y = 2 (ecuación 2)</strong></p>
+                        <ul>
+                            <li><strong>Paso 1.</strong> Despejar una incógnita en una de las ecuaciones. Despejamos x en la ecuación 1; a este resultado lo llamamos "ecuación 3".
+                                <p class="mate-nota">x = 10 − y</p>
+                            </li>
+                            <li><strong>Paso 2.</strong> Sustituir en la otra ecuación (la 2): donde está x, escribimos 10 − y.
+                                <p class="mate-nota">x − y = 2<br>(10 − y) − y = 2</p>
+                            </li>
+                            <li><strong>Paso 3.</strong> Simplificar.
+                                <p class="mate-nota">10 − 2y = 2</p>
+                            </li>
+                            <li><strong>Paso 4.</strong> Despejar la incógnita.
+                                <p class="mate-nota">−2y = 2 − 10<br>−2y = −8<br>y = −8 ÷ (−2) = 4</p>
+                            </li>
+                            <li><strong>Paso 5.</strong> Sustituir el valor de "y" en la ecuación 3 para encontrar "x".
+                                <p class="mate-nota">x = 10 − y<br>x = 10 − 4 = 6</p>
+                            </li>
+                            <li><strong>Paso 6.</strong> Comprobar en las dos ecuaciones originales.
+                                <p class="mate-nota"> <strong>Ecuacion 1: x + y = 10  ----- </strong>6 + 4 = 10 ✓<br> <strong>Ecuacion 2: x - y = 2  -----</strong> 6 − 4 = 2 ✓</p>
+                            </li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> x = 6 y y = 4</p>
+                    </div>
+                </div>
+
+                <!-- Caja 3: método de igualación -->
+                <div class="mate-caja">
+                    <h4>Método 2: Igualación</h4>
+                    <p>Se despeja la <strong>misma letra</strong> en las dos ecuaciones y después se igualan los resultados.</p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> x + y = 10 (ecuación 1) y x − y = 2 (ecuación 2)</p>
+                        <ul>
+                            <li><strong>Paso 1.</strong> Despejar la misma incógnita (y) en las dos ecuaciones.
+                                <p class="mate-nota">y = 10 − x<br>y = x − 2</p>
+                            </li>
+                            <li><strong>Paso 2.</strong> Igualar los dos resultados.
+                                <p class="mate-nota">10 − x = x − 2</p>
+                            </li>
+                            <li><strong>Paso 3.</strong> Agrupar: las "x" a la izquierda y los números a la derecha.
+                                <p class="mate-nota">−x − x = −2 − 10</p>
+                            </li>
+                            <li><strong>Paso 4.</strong> Simplificar.
+                                <p class="mate-nota">−2x = −12</p>
+                            </li>
+                            <li><strong>Paso 5.</strong> Despejar la incógnita.
+                                <p class="mate-nota">x = −12 ÷ (−2) = 6</p>
+                            </li>
+                            <li><strong>Paso 6.</strong> Sustituir el valor de "x" en una de las ecuaciones despejadas para encontrar "y".
+                                <p class="mate-nota">y = 10 − x<br>y = 10 − 6 = 4</p>
+                            </li>
+                            <li><strong>Paso 7.</strong> Comprobar en las dos ecuaciones originales.
+                                <p class="mate-nota"><strong>Ecuacion 1: x + y = 10  ----- </strong>6 + 4 = 10 ✓<br><strong>Ecuacion 2: x - y = 2  -----</strong> 6 − 4 = 2 ✓</p>
+                            </li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> x = 6 y y = 4</p>
+                    </div>
+                </div>
+
+                <!-- Caja 4: método de reducción -->
+                <div class="mate-caja">
+                    <h4>Método 3: Reducción (suma y resta)</h4>
+                    <p>Se suman o se restan las ecuaciones para que <strong>desaparezca una letra</strong>.</p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> x + y = 10 (ecuación 1) y x − y = 2 (ecuación 2)</p>
+                        <ul>
+                            <li><strong>Paso 1.</strong> Escribir las ecuaciones una debajo de la otra: "x" abajo de "x" y "y" abajo de "y".
+                                <p class="mate-nota">x + y = 10<br>x − y = 2</p>
+                            </li>
+                            <li><strong>Paso 2.</strong> Elegir la letra que se elimina. La "y" tiene "+y" y "-y", que se cancelan al sumar y queda asi:.</li>
+                                <p class="mate-nota"> x = 10 <br> x = 2</p>
+                            <li><strong>Paso 3.</strong> Sumar las dos ecuaciones.
+                                <p class="mate-nota">2x = 12</p>
+                            </li>
+                            <li><strong>Paso 4.</strong> Despejar x.
+                                <p class="mate-nota">x = 12 ÷ 2 = 6</p>
+                            </li>
+                            <li><strong>Paso 5.</strong> Sustituir el valor de "x" en una de las ecuaciones originales para encontrar "y".
+                                <p class="mate-nota"><strong>x + y = 10 (ecuación 1)</strong> <br>6 + y = 10<br>y = 10 − 6 = 4</p>
+                            </li>
+                            <li><strong>Paso 6.</strong> Comprobar en las dos ecuaciones originales.
+                                <p class="mate-nota"><strong>Ecuacion 1: x + y = 10  ----- </strong>6 + 4 = 10 ✓<br><strong>Ecuacion 2: x - y = 2  -----</strong> 6 − 4 = 2 ✓</p>
+                            </li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> x = 6 y y = 4</p>
+                    </div>
+                    <p><strong>Recuerda:</strong> si las letras no se cancelan solas, se multiplica una ecuación completa por un número para que queden iguales u opuestas, y después se suman o se restan.</p>
+                </div>
+
+                <!-- Caja 5: método gráfico -->
+                <div class="mate-caja">
+                    <h4>Método 4: Gráfico</h4>
+                    <p>Cada ecuación de nuestro sistema es una <strong>recta</strong>. Todos los puntos de una recta cumplen su ecuación. Por eso, el punto donde las dos rectas se cruzan es el único que cumple <strong>las dos ecuaciones a la vez</strong>: esa es la solución del sistema.</p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> x + y = 10 (ecuación 1) y x − y = 2 (ecuación 2)</p>
+                        <ul>
+                            <li><strong>Paso 1.</strong> Despejar "y" en las dos ecuaciones. Así es fácil calcular y cuando elegimos un valor de "x".
+                                <p class="mate-nota">y = 10 − x<br>y = x − 2</p>
+                            </li>
+                            <li><strong>Paso 2.</strong> Hacer la tabla de valores de la primera recta: elegimos valores de "x" (4, 6 y 8) y calculamos "y".
+                                <p class="mate-nota">Si x = 4, y = 10 − 4 = 6 → punto (4, 6)<br>Si x = 6, y = 10 − 6 = 4 → punto (6, 4)<br>Si x = 8, y = 10 − 8 = 2 → punto (8, 2)</p>
+                            </li>
+                            <li><strong>Paso 3.</strong> Hacer la tabla de valores de la segunda recta, con los mismos valores de "x".
+                                <p class="mate-nota">Si x = 4, y = 4 − 2 = 2 → punto (4, 2)<br>Si x = 6, y = 6 − 2 = 4 → punto (6, 4)<br>Si x = 8, y = 8 − 2 = 6 → punto (8, 6)</p>
+                            </li>
+                            <li><strong>Paso 4.</strong> Dibujar el plano cartesiano: el eje "x" (horizontal) y el eje "y" (vertical), con los números marcados a la misma distancia.</li>
+                            <li><strong>Paso 5.</strong> Ubicar en el plano los puntos de la primera recta y unirlos con una regla. Después hacer lo mismo con los puntos de la segunda recta, de preferencia con otro color.</li>
+                            <li><strong>Paso 6.</strong> Buscar el punto donde las dos rectas se cruzan. Fíjate que el punto (6, 4) aparece en las dos tablas: es el cruce.
+                                <p class="mate-nota">Las rectas se cruzan en (6, 4)</p>
+                            </li>
+                            <li><strong>Paso 7.</strong> Comprobar en las dos ecuaciones originales.
+                                <p class="mate-nota"> <strong>Ecuacion 1: x + y = 10  ----- </strong> 6 + 4 = 10 ✓<br> <strong>Ecuacion 2: x - y = 2  -----</strong> 6 − 4 = 2 ✓</p>
+                            </li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> x = 6 y y = 4</p>
+                    </div>
+                    <p><strong>Recuerda:</strong> en el punto (6, 4), el 6 es el valor de x y el 4 es el valor de y. Este método es menos exacto si el cruce cae entre dos números; en ese caso conviene comprobar con otro método.</p>
+                </div>
+
+                <!-- Caja 6: cuál método conviene -->
+                <div class="mate-caja">
+                    <h4>¿Cuál método conviene?</h4>
+                    <ul>
+                        <li><strong>Sustitución:</strong> cuando una letra ya está sola o casi sola (por ejemplo, x = 3 + y).</li>
+                        <li><strong>Igualación:</strong> cuando las dos ecuaciones ya tienen la misma letra despejada o es fácil despejarla.</li>
+                        <li><strong>Reducción:</strong> cuando los coeficientes de una letra son iguales u opuestos, o se pueden hacer iguales fácilmente.</li>
+                        <li><strong>Gráfico:</strong> cuando quieres ver la solución en el plano.</li>
+                    </ul>
+                </div>
+
+                <div class="mate-habito">
+                    <strong>Hábito de estudio: resuelve cada sistema con dos métodos.</strong>
+                    Después de resolver un sistema, hazlo de nuevo con otro método. Si los dos te dan el mismo
+                    par (x, y), tu resultado es muy confiable. Además, así practicas todos los métodos
+                    y aprendes a elegir el que más te conviene.
+                </div>
+            </article>
+
+                        <article class="mate-tema" id="tema-4">
+                <p class="mate-numero">TEMA 4</p>
+                <h3>El plano cartesiano</h3>
+                <p>
+                    Es la cuadrícula donde se dibujan los puntos y las rectas. Aprender a ubicar puntos
+                    aquí es el primer paso para graficar ecuaciones.
+                </p>
+                <img class="mate-imagen-espacio"
+                    src="{{ url_for('static', filename='plano.png') }}"
+                    alt="imagen plano">
+
+                <!-- Caja 1: qué es el plano y sus partes -->
+                <div class="mate-caja">
+                    <h4>¿Qué es el plano cartesiano?</h4>
+                    <p>
+                        Es una cuadrícula formada por dos rectas numéricas que se cruzan en ángulo recto.
+                    </p>
+                    <ul>
+                        <li><strong>Eje x:</strong> la recta horizontal.</li>
+                        <li><strong>Eje y:</strong> la recta vertical.</li>
+                        <li><strong>Origen:</strong> el punto donde se cruzan los ejes. Se escribe (0, 0).</li>
+                    </ul>
+                </div>
+                <!-- Caja 2: cómo ubicar un punto -->
+                <div class="mate-caja">
+                    <h4>Cómo ubicar un punto</h4>
+                    <p>
+                        Cada punto se ubica con un <strong>par ordenado</strong> (x, y):
+                    </p>
+                    <ul>
+                        <li>El <strong>primer número (x)</strong> dice cuánto te mueves de lado: a la derecha si es positivo y a la izquierda si es negativo.</li>
+                        <li>El <strong>segundo número (y)</strong> dice cuánto subes o bajas: arriba si es positivo y abajo si es negativo.</li>
+                    </ul>
+                    <p class="mate-regla"><strong>El orden importa:</strong> (3, 2) no es el mismo punto que (2, 3).</p>
+
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo: ubicar el punto (-3, 2)</strong></p>
+                        <ul>
+                            <li>Empezamos en el origen (0, 0).</li>
+                            <li>El primer número es -3: nos movemos 3 lugares a la izquierda.</li>
+                            <li>El segundo número es 2: subimos 2 lugares.</li>
+                            <li>Marcamos el punto. Quedó en el cuadrante II.</li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> el punto (-3, 2) está en el cuadrante II</p>
+                    </div>
+                </div>
+
+                <!-- Caja 3: los cuatro cuadrantes -->
+                <div class="mate-caja">
+                    <h4>Los cuatro cuadrantes</h4>
+                    <p>
+                        Los dos ejes dividen el plano en cuatro zonas llamadas <strong>cuadrantes</strong>:
+                    </p>
+                    <ul>
+                        <li><strong>Cuadrante I:</strong> x positiva, y positiva (arriba a la derecha).</li>
+                        <li><strong>Cuadrante II:</strong> x negativa, y positiva (arriba a la izquierda).</li>
+                        <li><strong>Cuadrante III:</strong> x negativa, y negativa (abajo a la izquierda).</li>
+                        <li><strong>Cuadrante IV:</strong> x positiva, y negativa (abajo a la derecha).</li>
+                    </ul>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplos:</strong></p>
+                        <ul>
+                            <li>(3, 2) está en el cuadrante I.</li>
+                            <li>(-2, 4) está en el cuadrante II.</li>
+                            <li>(-3, -1) está en el cuadrante III.</li>
+                            <li>(4, -2) está en el cuadrante IV.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mate-habito">
+                    <strong>Hábito de estudio: dibuja tu propio plano.</strong>
+                    En una hoja cuadriculada, dibuja un plano y ubica 3 o 4 puntos cada vez que estudies.
+                    Antes de marcar cada punto repite: "primero de lado y luego arriba o abajo".
+                    Hacerlo con tus manos se te queda mucho mejor que solo mirarlo.
+                </div>
+            </article>
+            
+            <article class="mate-tema" id="tema-5">
+                <p class="mate-numero">TEMA 5</p>
+                <h3>Ecuación de la recta y su gráfica</h3>
+                <p>
+                    Toda ecuación lineal con dos incógnitas se puede dibujar como una recta.
+                    Aquí aprenderás qué dice su ecuación y tres formas de graficarla.
+                </p>
+                <img class="mate-imagen-espacio"
+                    src="{{ url_for('static', filename='grafica.png') }}"
+                    alt="imagen grafica">
+
+                <!-- Caja 1: la ecuación de la recta -->
+                <div class="mate-caja">
+                    <h4>La ecuación de la recta</h4>
+                    <p>
+                        Una forma muy usada de escribir la ecuación de una recta es:
+                    </p>
+                    <p class="mate-formula">y = mx + b</p>
+                    <ul>
+                        <li><strong>m</strong> es la <strong>pendiente</strong>: indica qué tan inclinada está la recta. Dice cuánto sube (o baja) y por cada paso que avanzas a la derecha en x.</li>
+                        <li><strong>b</strong> es la <strong>ordenada al origen</strong>: es el punto donde la recta cruza el eje y.</li>
+                    </ul>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo:</strong> y = 2x + 1. Aquí m = 2 y b = 1, así que la recta cruza el eje y en el punto (0, 1).</p>
+                    </div>
+                    <p>
+                        Si la pendiente es positiva, la recta sube de izquierda a derecha. Si es negativa, baja.
+                        Si es 0, la recta es horizontal.
+                    </p>
+                </div>
+
+                <!-- Caja 2: graficar con tabla de valores -->
+                <div class="mate-caja">
+                    <h4>Forma 1: graficar con una tabla de valores</h4>
+                    <p>
+                        Se eligen valores para x y se calcula y con la ecuación. Después se ubican los puntos y se unen con una regla.
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo: y = 2x + 1</strong></p>
+                        <ul>
+                            <li>Si x = -1, entonces y = 2(-1) + 1 = -1. Punto: (-1, -1)</li>
+                            <li>Si x = 0, entonces y = 2(0) + 1 = 1. Punto: (0, 1)</li>
+                            <li>Si x = 1, entonces y = 2(1) + 1 = 3. Punto: (1, 3)</li>
+                            <li>Si x = 2, entonces y = 2(2) + 1 = 5. Punto: (2, 5)</li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> se ubican los 4 puntos en el plano y se unen con una regla</p>
+                    </div>
+                </div>
+
+                <!-- Caja 3: graficar con la pendiente y la ordenada al origen
+                    Si en clase no vieron esta forma, borra esta caja completa (desde su <div> hasta su </div>). -->
+                <div class="mate-caja">
+                    <h4>Forma 2: graficar con la pendiente y la ordenada al origen</h4>
+                    <p>
+                        Se empieza en el punto donde la recta cruza el eje y (el valor de b) y después se avanza usando la pendiente.
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo: y = 2x + 1</strong> (m = 2 y b = 1)</p>
+                        <ul>
+                            <li>Empezamos en (0, 1), que es el valor de b.</li>
+                            <li>La pendiente 2 se lee como 2/1: avanzamos 1 a la derecha y subimos 2. Llegamos a (1, 3).</li>
+                            <li>Repetimos lo mismo desde (1, 3) y llegamos a (2, 5).</li>
+                            <li>Unimos los puntos con una regla.</li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> la misma recta que con la tabla de valores</p>
+                    </div>
+                </div>
+
+                <!-- Caja 4: graficar con los puntos donde cruza los ejes
+                    Si en clase no vieron esta forma, borra esta caja completa (desde su <div> hasta su </div>). -->
+                <div class="mate-caja">
+                    <h4>Forma 3: graficar con los puntos donde cruza los ejes</h4>
+                    <p>
+                        Se busca dónde cruza la recta el eje y (haciendo x = 0) y dónde cruza el eje x (haciendo y = 0).
+                    </p>
+                    <div class="mate-ejemplo">
+                        <p><strong>Ejemplo: 2x + 3y = 6</strong></p>
+                        <ul>
+                            <li>Para el eje y, hacemos x = 0: 3y = 6, entonces y = 2. Punto: (0, 2)</li>
+                            <li>Para el eje x, hacemos y = 0: 2x = 6, entonces x = 3. Punto: (3, 0)</li>
+                            <li>Unimos los puntos (0, 2) y (3, 0).</li>
+                        </ul>
+                        <p class="mate-resultado"><strong>Resultado:</strong> la recta que pasa por (0, 2) y (3, 0)</p>
+                    </div>
+                </div>
+
+                <div class="mate-habito">
+                    <strong>Hábito de estudio: busca siempre un tercer punto.</strong>
+                    Dos puntos bastan para trazar una recta, pero si te equivocaste en uno, la recta sale mal
+                    sin que te des cuenta. Calcula un tercer punto y usa regla: si los tres no quedan
+                    alineados, revisa tus cálculos.
+                </div>
+            </article>
+        </section>
+
+
+        <!-- BLOQUE 4: APARTADOS EXTRA
+            Estos NO van en tarjetas: van directo sobre el fondo de la página,
+            con un título grande y líneas de separación. Así se distinguen de los temas. -->
+
+
+        <!-- ============ HÁBITOS DE ESTUDIO ============ -->
+        <section class="mate-apartado" id="habitos">
+            <p class="mate-apartado-etiqueta">Apartado extra</p>
+            <h2 class="mate-titulo-extra">Hábitos de estudio para Matemáticas</h2>
+            <p class="mate-apartado-intro">Diez recomendaciones prácticas para entender mejor, cometer menos errores y llegar con confianza al examen.</p>
+
+            <!-- <ol> con la clase mate-lista-numerada: el CSS pone los números grandes solo -->
+            <ol class="mate-lista-numerada">
+                <li><strong>Practica un poco todos los días.</strong> Estudiar 20 o 30 minutos diarios funciona mejor que dejar todo para la noche antes del examen. Las Matemáticas se aprenden con repetición: entre más ejercicios resuelves, más natural se vuelve el procedimiento.</li>
+                <li><strong>Resuelve, no solo leas.</strong> Leer un ejemplo resuelto parece fácil, pero no es lo mismo que hacerlo tú. Tapa la solución, intenta un ejercicio parecido (por ejemplo, cambia los números de x + 3 = 7) y hasta el final compara tu resultado.</li>
+                <li><strong>Escribe todos los pasos.</strong> Aunque los puedas hacer de memoria, anota cada paso en un renglón distinto. Si te equivocas, podrás ver exactamente dónde falló el procedimiento.</li>
+                <li><strong>Comprueba siempre tu resultado.</strong> Sustituye el valor que encontraste en la ecuación original. Si los dos lados de la igualdad dan lo mismo, tu respuesta es correcta; si no, hay un error que corregir.</li>
+                <li><strong>Lleva un cuaderno de errores.</strong> Anota el ejercicio que fallaste, qué hiciste mal y cómo se resuelve correctamente. Repásalo antes del examen, porque los errores que ya cometiste son los que más fácil repetirás.</li>
+                <li><strong>Explícaselo a alguien.</strong> (siempre y cuando estes seguro y no dudes de lo que sabes) Explica el procedimiento con tus palabras a un compañero, a un familiar o incluso en voz alta. Si te trabas al explicarlo, ahí está justo lo que necesitas repasar.</li>
+                <li><strong>Empieza por lo fácil y sube poco a poco.</strong> Primero resuelve ecuaciones sencillas como x + 3 = 7, luego las que tienen paréntesis, después las que tienen x en los dos lados y al final las de dos incógnitas. Así ganas confianza en cada nivel.</li>
+                <li><strong>No memorices sin entender.</strong> Saber por qué se hace cada paso (por ejemplo, que lo que haces de un lado de la igualdad lo haces del otro) te permite resolver problemas que se ven distintos a los de la clase.</li>
+                <li><strong>Pregunta cuando te trabes.</strong> Cada tema se apoya en el anterior: no podrás resolver sistemas de ecuaciones si no sabes despejar bien. Resuelve tus dudas pronto con tu profesor o con un compañero antes de que se acumulen.</li>
+                <li><strong>Prepara tu espacio.</strong> Ten a la mano calculadora, cuaderno, lápiz y regla, y deja el celular lejos. Estudiar sin interrupciones te ayuda a no perder el hilo del procedimiento.</li>
+            </ol>
+        </section>
+
+
+        <!-- ============ ERRORES COMUNES ============ -->
+        <section class="mate-apartado" id="errores">
+            <p class="mate-apartado-etiqueta">Apartado extra</p>
+            <h2 class="mate-titulo-extra">Errores comunes (y cómo evitarlos)</h2>
+
+            <ul class="mate-lineas">
+                <li><strong>Olvidar los signos negativos.</strong> Al aplicar la operación inversa, fíjate siempre si el número es positivo o negativo.</li>
+                <li><strong>No multiplicar todo el paréntesis.</strong> En 2(x + 3), el 2 multiplica a x y también al 3. El resultado es 2x + 6, no 2x + 3.</li>
+                <li><strong>Hacer algo en un lado y no en el otro.</strong> Lo que le haces a un miembro de la ecuación se lo haces al otro.</li>
+                <li><strong>No comprobar el resultado.</strong> Sustituir la solución en la ecuación original toma menos de un minuto y detecta la mayoría de errores.</li>
+                <li><strong>Invertir las coordenadas.</strong> Al ubicar un punto, el primer número es x (de lado) y el segundo es y (arriba o abajo).</li>
+                <li><strong>Usar solo dos puntos al graficar.</strong> Si te equivocas en uno, la recta sale mal. Un tercer punto sirve para confirmar.</li>
+                <li><strong>Hacer los pasos de cabeza.</strong> Escribir cada paso en renglones separados ayuda a encontrar dónde fallaste.</li>
+            </ul>
+        </section>
+
+
+        <!-- ============ EJERCICIOS ============
+            Cada respuesta está dentro de <details>: se ve solo al hacer clic en "Ver respuesta". -->
+        <section class="mate-apartado" id="ejercicios">
+            <p class="mate-apartado-etiqueta">Apartado extra</p>
+            <h2 class="mate-titulo-extra">Ejercicios para practicar</h2>
+            <p class="mate-apartado-intro">Intenta resolverlos primero en tu cuaderno y después revisa la respuesta.</p>
+
+            <h3>Ecuaciones con una incógnita</h3>
+            <div class="mate-ejercicio">
+                <p>1. x + 9 = 15</p>
+                <details><summary>Ver respuesta</summary><p>x = 6</p></details>
+            </div>
+            <div class="mate-ejercicio">
+                <p>2. 4x - 3 = 21</p>
+                <details><summary>Ver respuesta</summary><p>x = 6</p></details>
+            </div>
+            <div class="mate-ejercicio">
+                <p>3. 5x + 2 = 3x + 10</p>
+                <details><summary>Ver respuesta</summary><p>x = 4</p></details>
+            </div>
+            <div class="mate-ejercicio">
+                <p>4. 3(x - 2) = 12</p>
+                <details><summary>Ver respuesta</summary><p>x = 6</p></details>
+            </div>
+
+            <h3>Sistemas de dos ecuaciones</h3>
+            <div class="mate-ejercicio">
+                <p>5. x + y = 7 y x - y = 1</p>
+                <details><summary>Ver respuesta</summary><p>x = 4, y = 3</p></details>
+            </div>
+            <div class="mate-ejercicio">
+                <p>6. 2x + y = 8 y x - y = 1</p>
+                <details><summary>Ver respuesta</summary><p>x = 3, y = 2</p></details>
+            </div>
+
+            <h3>Plano cartesiano y recta</h3>
+            <div class="mate-ejercicio">
+                <p>7. ¿En qué cuadrante están (-5, 2) y (1, -6)?</p>
+                <details><summary>Ver respuesta</summary><p>(-5, 2) está en el cuadrante II y (1, -6) está en el cuadrante IV.</p></details>
+            </div>
+            <div class="mate-ejercicio">
+                <p>8. Encuentra tres puntos de la recta y = x + 2.</p>
+                <details><summary>Ver respuesta</summary><p>Una opción: (0, 2), (1, 3) y (-2, 0). Hay más respuestas válidas.</p></details>
+            </div>
+        </section>
+
+
+        <!-- ============ GLOSARIO ============
+            <dl> = lista de definiciones, <dt> = término, <dd> = definición. -->
+        <section class="mate-apartado" id="glosario">
+            <p class="mate-apartado-etiqueta">Apartado extra</p>
+            <h2 class="mate-titulo-extra">Mini glosario</h2>
+
+            <dl class="mate-glosario">
+                
+                <div><dt>Incógnita</dt><dd>Valor desconocido que buscamos, normalmente x o y.</dd></div>
+                <div><dt>Coeficiente</dt><dd>Número que multiplica a una letra.</dd></div>
+                <div><dt>Término independiente</dt><dd>Número que no lleva letra.</dd></div>
+                <div><dt>Miembro</dt><dd>Cada lado de una ecuación (izquierdo y derecho).</dd></div>
+                <div><dt>Despejar</dt><dd>Dejar la incógnita sola de un lado de la igualdad.</dd></div>
+                <div><dt>Solución</dt><dd>Valor que hace verdadera la ecuación.</dd></div>
+                <div><dt>Sistema de ecuaciones</dt><dd>Dos o más ecuaciones que se resuelven al mismo tiempo.</dd></div>
+                <div><dt>Par ordenado</dt><dd>Pareja de números (x, y) que ubica un punto en el plano.</dd></div>
+                <div><dt>Origen</dt><dd>Punto (0, 0), donde se cruzan los ejes.</dd></div>
+                <div><dt>Cuadrante</dt><dd>Cada una de las cuatro zonas en que los ejes dividen el plano.</dd></div>
+                <div><dt>Pendiente</dt><dd>Número que indica qué tan inclinada está una recta.</dd></div>
+                <div><dt>Ordenada al origen</dt><dd>Punto donde la recta cruza el eje y.</dd></div>
+                <div><dt>Abscisa (plano cartesiano)</dt><dd>Es el valor de la coordenada "X" que indica la posición horizontal de un punto en el plano cartesiano</dd></div>
+                <div><dt>Ordenada (plano cartesiano)</dt><dd>Es el valor de la coordenada "Y" que indica la posición vertical de un punto en el plano cartesiano </dd></div>
+            </dl>
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA (footer)
+        NO SE MODIFICA: es el mismo en todas las páginas del sitio. -->
+    <footer>
+        <p class="etiqueta-footer">StudyHabits-Habitos que impulsan tu aprendizaje</p>
+
+        <!-- FUENTES EN APA 7: cada fuente termina con un enlace en el que se puede dar clic -->
+        <section class="mate-fuentes">
+            <h3>Fuentes consultadas</h3>
+            <ul>
+                <li>Arnold, D. (s. f.). Álgebra elemental (Arnold): Capítulo 2. Resolver ecuaciones lineales y desigualdades. LibreTexts Español. <a href="https://espanol.libretexts.org/Bookshelves/Matematicas/Algebra/Libro%3A_Algebra_elemental_(Arnold)/02%3A_Resolver_ecuaciones_lineales_y_desigualdades" target="_blank" rel="noopener noreferrer">Álgebra elemental (Arnold), capítulo 2</a></li>
+                <li>Arnold, D. (s. f.).  Álgebra elemental (Arnold): Capítulo 4. Sistemas de ecuaciones lineales. LibreTexts Español. <a href="https://espanol.libretexts.org/Bookshelves/Matematicas/Algebra/Libro%3A_Algebra_elemental_(Arnold)/04%3A_Sistemas_de_Ecuaciones_Lineales" target="_blank" rel="noopener noreferrer">Álgebra elemental (Arnold), capítulo 4</a></li>
+                <li>Burzynski, D. y Ellis, W., Jr. (s. f.). Álgebra elemental (Ellis y Burzynski): 7.4 Graficar ecuaciones lineales en dos variables</em>. LibreTexts Español. <a href="https://espanol.libretexts.org/Matematicas/Algebra/Algebra_elemental_(Ellis_y_Burzynski)/07%3A_Graficar_ecuaciones_lineales_y_desigualdades_en_una_y_dos_variables/7.04%3A_Graficar_ecuaciones_lineales_en_dos_variables" target="_blank" rel="noopener noreferrer">Álgebra elemental (Ellis y Burzynski), 7.4</a></li>
+                <li>OpenStax. (s. f.). Álgebra elemental (OpenStax): Capítulo 4. Gráficas. LibreTexts Español. <a href="https://espanol.libretexts.org/Matematicas/Algebra/Libro%3A_Algebra_elemental_(OpenStax)/04%3A_Gr%C3%A1ficas" target="_blank" rel="noopener noreferrer">Álgebra elemental (OpenStax), capítulo 4</a></li>
+            </ul>
+        </section>
+    </footer>
+
+
+</body>
+
+</html>
+

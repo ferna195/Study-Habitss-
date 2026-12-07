@@ -1,0 +1,512 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7ff;
+    color: #102554;
+    line-height: 1.7;
+}
+
+/* Portada */
+.portada {
+    background: linear-gradient(135deg, #1746c8, #102554);
+    padding: 45px 8% 0;
+    border-bottom: 6px solid #8db5ff;
+    color: white;
+}
+
+.etiqueta {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.portada h1 {
+    margin: 12px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    margin: 0 0 30px;
+    color: #e1eaff;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* Menú de navegación */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+}
+
+.menu a {
+    padding: 8px 15px;
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #dce8ff;
+    color: #102554;
+}
+
+/* Pie de página */
+footer {
+    padding: 20px;
+    background-color: #102554;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+/*termina css base*/
+
+
+
+/* INICIO PARA ESTILOS DE MAIN MATEMATICAS */
+
+/* COLORES QUE USO EN ESTA PÁGINA
+Azul fuerte  #1746c8   - títulos y franjas
+Azul oscuro  #102554   - texto
+Azul claro   #8db5ff   - bordes
+Azul pálido  #dce8ff   - fondo de las cajas
+Verde pálido #e3f5e9   - resultados
+Amarillo     #fff4d6   - consejos de estudio*/
+
+/* Etiqueta <main> de esta página */
+.matematicas {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* BLOQUE 1: PORTADA (.mate-portada): Texto a la izquierda e imagen a la derecha, uno al lado del otro. */
+.mate-portada {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+    margin: 0;
+    padding: 20px 8% 50px;
+    background: linear-gradient(to bottom, #8db5ff 60%, #dce8ff 100%);
+}
+
+/* El texto ocupa todo el espacio que le sobre a la imagen */
+.mate-portada-texto {
+    flex: 1;
+}
+
+.mate-portada-texto h2 {
+    margin: 0 0 20px;
+    font-size: 40px;
+    color: #1746c8;
+}
+
+.mate-portada-texto p {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Imagen: nunca más ancha que su espacio y sin deformarse */
+.mate-portada-img {
+    width: 40%;
+    max-width: 460px;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+/* BLOQUE 2: ÍNDICE (.mate-indice)
+Barra de enlaces que se queda pegada arriba al bajar la página.
+En celular se puede deslizar de lado (overflow-x: auto).*/
+.mate-titulo-seccion { /* título arriba del índice de temas */
+    margin: 20px 0 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 45px;
+    text-align: center;
+    color: #173b75;
+}
+
+.mate-indice {
+    position: sticky;      /* la barra se queda fija al bajar la página */
+    top: 0;                /* se pega al borde de arriba de la pantalla */
+    z-index: 10;           /* la barra se ve por encima de las tarjetas */
+    display: flex;         /* los enlaces quedan en una sola fila */
+    gap: 12px;              /* separación entre botón y botón */
+    padding: 10px 50px;    /* espacio alrededor de los botones */
+    background-color: #102554;
+    overflow-x: auto;      /* en celular se desliza de lado */
+}
+
+.mate-indice a {
+    flex-shrink: 0;                /* los botones no se encogen */
+    padding: 6px 14px;             /* espacio entre el texto y el borde del botón */
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;           /* el texto no se parte en dos líneas */
+    transition: 0.4s;
+}
+
+.mate-indice a:hover,              /* hover: el mouse pasa por encima */
+.mate-indice a:focus-visible {     /* focus-visible: se selecciona con Tab */
+    background-color: #dce8ff;
+    color: #102554;
+}
+
+
+/* BLOQUE 3: TEMAS (.mate-temas y .mate-tema).*/
+.mate-temas {
+    width: 100%;
+    margin: 30px 0 20px;
+    padding: 0 14px;
+}
+
+/* Cada tema es una tarjeta blanca de lado a lado */
+.mate-tema {
+    scroll-margin-top: 70px;   /* deja espacio para que la barra no tape el título */
+    width: 100%;
+    padding: 30px 5%;          /* el espacio interno crece con la pantalla */
+    margin-bottom: 25px;
+    background-color: #ffffff;
+    border-left: 10px solid #1746c8;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(16, 37, 84, 0.12); /* le pone el efecto de tarjeta flotando con como el desvanecido atras muy tenue con el 8px*/
+}
+
+.mate-numero {
+    margin: 0 0 5px;
+    color: #2454d6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mate-imagen-espacio {
+    display: block;
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: #f4f7ff;
+    border: 2px dashed #8db5ff;
+    border-radius: 10px;
+    color: #4a5a85;
+}
+.mate-tema h3 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    color: #102554;
+}
+.mate-tema > p {
+    margin: 0 0 15px;
+}
+
+/* CAJAS DE CONTENIDO (.mate-caja)
+Cada subtema va en una caja azul pálida dentro de su tema. */
+.mate-caja {
+    padding: 18px 24px;
+    margin-top: 18px;
+    background-color: #dce8ff;
+    border: 1px solid #8db5ff;
+    border-radius: 10px;
+}
+
+.mate-caja h4 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: #1746c8;
+}
+
+.mate-caja p {
+    margin: 0 0 5px;
+}
+
+.mate-caja ul,
+.mate-caja ol {
+    margin: 0 0 10px;
+    padding-left: 50px;
+}
+
+.mate-caja li {
+    margin-bottom: 3px;
+}
+
+
+/**/
+.mate-ejemplo {
+    padding: 12px 16px;
+    margin: 2px 0 6px 0;
+    background-color: #ffffff;
+    border: 1px solid #8db5ff;
+    border-radius: 8px;
+}
+
+.mate-ejemplo p {
+    margin: 0 0 1px;
+}
+
+.mate-ejemplo ul,
+.mate-ejemplo ol {
+    margin: 0 0 10px;
+    padding-left: 50px;
+}
+
+/* NUEVO: varios ejemplos juntos. Con grid, en pantallas anchas se acomodan en columnas y aprovechan el ancho. En celular quedan uno debajo del otro. */
+.mate-ejemplos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 14px;
+}
+
+.mate-ejemplos-grid .mate-ejemplo {
+    margin: 0;
+}
+
+
+.mate-regla {
+    font-weight: bold;
+    color: #2252d6;
+}
+
+/* Nota pequeña debajo de un paso */
+.mate-nota {
+    margin-top: 0;
+    font-size: 14px;
+    color: #4a5a85;
+}
+.mate-resultado {
+    padding: 8px 12px;
+    margin: 8px 0 0;
+    background-color: #e3f5e9;
+    border-left: 5px solid #2e9a57;
+    border-radius: 6px;
+    color: #14532d;
+}
+
+.mate-formula {
+    padding: 10px 14px;
+    margin: 10px 0;
+    background-color: #ffffff;
+    border: 2px solid #8db5ff;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #1746c8;
+    overflow-wrap: anywhere;     /* si no cabe en celular, se parte en vez de salirse */
+}
+
+.mate-habito {
+    padding: 12px 16px;
+    margin-top: 18px;
+    background-color: #fff4d6;
+    border-left: 5px solid #e0a100;
+    border-radius: 8px;
+    color: #5c4300;
+}
+
+/* BLOQUE 4: APARTADOS EXTRA (.mate-apartado)
+Estos NO usan tarjetas blancas: el contenido va directo
+sobre el fondo de la página para distinguirlos de los temas.
+Se separan con un título grande y una línea de color. */
+.mate-apartado {
+    scroll-margin-top: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 24px 20px;
+    text-align: justify;
+}
+.mate-apartado-etiqueta {
+    margin: 0 0 4px;
+    color: #2454d6;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.mate-apartado h2 {
+    margin: 0 0 12px;
+    font-size: 34px;
+    color: #173b75;
+}
+.mate-titulo-extra{
+    border-color: #102554;
+    border-radius: 10px;
+    border-width: 3px;
+    border-style: dashed;
+    text-align: center;
+}
+/* Línea corta de color debajo del título */
+
+.mate-apartado-intro {
+    margin: 0 0 25px;
+    font-size: 18px;
+}
+
+.mate-apartado h3 {
+    margin: 25px 0 8px;
+    font-size: 20px;
+    color: #1746c8;
+}
+/* ---- Lista numerada (Hábitos) ---- */
+.mate-lista-numerada {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px 40px;
+    padding: 0;
+    margin: 0;
+    padding-left: 40px;          /* espacio a la izquierda para los números */
+}
+
+.mate-lista-numerada li {
+    padding: 10px 0;             /* espacio arriba y abajo de cada punto */
+    border-top: 1px solid #8db5ff;   /* línea azul clara que separa los puntos */
+}
+
+.mate-lista-numerada li::marker {
+    font-size: 24px;             /* tamaño del número */
+    font-weight: bold;
+    color: #1746c8;              /* azul de StudyHabits */
+}
+
+/* ---- Lista con líneas (Errores comunes) */
+.mate-lineas {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.mate-lineas li {
+    padding: 12px 0 12px 34px;
+    border-bottom: 1px solid #8db5ff;
+    position: relative;
+}
+
+.mate-lineas li::before {
+    content: "\2716";              /* símbolo ✖ */
+    position: absolute;
+    left: 4px;
+    top: 12px;
+    color: #c0392b;
+}
+
+/* ---- Ejercicios con respuesta oculta ----------------------------- */
+.mate-ejercicio {
+    padding: 8px 0;
+    border-bottom: 1px solid #8db5ff;
+}
+
+.mate-ejercicio p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.mate-ejercicio summary {
+    margin-top: 4px;
+    cursor: pointer;
+    color: #1746c8;
+    font-weight: bold;
+}
+
+.mate-ejercicio details p {
+    margin-top: 6px;
+    font-size: 16px;
+    color: #14532d;
+}
+
+/* ---- Glosario (lista de definiciones en 2 columnas) -------------- */
+.mate-glosario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0 40px;
+    margin: 0;
+}
+
+.mate-glosario dt {
+    margin-top: 14px;
+    font-weight: bold;
+    color: #1746c8;
+}
+
+.mate-glosario dd {
+    margin: 0 0 0 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #8db5ff;
+}
+
+
+/* FUENTES APA 7 (dentro del footer de Matemáticas) */
+.mate-fuentes {
+    max-width: 1500px;
+    margin: 0px auto 0;
+    padding-top: 15px;
+    border-top: 1px solid #8db5ff;
+    text-align: left;
+}
+
+.mate-fuentes h3 {
+    margin: 30px 0 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #bcd3ff;
+}
+
+.mate-fuentes ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Sangría francesa (la de APA): primera línea al borde, las demás hacia adentro */
+.mate-fuentes li {
+    margin-bottom: 12px;
+    padding-left: 2em;
+    text-indent: -2em;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e1eaff;
+    overflow-wrap: anywhere;
+}
+
+.mate-fuentes a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.etiqueta-footer {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+}

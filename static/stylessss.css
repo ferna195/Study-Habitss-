@@ -1,0 +1,551 @@
+html{
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: #18324f;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+.contenedor {
+    width: 88%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.portada {
+    padding: 45px 8% 0;
+    border-bottom: 6px solid #8db5ff;
+    background: linear-gradient(135deg, #1746c8, #102554);
+    color: white;
+}
+
+.etiqueta {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.portada h1 {
+    margin: 12px 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    margin: 0 0 30px;
+    color: #e1eaff;
+    font-size: 17px;
+    font-style: italic;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 18px 0;
+}
+
+.menu a {
+    padding: 8px 15px;
+    border: 1px solid #8db5ff;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #dce8ff;
+    color: #102554;
+}
+
+.presentacion {
+    padding: 55px 0;
+    background: #f4f8fd;
+}
+
+.presentacion-contenido {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.presentacion h2 {
+    margin: 8px 0 15px;
+    color: #082c68;
+    font-size: 32px;
+    line-height: 1.25;
+}
+
+.presentacion-contenido > div > p:not(.sobrelinea) {
+    color: #4b617a;
+}
+
+.presentacion figure {
+    margin: 0;
+}
+
+.presentacion img {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    border: 5px solid white;
+    border-radius: 18px;
+    background: white;
+    object-fit: contain;
+}
+
+.presentacion figcaption {
+    margin-top: 8px;
+    color: #4b617a;
+    font-size: 13px;
+    text-align: center;
+}
+
+.sobrelinea {
+    margin: 0;
+    color: #2876d2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.etica-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.etica-card {
+    padding: 20px;
+    border: 1px solid #d7e5f4;
+    border-radius: 10px;
+    background: white;
+}
+
+.etica-card h3,
+.etica-card p {
+    margin: 0;
+}
+
+.etica-card p {
+    color: #4b617a;
+}
+
+.seccion {
+    padding: 50px 0;
+}
+
+.fondo-claro {
+    background: #f4f8fd;
+}
+
+.seccion h2 {
+    margin: 7px 0 12px;
+    color: #1255b5;
+    font-size: 29px;
+}
+
+.seccion h3 {
+    margin: 0 0 8px;
+    color: #1255b5;
+}
+
+.introduccion {
+    max-width: 820px;
+    margin: 0;
+    color: #4b617a;
+}
+
+.subtitulo-seccion {
+    margin-top: 34px !important;
+}
+
+.nota-humanidades {
+    margin-top: 18px;
+}
+
+.temas-humanidades {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.tema-humanidades {
+    overflow: hidden;
+    border: 1px solid #d7e5f4;
+    border-radius: 12px;
+    background: white;
+}
+
+.tema-humanidades img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    padding: 10px;
+    background: #fff;
+    object-fit: contain;
+}
+
+.tema-humanidades > div {
+    padding: 18px 20px 20px;
+}
+
+.tema-humanidades h3,
+.tema-humanidades p {
+    margin: 0;
+}
+
+.tema-humanidades p,
+.actividad-humanidades li {
+    color: #4b617a;
+}
+
+.actividad-humanidades > p {
+    margin: 0;
+    color: #4b617a;
+}
+
+.actividad-humanidades {
+    margin-top: 28px;
+    padding: 22px 24px;
+    border-left: 5px solid #52d8d0;
+    border-radius: 8px;
+    background: white;
+}
+
+.actividad-humanidades ol {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.actividad-humanidades li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+}
+
+.argumento {
+    margin-top: 28px;
+    padding: 22px 24px;
+    border-radius: 10px;
+    background: #eaf4ff;
+}
+
+.argumento ol {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.argumento li {
+    margin-bottom: 10px;
+}
+
+.ejemplo-argumento {
+    margin-top: 20px;
+    padding: 22px 24px;
+    border: 1px solid #d7e5f4;
+    border-radius: 10px;
+    background: white;
+}
+
+.ejemplo-argumento h3,
+.ejemplo-argumento p {
+    margin-top: 0;
+}
+
+.ejemplo-argumento p:last-child {
+    margin-bottom: 0;
+}
+
+.organizacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-top: 28px;
+}
+
+.pasos {
+    padding: 24px;
+    border-left: 5px solid #2876d2;
+    background: #f4f8fd;
+}
+
+.pasos ol,
+.ruta {
+    padding-left: 22px;
+}
+
+.pasos li,
+.ruta li {
+    margin-bottom: 12px;
+    padding-left: 4px;
+}
+
+.horario {
+    padding: 24px;
+    border-radius: 12px;
+    background: #eaf4ff;
+}
+
+.horario > p {
+    margin-top: 0;
+    color: #4b617a;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #d7e5f4;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #1255b5;
+    color: white;
+}
+
+.guia-estudio {
+    margin-top: 28px;
+    border-top: 1px solid #d7e5f4;
+}
+
+.guia-paso {
+    display: flex;
+    gap: 18px;
+    padding: 20px 5px;
+    border-bottom: 1px solid #d7e5f4;
+}
+
+.guia-paso > span {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: #1255b5;
+    color: white;
+    font-weight: bold;
+}
+
+.guia-paso h3,
+.guia-paso p {
+    margin: 0;
+}
+
+.guia-paso p {
+    color: #4b617a;
+}
+
+blockquote {
+    margin: 28px 0;
+    padding: 18px 24px;
+    border-left: 5px solid #52d8d0;
+    background: white;
+    color: #082c68;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+.consejo-extra {
+    padding: 20px 24px;
+    border-radius: 10px;
+    background: #eaf4ff;
+}
+
+.consejo-extra p {
+    margin-bottom: 0;
+}
+
+.herramientas-estudio {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.herramientas-estudio article {
+    padding: 20px;
+    border: 1px solid #d7e5f4;
+    border-radius: 10px;
+    background: white;
+}
+
+.herramientas-estudio h3,
+.herramientas-estudio p {
+    margin: 0;
+}
+
+.herramientas-estudio p {
+    color: #4b617a;
+}
+
+.plan-parcial {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    margin-top: 28px;
+}
+
+.ruta {
+    margin-bottom: 0;
+}
+
+.recordatorio {
+    align-self: start;
+    padding: 24px;
+    border-radius: 12px;
+    background: #eaf4ff;
+}
+
+.recordatorio ul {
+    margin-bottom: 0;
+    padding-left: 20px;
+}
+
+.recordatorio li {
+    margin-bottom: 10px;
+}
+
+.cierre {
+    margin: 30px 0 0;
+    padding: 20px;
+    border-radius: 10px;
+    background: #1255b5;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+
+footer {
+    padding: 20px;
+    background-color: #102554;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer .contenedor {
+    width: 100%;
+    max-width: 1500px;
+}
+
+footer .contenedor > p {
+    margin: 0;
+    color: #bcd3ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: left;
+}
+
+.fuentes {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-top: 15px;
+    border-top: 1px solid #8db5ff;
+    text-align: left;
+}
+
+.fuentes h2 {
+    margin: 30px 0 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #bcd3ff;
+}
+
+.fuentes ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.fuentes li {
+    margin-bottom: 12px;
+    padding-left: 2em;
+    text-indent: -2em;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e1eaff;
+    overflow-wrap: anywhere;
+}
+
+.fuentes a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.fuentes > p {
+    margin: 12px 0 0;
+    color: #e1eaff;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .portada h1 {
+        font-size: 38px;
+    }
+
+    .presentacion-contenido,
+    .organizacion,
+    .plan-parcial,
+    .temas-humanidades,
+    .herramientas-estudio {
+        grid-template-columns: 1fr;
+    }
+
+    .presentacion figure {
+        max-width: 480px;
+    }
+
+    .seccion {
+        padding: 38px 0;
+    }
+}
+
+@media (max-width: 450px) {
+    .contenedor {
+        width: 92%;
+    }
+
+    .presentacion h2,
+    .seccion h2 {
+        font-size: 25px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+        font-size: 14px;
+    }
+}
